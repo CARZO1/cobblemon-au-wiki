@@ -114,9 +114,9 @@ Type `/bt_info` in game to see every rule. You can also type `/bans` and click t
 
 <details>
 
-<summary>🚫 Banned Pokémon (36)</summary>
+<summary>🚫 Banned Pokémon (34)</summary>
 
-Arceus, Aereon, Evereon, Chi-Yu, Chien-Pao, Calyrex, Deoxys, Dialga, Palkia, Giratina, Eternatus, Ho-Oh, Koraidon, Miraidon, Zacian (Crowned), Zamazenta (Crowned), Black Fog, MT, MT2, Shadow Lugia, Shadow Mewtwo, Armored Mewtwo, Black Tyranitar, Crystal Onix, Crystal Steelix, Galarian Slowbro Mega Y, Snowman Snorlax, Bloodmoon Ursaluna, Dracovish, Flutter Mane, Urshifu, Xerneas, Yveltal, Virus Groudon, Primal Dialga, Illusion Rayquaza.
+Arceus, Aereon, Evereon, Chi-Yu, Chien-Pao, Calyrex, Deoxys, Dialga, Palkia, Giratina, Eternatus, Ho-Oh, Koraidon, Miraidon, Zacian (Crowned), Black Fog, MT, MT2, Shadow Lugia, Shadow Mewtwo, Armored Mewtwo, Black Tyranitar, Crystal Onix, Crystal Steelix, Galarian Slowbro Mega Y, Snowman Snorlax, Bloodmoon Ursaluna, Dracovish, Flutter Mane, Urshifu, Xerneas, Virus Groudon, Primal Dialga, Illusion Rayquaza.
 
 </details>
 
@@ -124,9 +124,9 @@ Arceus, Aereon, Evereon, Chi-Yu, Chien-Pao, Calyrex, Deoxys, Dialga, Palkia, Gir
 
 <summary>🚫 Banned abilities, moves, Tera Types and items</summary>
 
-**Abilities:** Arena Trap, Moody, Power Construct, Shadow Tag, Sand Veil, Snow Cloak, Tangled Feet.
+**Abilities:** Arena Trap, Moody, Power Construct, Shadow Tag, Sand Veil, Snow Cloak, Tangled Feet, Prism Armor (so Necrozma, Dusk Mane and Dawn Wings can't be used).
 
-**Moves:** Sheer Cold, Fissure, Guillotine, Horn Drill, Dragon Ascent, Baton Pass, Last Respects, Geomancy, Shed Tail, Assist, Dark Void, Double Team, Minimize, Acupressure, Prism Armor.
+**Moves:** Sheer Cold, Fissure, Guillotine, Horn Drill, Dragon Ascent, Baton Pass, Last Respects, Geomancy, Shed Tail, Assist, Dark Void, Double Team, Minimize, Acupressure.
 
 **Tera Types:** Shadow, Crystal.
 
