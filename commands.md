@@ -4,7 +4,7 @@ description: Every command you can use as a player, grouped by what it's for.
 
 <!-- Sources: network/_upload/{hub,survival}/config/commandaliases/*.json and the 1.7.3 mirror alias sets (_archive/network-*-1.7.3-mirror/config/commandaliases), staff permission gates (gated commands left out),
 _archive/live-server/mods/luckperms/luckperms-2026-08-21-21-07.json.gz (default group: EC homes/tpa, poketrade, pokeshout, kits.claim.starter),
-dev/{wager,champion,rankedrewards,nuzlocke,gogyms,shops,quests,combocmd,dexgenrewards,pokehunt,banlist,pokemorph-standalone,worldboss} command classes (syntax + level-0 nodes),
+dev/{wager,champion,playergym,rankedrewards,nuzlocke,gogyms,shops,quests,combocmd,dexgenrewards,pokehunt,banlist,pokemorph-standalone,worldboss} command classes (syntax + level-0 nodes),
 cobblemonchallenge-fabric-2.5.0.jar, cobblemon-economy-0.0.19.jar, pvptoggle-1.4.0 (default true).
 Live mod lists: Downloads/{hub,survival} logs/logs/latest.log (14-15 Oct 2026).
 Owner 15 Oct: /pwiki, /hat, /casual free for everyone; /pc Rival and up; /boosters and /back are staff only (left out). -->
@@ -96,6 +96,15 @@ Your claim tool is the **golden hoe** from the Starter kit. See the [FAQ](gettin
 | `/champion challenge <region> [singles\|doubles]` | Challenge a region's Champion | Both |
 | `/champion accept` / `decline` / `ready` | Answer a title challenge, or skip the wait between games | Both |
 | `/champion lead` | Reopen the lead-pick menu during a title match | Both |
+| `/playergym` | Every [Player Gym](battling/player-gyms.md): leader, type, format, who's online, and your badges | Both |
+| `/playergym info [gym]` | The Player Gym rules and your badges, or one gym's details | Both |
+| `/playergym warp <gym>` | Warp to a Player Gym (from the Hub this takes you to Survival) | Both |
+| `/playergym challenge <gym>` | Challenge a Player Gym leader (by name, type or gym number) | Both |
+| `/playergym lead` | Reopen the lead-pick menu during a Player Gym battle | Both |
+| `/playergym accept` / `decline` | Answer a challenge (Gym Leaders only) | Both |
+| `/playergym setwarp` | Set your gym's warp, inside your own claim (Gym Leaders only) | Survival |
+| `/playergym format singles` / `doubles` | Choose your gym's battle format (Gym Leaders only) | Both |
+| `/playergym resign` | Step down as a Gym Leader | Both |
 | `/teams` | Join a [GO Gym](battling/go-gyms.md) team | Both |
 | `/teams leaderboard` | See how the teams are going | Both |
 | `/bp` | Check your Battle Points | Survival |

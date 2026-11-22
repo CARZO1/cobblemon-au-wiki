@@ -58,6 +58,7 @@
 ## ⚔️ Battling
 
 * [Gyms & Elite Four](battling/gyms.md)
+* [Player Gyms](battling/player-gyms.md)
 * [Player Champions](battling/champions.md)
 * [Battle Tower](battling/battle-tower.md)
 * [Battle Factory](battling/battle-factory.md)
