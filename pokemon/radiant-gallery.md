@@ -91,6 +91,10 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 
 <figure><img src="../.gitbook/assets/radiants/radiant_sneasel.png" alt="Radiant Sneasel, Weavile, Hisuian Sneasel"><figcaption><p>Sneasel, Weavile, Hisuian Sneasel</p></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/radiants/radiant_teddiursa.png" alt="Radiant Teddiursa, Ursaring, Ursaluna, Bloodmoon Ursaluna"><figcaption><p>Teddiursa, Ursaring, Ursaluna, Bloodmoon Ursaluna</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/radiants/radiant_skarmory.png" alt="Radiant Skarmory"><figcaption><p>Skarmory</p></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/radiants/radiant_lugia.png" alt="Radiant Lugia"><figcaption><p>Lugia</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_hooh.png" alt="Radiant Ho-Oh"><figcaption><p>Ho-Oh</p></figcaption></figure>
@@ -213,6 +217,10 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 
 <figure><img src="../.gitbook/assets/radiants/radiant_noibat.png" alt="Radiant Noibat, Noivern"><figcaption><p>Noibat, Noivern</p></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/radiants/radiant_xerneas.png" alt="Radiant Xerneas, Xerneas (Active)"><figcaption><p>Xerneas, Xerneas (Active)</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/radiants/radiant_yveltal.png" alt="Radiant Yveltal"><figcaption><p>Yveltal</p></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/radiants/radiant_diancie.png" alt="Radiant Diancie, Mega Diancie"><figcaption><p>Diancie, Mega Diancie</p></figcaption></figure>
 
 {% endtab %}
@@ -225,6 +233,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 <figure><img src="../.gitbook/assets/radiants/radiant_wimpod.png" alt="Radiant Wimpod, Golisopod"><figcaption><p>Wimpod, Golisopod</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_mimikyu.png" alt="Radiant Mimikyu"><figcaption><p>Mimikyu</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/radiants/radiant_kartana.png" alt="Radiant Kartana"><figcaption><p>Kartana</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_magearna.png" alt="Radiant Magearna, Mega Magearna, Original Color Magearna, Mega Original Color Magearna"><figcaption><p>Magearna, Mega Magearna, Original Color Magearna, Mega Original Color Magearna</p></figcaption></figure>
 
@@ -267,6 +277,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 <figure><img src="../.gitbook/assets/radiants/radiant_fuecoco.png" alt="Radiant Fuecoco, Crocalor, Skeledirge"><figcaption><p>Fuecoco, Crocalor, Skeledirge</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_fidough.png" alt="Radiant Fidough, Dachsbun"><figcaption><p>Fidough, Dachsbun</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/radiants/radiant_nacli.png" alt="Radiant Nacli, Naclstack, Garganacl"><figcaption><p>Nacli, Naclstack, Garganacl</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_charcadet.png" alt="Radiant Charcadet, Armarouge, Ceruledge"><figcaption><p>Charcadet, Armarouge, Ceruledge</p></figcaption></figure>
 

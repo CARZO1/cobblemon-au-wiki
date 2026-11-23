@@ -3,15 +3,15 @@ description: Climb Mt. Coronet, beat Team Galactic, then fight Dialga and Palkia
 ---
 
 <!-- Sources: network/docs/WORLD-BOSS.md (owner's hand-off: trial order, tickets, lobby, the fight, downed/revive, barriers, rewards, win lock),
-worldboss 0.4.4 jar data/worldboss/worldboss/dialga_palkia.json (time limits 1320/1200/1080 s for 2/3/4 fighters, rangedScale 0.4, reward extras and chances, eligibility 1.5% damage or 40% on your feet) and loot_table/rewards/dialga_{participant,mvp}.json,
-config/worldboss/config.json (tickets $75,000, 2 to 4 fighters, 60 s lobby, 10 s when full, 3 day wait after a loss, a win locks the boss for good),
+worldboss 0.4.4 jar data/worldboss/worldboss/dialga_palkia.json (time limits 1320/1200/1080 s for 2/3/4 fighters, a lone fighter gets the 2-fighter clock, rangedScale 0.4, reward extras and chances, eligibility 1.5% damage or 40% on your feet) and loot_table/rewards/dialga_{participant,mvp}.json,
+config/worldboss/config.json (tickets $75,000, 1 to 4 fighters since worldboss 0.5.3 with minFighters 1, scaleAtLeast 2 = a solo fight is the 2-player boss, 60 s lobby, 10 s when full, 3 day wait after a loss, a win locks the boss for good),
 config/worldboss/trial.json as uploaded to the hub 18 Nov 2026 (9 tablets, 3 shrines, 5 machines, Mars singles / Jupiter doubles / Saturn triples at level 100 with no bag items, Cyrus doubles with the player's team at 50 and his at 70, hints after 3 and 6 wrong tries, no Sealed Door).
-Owner 18 Nov: leave out the Articuno, Zapdos and Moltres fight (not live). The second phase is left out on purpose: it's a surprise. -->
+Owner 18 Nov: leave out the Articuno, Zapdos and Moltres fight (not live). Owner 23 Nov: solo allowed, "the same difficulty as it is for 2 players". The second phase is left out on purpose: it's a surprise. -->
 
 # World Bosses
 
 {% hint style="info" %}
-<p align="center">World Bosses are legendary Pokémon you fight <strong>yourself</strong>, with a sword, a bow and quick feet. Climb Mt. Coronet, get past Team Galactic, then take on <strong>Dialga and Palkia at the same time</strong> at Spear Pillar with up to 3 friends.</p>
+<p align="center">World Bosses are legendary Pokémon you fight <strong>yourself</strong>, with a sword, a bow and quick feet. Climb Mt. Coronet, get past Team Galactic, then take on <strong>Dialga and Palkia at the same time</strong> at Spear Pillar on your own or with up to 3 friends.</p>
 {% endhint %}
 
 ***
@@ -40,7 +40,7 @@ Type `/worldboss ticket buy`. Each ticket costs **$75,000**.
 {% step %}
 ### Ready up with your team
 
-Stand on the summit of Mt. Coronet with a ticket and type `/worldboss ready`. Fights take **2 to 4 players**.
+Stand on the summit of Mt. Coronet with a ticket and type `/worldboss ready`. Fights take **1 to 4 players**, so you can go in alone if you're brave enough.
 {% endstep %}
 
 {% step %}
@@ -98,7 +98,7 @@ The [gym rules](../battling/gyms.md#gym-rules) apply to every trial battle, so y
 ## 🌀 Starting a fight
 
 * Stand on the **summit of Mt. Coronet** with a ticket and type `/worldboss ready`.
-* The first player to ready up opens a **60 second** lobby. Anyone else at the summit can ready up to join, and the countdown drops to 10 seconds once all 4 spots are full.
+* The first player to ready up opens a **60 second** lobby. If nobody else readies up, you fight on your own. Anyone else at the summit can ready up to join, and the countdown drops to 10 seconds once all 4 spots are full.
 * Changed your mind? `/worldboss unready` before the fight starts.
 * Missed the start? For the first 90 seconds of a fight, players with a ticket can still ready up into a free spot.
 * **One group at a time.** While a group is fighting, nobody else can get into Spear Pillar. You'll get a message in chat when it's free again.
@@ -111,7 +111,7 @@ Dialga and Palkia come down through portals at Spear Pillar **together**. Each h
 
 | Players | Time limit |
 | --- | --- |
-| 2 | 22 minutes |
+| 1 or 2 | 22 minutes |
 | 3 | 20 minutes |
 | 4 | 18 minutes |
 
@@ -126,7 +126,11 @@ The fight scales with how many of you there are. Every extra player makes the le
 * 💥 throw **more hazards** into each attack
 * 💎 put up **more crystals** when a barrier goes up
 
-Smaller groups get more time to make up for it. Once a player is out of the fight, the legends ease off a little to match. Their health is set when the fight starts, and anyone who joins late adds to it.
+Smaller groups get more time to make up for it. Once a player is out of the fight, the legends ease off a little to match, but never below what a team of two would face. Their health is set when the fight starts, and a third or fourth player who joins late adds to it.
+
+{% hint style="warning" %}
+⚔️ **Going solo?** The legends don't get any easier: you face exactly what a team of two would, with the same 22 minutes, and there's nobody to revive you. It's meant for players who know the fight well.
+{% endhint %}
 
 ### Hurting them
 
@@ -148,7 +152,7 @@ Nobody dies in a World Boss fight. A hit that would kill you **knocks you down**
 
 * A teammate can **crouch next to you for 3 seconds** to revive you.
 * If nobody revives you within **30 seconds**, you're out for the rest of the fight and watch in spectator mode. You still count for rewards.
-* If **everyone** is down at the same time, the fight is lost.
+* If **everyone** is down at the same time, the fight is lost. On your own, that means the first hit that knocks you down ends the fight, as there's nobody to revive you.
 
 ### Barriers
 
