@@ -60,6 +60,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 
 <figure><img src="../.gitbook/assets/radiants/radiant_lapras.png" alt="Radiant Lapras"><figcaption><p>Lapras</p></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/radiants/radiant_vaporeon.png" alt="Radiant Vaporeon, Jolteon, Flareon"><figcaption><p>Vaporeon, Jolteon, Flareon</p></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/radiants/radiant_porygon.png" alt="Radiant Porygon, Porygon2, Porygon-Z"><figcaption><p>Porygon, Porygon2, Porygon-Z</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_munchlax.png" alt="Radiant Munchlax, Snorlax, Gigantamax Snorlax"><figcaption><p>Munchlax, Snorlax, Gigantamax Snorlax</p></figcaption></figure>
@@ -82,6 +84,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 **Johto**
 
 <figure><img src="../.gitbook/assets/radiants/radiant_mareep.png" alt="Radiant Mareep, Flaaffy, Ampharos, Mega Ampharos"><figcaption><p>Mareep, Flaaffy, Ampharos, Mega Ampharos</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/radiants/radiant_espeon.png" alt="Radiant Espeon, Umbreon"><figcaption><p>Espeon, Umbreon</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_unown.png" alt="Radiant Unown (all 28 forms)"><figcaption><p>Unown (all 28 forms)</p></figcaption></figure>
 
@@ -167,6 +171,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 
 <figure><img src="../.gitbook/assets/radiants/radiant_abomasnow.png" alt="Radiant Mega Abomasnow"><figcaption><p>Mega Abomasnow</p></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/radiants/radiant_leafeon.png" alt="Radiant Leafeon, Glaceon"><figcaption><p>Leafeon, Glaceon</p></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/radiants/radiant_rotom.png" alt="Radiant Rotom, Fan Rotom, Frost Rotom, Heat Rotom, Mow Rotom, Wash Rotom"><figcaption><p>Rotom, Fan Rotom, Frost Rotom, Heat Rotom, Mow Rotom, Wash Rotom</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_cresselia.png" alt="Radiant Cresselia"><figcaption><p>Cresselia</p></figcaption></figure>
@@ -210,6 +216,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 
 {% tab title="Gen 6" %}
 **Kalos**
+
+<figure><img src="../.gitbook/assets/radiants/radiant_sylveon.png" alt="Radiant Sylveon"><figcaption><p>Sylveon</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_goomy.png" alt="Radiant Goomy, Sliggoo, Goodra, Hisuian Sliggoo, Hisuian Goodra"><figcaption><p>Goomy, Sliggoo, Goodra, Hisuian Sliggoo, Hisuian Goodra</p></figcaption></figure>
 
@@ -266,6 +274,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 <figure><img src="../.gitbook/assets/radiants/radiant_duraludon.png" alt="Radiant Duraludon, Archaludon"><figcaption><p>Duraludon, Archaludon</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_dreepy.png" alt="Radiant Dreepy, Drakloak, Dragapult"><figcaption><p>Dreepy, Drakloak, Dragapult</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/radiants/radiant_zacian.png" alt="Radiant Zacian, Crowned Zacian"><figcaption><p>Zacian, Crowned Zacian</p></figcaption></figure>
 
 {% endtab %}
 

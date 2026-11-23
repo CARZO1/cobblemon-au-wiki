@@ -2,7 +2,7 @@
 description: Battle with rental Pokémon in the Battle Factory, swap with the trainers you beat, and build a win streak for money and Battle Points.
 ---
 
-<!-- Source: network/docs/BATTLE-FACTORY.md and the battlefactory mod's config/battlefactory/config.json defaults (21 Nov 2026): entry (6 badges of one region, $500, Supporters free), rent 6 / use 3 or 4, level 50, no items, Tera only, rounds of 10, swaps, how a run ends, money and BP per win (top out at a 120 streak), Factory Head at 50 / 100 / every 50, prints, leaderboard, commands; Lost Lore trainers from battle 51 (lore_pool.json, loreFromTier/loreChance/loreTwoFromTier). OWNER: fill in "Where" once the location is decided. -->
+<!-- Source: network/docs/BATTLE-FACTORY.md and the battlefactory mod's config/battlefactory/config.json defaults (updated 24 Nov 2026): entry (6 badges of one region, $500, Supporters free, not during an un-rested Tower run), front-desk buttons (Singles, Doubles, Continue/Abandon, Information, Leaderboard; a blocked button says why in chat), 12 arenas in survival's End picked at random (all in use = try again, no fee taken), rent 6 / use 3 or 4, level 50, no items, Tera only, rounds of 10, swaps, trainer classes by tier, how a run ends, money and BP per win (top out at a 120 streak), Factory Head at 50 / 100 / every 50, prints, leaderboard, commands; Lost Lore trainers from battle 51 (lore_pool.json, loreFromTier/loreChance/loreTwoFromTier). Region names deliberately not listed (owner, 24 Nov). -->
 
 # Battle Factory
 
@@ -16,7 +16,7 @@ description: Battle with rental Pokémon in the Battle Factory, swap with the tr
 
 | | |
 | --- | --- |
-| 📍 **Where** | To be announced |
+| 📍 **Where** | In **the End** on **Survival**. Talk to the receptionist in the Factory lobby. |
 | 🔑 **Requirement** | **6 gym badges of any one region** (they don't stack across regions) |
 | 💵 **Entry fee** | **$500** to start a new run. Continuing a run you rested out of is free. |
 | ⭐ **Supporters** | **Free entry**, every run. See [Ranks / Supporter](../getting-started/supporting.md). |
@@ -25,8 +25,21 @@ Talk to the **receptionist** (or type `/battlefactory`) and choose:
 
 * **Singles**: rent 6, battle with **3**
 * **Doubles**: rent 6, battle with **4**
+* **Continue** or **Abandon**: shown when you have a rested run waiting
+* **Information**: every rule, straight from the server
 * **Leaderboard**: the best streaks
-* **Rules and rewards**: every rule, straight from the server
+
+If you can't start yet, for example without the badges, the button tells you why and so does chat.
+
+{% hint style="warning" %}
+<p align="center">You can't start or continue a Factory run in the middle of a <a href="battle-tower.md">Battle Tower</a> run. <strong>Rest your Tower run first</strong>, or the trip to the Factory would end your Tower streak.</p>
+{% endhint %}
+
+### 🏟️ The arenas
+
+The Factory has **12 battle arenas**. Each run is given one of the free arenas at random, and you battle every trainer of that visit there.
+
+If all 12 are in use, you'll be told to **try again in a moment**. You aren't charged the entry fee. An arena frees up as soon as its player rests, loses or logs off.
 
 ***
 
@@ -55,6 +68,8 @@ The Factory runs in **rounds of 10 battles**.
 * After each win you may **swap** one of your Pokémon for one of the Pokémon the trainer just used. You see the whole set before you choose, and the new one arrives at full health.
 * Or keep your team.
 * After the 10th battle of a round, you rent a **fresh team** for the next round, and the trainers get tougher.
+
+The trainers change as you climb, too. Early on you'll meet Youngsters, Lasses and Bug Catchers. Further up come Black Belts, Psychics, Hex Maniacs and Rangers, and from battle **91** only the best: Ace Trainers, Cool Trainers, Veterans, Experts, Elite and Master Trainers.
 
 {% hint style="success" %}
 <p align="center">Swapping pays off. The more you swap in a run, the more of your offered rentals come from the next, stronger tier.</p>
