@@ -2,7 +2,7 @@
 description: Battle with rental Pokémon in the Battle Factory, swap with the trainers you beat, and build a win streak for money and Battle Points.
 ---
 
-<!-- Source: network/docs/BATTLE-FACTORY.md and the battlefactory mod's config/battlefactory/config.json defaults (updated 24 Nov 2026): entry (6 badges of one region, $500, Supporters free, not during an un-rested Tower run), front-desk buttons (Singles, Doubles, Continue/Abandon, Information, Leaderboard; a blocked button says why in chat), 12 arenas in survival's End picked at random (all in use = try again, no fee taken), rent 6 / use 3 or 4, level 50, no items, Tera only, rounds of 10, swaps, trainer classes by tier, how a run ends, money and BP per win (top out at a 120 streak), Factory Head at 50 / 100 / every 50, prints, leaderboard, commands; Lost Lore trainers from battle 51 (lore_pool.json, loreFromTier/loreChance/loreTwoFromTier). Region names deliberately not listed (owner, 24 Nov). -->
+<!-- Source: network/docs/BATTLE-FACTORY.md and the battlefactory mod's config/battlefactory/config.json defaults (updated 24 Nov 2026): entry (6 badges of one region, $500, Supporters free, not during an un-rested Tower run), front-desk buttons (Singles, Doubles, Continue/Abandon, Information, Leaderboard; a blocked button says why in chat), 12 arenas in survival's End picked at random (all in use = try again, no fee taken), rent 6 / use 3 or 4 at the start only (28 Nov: team kept at round ends, newRentalsEachRound false), level 50, no items, Tera only, rounds of 10, swaps (not the Head's Legendary), trainers avoid species met in the last 10 battles, custom Eeveelutions (extra_pool.json; Aereonee from tier 9, Evereon from tier 10), trainer classes by tier, how a run ends, money and BP per win (top out at a 120 streak), Factory Head at 50 / 100 / every 50, prints, leaderboard, commands; Lost Lore trainers from battle 51 (lore_pool.json, loreFromTier/loreChance/loreTwoFromTier). Region names deliberately not listed (owner, 24 Nov). -->
 
 # Battle Factory
 
@@ -57,7 +57,7 @@ If all 12 are in use, you'll be told to **try again in a moment**. You aren't ch
 * **No items** in battle.
 * **Terastallization only**, and only if you have a **Tera Orb**. Trainers can only Terastallize if you can.
 * The trainers' held items are hidden.
-* Every trainer's team is random.
+* Every trainer's team is random, and trainers avoid the Pokémon you've met in your last 10 battles, so you'll see plenty of different ones.
 
 ***
 
@@ -67,13 +67,18 @@ The Factory runs in **rounds of 10 battles**.
 
 * After each win you may **swap** one of your Pokémon for one of the Pokémon the trainer just used. You see the whole set before you choose, and the new one arrives at full health.
 * Or keep your team.
-* After the 10th battle of a round, you rent a **fresh team** for the next round, and the trainers get tougher.
+* You **keep your team** from one round to the next. After the 10th battle of a round the trainers get tougher and the pay goes up, but your team carries on, so swapping is how you keep up.
+* The Factory Head's Legendary can't be swapped onto your team.
 
 The trainers change as you climb, too. Early on you'll meet Youngsters, Lasses and Bug Catchers. Further up come Black Belts, Psychics, Hex Maniacs and Rangers, and from battle **91** only the best: Ace Trainers, Cool Trainers, Veterans, Experts, Elite and Master Trainers.
 
 {% hint style="success" %}
-<p align="center">Swapping pays off. The more you swap in a run, the more of your offered rentals come from the next, stronger tier.</p>
+<p align="center">Swapping pays off. The trainers keep getting stronger, and their Pokémon are the only way to strengthen your team.</p>
 {% endhint %}
+
+### Custom Eeveelutions
+
+The custom Eeveelutions are in the Factory too, as rentals and on trainers' teams: Acideon, Dungeon, Champeon, Spectreonee, Minereon, Hiveon, Wyveon, Automeon and Eeveeon. The two strongest, **Aereonee** and **Evereon**, only turn up from battle **81** and **91**.
 
 ### Lost Lore trainers
 
