@@ -104,6 +104,7 @@ Your claim tool is the **golden hoe** from the Starter kit. See the [FAQ](gettin
 | `/playergym accept` / `decline` | Answer a challenge (Gym Leaders only) | Both |
 | `/playergym setwarp` | Set your gym's warp, inside your own claim (Gym Leaders only) | Survival |
 | `/playergym format singles` / `doubles` | Choose your gym's battle format (Gym Leaders only) | Both |
+| `/playergym music` | List, preview and pick your gym's battle music (picking is for Gym Leaders only) | Both |
 | `/playergym resign` | Step down as a Gym Leader | Both |
 | `/teams` | Join a [GO Gym](battling/go-gyms.md) team | Both |
 | `/teams leaderboard` | See how the teams are going | Both |

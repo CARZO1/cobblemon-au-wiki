@@ -2,7 +2,7 @@
 description: Challenge the gyms run by real players and earn their type badges.
 ---
 
-<!-- Sources: network/docs/PLAYER-GYMS.md (playergym 1.0.0) + the LIVE hub/survival config/playergym/config.json read over SSH 22 Nov 2026 (8 gyms, one battle, leader picks singles/doubles, challengeExpirySeconds 120, leadSelectSeconds 60, lockTeams, cloneParties, levelCap 0, challengers follow gymrules.json / leaders unrestricted, allowRematches false, $75,000 + BadgeBox type badge once per type, lossCooldownMinutes 60, defence $5,000 x 10/day (was $2,500 until 22 Nov), setwarpRequireOwnClaim, survival overworld) and dev/playergym messages. Moved out of gyms.md 22 Nov (owner: own page, like Player Champions). Staff /playergym admin commands left out. -->
+<!-- Sources: network/docs/PLAYER-GYMS.md (playergym 1.0.0) + the LIVE hub/survival config/playergym/config.json read over SSH 22 Nov 2026 (8 gyms, one battle, leader picks singles/doubles, challengeExpirySeconds 120, leadSelectSeconds 60, lockTeams, cloneParties, levelCap 0, challengers follow gymrules.json / leaders unrestricted, allowRematches false, $75,000 + BadgeBox type badge once per type, lossCooldownMinutes 60, defence $5,000 x 10/day (was $2,500 until 22 Nov), setwarpRequireOwnClaim, survival overworld) and dev/playergym messages. Moved out of gyms.md 22 Nov (owner: own page, like Player Champions). 28 Nov: battle music (playergym 1.2.0, /playergym music; tracks = the server resource pack's World Boss songs + the CobbleRanked + Pokemon Music Discs OpenLoader packs, config/playergym/music.json). Staff /playergym admin commands left out. -->
 # Player Gyms
 
 {% hint style="info" %}
@@ -60,6 +60,7 @@ A team preview opens for **60 seconds** so you can pick your lead. If you don't 
 | 📏 **Team rules** | **Your** team must follow the same rules as the [NPC gyms](gyms.md): at most 2 Legendary or Mythical and 1 Paradox Pokémon, and nothing from the gym ban list (`/bans`). **Leaders** can bring anything. |
 | 🔒 **Team lock** | Once the leader accepts, your team is locked. Swapping a Pokémon, a move or a held item before the battle starts **forfeits**. |
 | 🚪 **Forfeits** | Logging out, or being in another battle when the gym battle starts, counts as a loss. |
+| 🛠️ **Server errors** | If the **server** disconnects you or the leader mid-battle (an error kick, or the server freezing), the battle is called off instead: no badge, no loss, no cooldown. Just battle again. |
 
 ***
 
@@ -86,6 +87,7 @@ Gym leaders are picked by staff and get their gym's **type icon** next to their 
 * Build your gym on **Survival**, inside **your own claim**, then set its warp with `/playergym setwarp` so challengers can find you.
 * Every challenge you win pays **$5,000**, up to **10 paid defences a day**. Your wins and losses show in the gym menu.
 * Your Pokémon have no team restrictions, and you choose whether your gym battles are singles or doubles.
+* Pick your gym's **battle music**: type `/playergym music` for the list (42 battle themes, including the World Boss music, plus 61 other tracks from across the series). Click **\[Play]** to hear a track first and **\[Use]** to pick it. You and your challenger both hear it.
 * Want to stop? `/playergym resign` steps you down, and staff choose the next leader.
 
 ***
@@ -111,5 +113,9 @@ Gym leaders are picked by staff and get their gym's **type icon** next to their 
 | `/playergym accept` | Accepts the challenge that's waiting (or click **\[Accept]** in chat). |
 | `/playergym decline` | Turns it down (or click **\[Decline]**). |
 | `/playergym lead` | Reopens the lead pick if you closed it. |
-| `/playergym info` | Shows the rules, plus your gym's format, warp and record. |
-| `/playergym resign`<br>`/playergym resign confirm` | Steps down as leader. Your warp and format are cleared and staff choose the next leader. |
+| `/playergym music` | Lists the battle music, with **\[Play]** and **\[Use]** buttons. `/playergym music list <page>` for the other pages. |
+| `/playergym music set <track>` | Picks your gym's battle music. It starts with your next challenge. |
+| `/playergym music off` | Back to the normal battle music. |
+| `/playergym music preview <track>`<br>`/playergym music stop` | Plays a track to you only for 30 seconds, or stops it. |
+| `/playergym info` | Shows the rules, plus your gym's format, music, warp and record. |
+| `/playergym resign`<br>`/playergym resign confirm` | Steps down as leader. Your warp, format and music are cleared and staff choose the next leader. |
