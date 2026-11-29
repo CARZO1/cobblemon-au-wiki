@@ -34,7 +34,7 @@ National Dex is played every second month, with a different format in between:
 | Month | Format |
 | --- | --- |
 | November | National Dex |
-| December | Anything Goes |
+| December | Ubers |
 | January | National Dex |
 | February | Gen 7 OU |
 | March | National Dex |
