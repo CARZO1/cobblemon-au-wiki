@@ -83,6 +83,12 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 {% tab title="Gen 2" %}
 **Johto**
 
+<figure><img src="../.gitbook/assets/radiants/radiant_chikorita.png" alt="Radiant Chikorita, Bayleef, Meganium, Mega Meganium"><figcaption><p>Chikorita, Bayleef, Meganium, Mega Meganium</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/radiants/radiant_cyndaquil.png" alt="Radiant Cyndaquil, Quilava, Typhlosion, Hisuian Typhlosion"><figcaption><p>Cyndaquil, Quilava, Typhlosion, Hisuian Typhlosion</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/radiants/radiant_totodile.png" alt="Radiant Totodile, Croconaw, Feraligatr, Mega Feraligatr"><figcaption><p>Totodile, Croconaw, Feraligatr, Mega Feraligatr</p></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/radiants/radiant_mareep.png" alt="Radiant Mareep, Flaaffy, Ampharos, Mega Ampharos"><figcaption><p>Mareep, Flaaffy, Ampharos, Mega Ampharos</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_espeon.png" alt="Radiant Espeon, Umbreon"><figcaption><p>Espeon, Umbreon</p></figcaption></figure>
@@ -170,6 +176,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 <figure><img src="../.gitbook/assets/radiants/radiant_buneary.png" alt="Radiant Buneary, Lopunny, Mega Lopunny"><figcaption><p>Buneary, Lopunny, Mega Lopunny</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_gible.png" alt="Radiant Gible, Gabite, Garchomp"><figcaption><p>Gible, Gabite, Garchomp</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/radiants/radiant_croagunk.png" alt="Radiant Croagunk, Toxicroak"><figcaption><p>Croagunk, Toxicroak</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_abomasnow.png" alt="Radiant Mega Abomasnow"><figcaption><p>Mega Abomasnow</p></figcaption></figure>
 
