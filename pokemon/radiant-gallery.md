@@ -28,6 +28,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 
 <figure><img src="../.gitbook/assets/radiants/radiant_rattata.png" alt="Radiant Rattata, Raticate, Alolan Rattata, Alolan Raticate"><figcaption><p>Rattata, Raticate, Alolan Rattata, Alolan Raticate</p></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/radiants/radiant_pichu.png" alt="Radiant Pichu, Pikachu, Raichu, Mega Raichu X, Mega Raichu Y, Alolan Raichu"><figcaption><p>Pichu, Pikachu, Raichu, Mega Raichu X, Mega Raichu Y, Alolan Raichu</p></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/radiants/radiant_igglybuff.png" alt="Radiant Igglybuff, Jigglypuff, Wigglytuff"><figcaption><p>Igglybuff, Jigglypuff, Wigglytuff</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_diglett.png" alt="Radiant Diglett, Dugtrio, Alolan Diglett, Alolan Dugtrio"><figcaption><p>Diglett, Dugtrio, Alolan Diglett, Alolan Dugtrio</p></figcaption></figure>
