@@ -54,6 +54,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 
 <figure><img src="../.gitbook/assets/radiants/radiant_lickitung.png" alt="Radiant Lickitung, Lickilicky"><figcaption><p>Lickitung, Lickilicky</p></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/radiants/radiant_tangela.png" alt="Radiant Tangela, Tangrowth"><figcaption><p>Tangela, Tangrowth</p></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/radiants/radiant_scyther.png" alt="Radiant Scyther, Scizor, Mega Scizor, Kleavor"><figcaption><p>Scyther, Scizor, Mega Scizor, Kleavor</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_magikarp.png" alt="Radiant Magikarp, Gyarados, Mega Gyarados"><figcaption><p>Magikarp, Gyarados, Mega Gyarados</p></figcaption></figure>
@@ -121,6 +123,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 <figure><img src="../.gitbook/assets/radiants/radiant_torchic.png" alt="Radiant Torchic, Combusken, Blaziken"><figcaption><p>Torchic, Combusken, Blaziken</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_mudkip.png" alt="Radiant Mudkip, Marshtomp, Swampert"><figcaption><p>Mudkip, Marshtomp, Swampert</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/radiants/radiant_wingull.png" alt="Radiant Wingull, Pelipper"><figcaption><p>Wingull, Pelipper</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_nincada.png" alt="Radiant Nincada, Ninjask"><figcaption><p>Nincada, Ninjask</p></figcaption></figure>
 
@@ -205,6 +209,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 <figure><img src="../.gitbook/assets/radiants/radiant_zorua.png" alt="Radiant Zorua, Zoroark, Hisuian Zorua, Hisuian Zoroark"><figcaption><p>Zorua, Zoroark, Hisuian Zorua, Hisuian Zoroark</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_emolga.png" alt="Radiant Emolga"><figcaption><p>Emolga</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/radiants/radiant_alomomola.png" alt="Radiant Alomomola"><figcaption><p>Alomomola</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_litwick.png" alt="Radiant Litwick, Lampent, Chandelure, Mega Chandelure"><figcaption><p>Litwick, Lampent, Chandelure, Mega Chandelure</p></figcaption></figure>
 
@@ -318,6 +324,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 
 <figure><img src="../.gitbook/assets/radiants/radiant_cetoddle.png" alt="Radiant Cetoddle, Cetitan"><figcaption><p>Cetoddle, Cetitan</p></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/radiants/radiant_veluza.png" alt="Radiant Veluza"><figcaption><p>Veluza</p></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/radiants/radiant_kingambit.png" alt="Radiant Halloween Kingambit"><figcaption><p>Halloween Kingambit</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_ironthorns.png" alt="Radiant Iron Thorns"><figcaption><p>Iron Thorns</p></figcaption></figure>
@@ -329,6 +337,10 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 <figure><img src="../.gitbook/assets/radiants/radiant_miraidon.png" alt="Radiant Miraidon"><figcaption><p>Miraidon</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_walkingwake.png" alt="Radiant Walking Wake"><figcaption><p>Walking Wake</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/radiants/radiant_poltchageist.png" alt="Radiant Poltchageist, Sinistcha"><figcaption><p>Poltchageist, Sinistcha</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/radiants/radiant_ironboulder.png" alt="Radiant Iron Boulder"><figcaption><p>Iron Boulder</p></figcaption></figure>
 
 {% endtab %}
 
