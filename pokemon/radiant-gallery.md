@@ -241,6 +241,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 
 <figure><img src="../.gitbook/assets/radiants/radiant_froakie.png" alt="Radiant Froakie, Frogadier, Greninja, Mega Greninja, Ash-Greninja"><figcaption><p>Froakie, Frogadier, Greninja, Mega Greninja, Ash-Greninja</p></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/radiants/radiant_inkay.png" alt="Radiant Inkay, Malamar, Mega Malamar"><figcaption><p>Inkay, Malamar, Mega Malamar</p></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/radiants/radiant_sylveon.png" alt="Radiant Sylveon"><figcaption><p>Sylveon</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_goomy.png" alt="Radiant Goomy, Sliggoo, Goodra, Hisuian Sliggoo, Hisuian Goodra"><figcaption><p>Goomy, Sliggoo, Goodra, Hisuian Sliggoo, Hisuian Goodra</p></figcaption></figure>
