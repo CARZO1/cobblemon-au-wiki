@@ -97,6 +97,7 @@ Every player on a winning team gets a **Raid Pouch**. Right-click it to open. Po
 * 💵 a **cash voucher** to redeem at the PokéMart
 * lots of goodies: EXP Candies, Rare Candies, stat candies, Ability Capsules and Patches, cheers, gems, diamonds, Netherite Scrap and Raid Shards
 * a stack of **Tera Shards**
+* 7 to 8 **evolution stones** and 16 to 24 **Bottles o' Enchanting**
 * bonus rolls that can include **Catching Charms**
 
 On top of that, every pouch rolls for these:

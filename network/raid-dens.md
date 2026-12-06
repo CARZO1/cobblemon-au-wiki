@@ -131,8 +131,9 @@ On top of that, every pouch rolls for these:
 | 🎯 [Catch Booster](../pokemon/catch-boosters.md) | | | | | | 3% |
 | 🔮 [Legendary Stone Shard](../pokemon/legendary-stone-shards.md) | | | | | | 0.01% |
 | 🪨 Evolution stones (one random type) | 1 to 2 | 1 to 2 | 1 to 2 | 3 to 4 | 3 to 4 | 5 to 6 |
+| 🧪 Bottles o' Enchanting | | | | 4 to 8 | 8 to 12 | 12 to 16 |
 
-On 4 to 6 star raids, Cash, BP and Catch Combo vouchers share one roll, so you get at most one of them per pouch. Every pouch also has some evolution stones, all of one random type, handy for filling a [Legendary Stone Shard](../pokemon/legendary-stone-shards.md).
+On 4 to 6 star raids, Cash, BP and Catch Combo vouchers share one roll, so you get at most one of them per pouch. Every pouch also has some evolution stones, all of one random type, handy for filling a [Legendary Stone Shard](../pokemon/legendary-stone-shards.md). From 4 stars up, every pouch also has Bottles o' Enchanting.
 
 Tera raids also drop extra Tera Shards.
 

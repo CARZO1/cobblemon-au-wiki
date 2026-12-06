@@ -120,7 +120,7 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 {% tab title="Gen 3" %}
 **Hoenn**
 
-<figure><img src="../.gitbook/assets/radiants/radiant_grovyle.png" alt="Radiant Grovyle, Sceptile"><figcaption><p>Grovyle, Sceptile</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/radiants/radiant_treecko.png" alt="Radiant Treecko, Grovyle, Sceptile"><figcaption><p>Treecko, Grovyle, Sceptile</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_torchic.png" alt="Radiant Torchic, Combusken, Blaziken"><figcaption><p>Torchic, Combusken, Blaziken</p></figcaption></figure>
 
@@ -358,6 +358,6 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 {% endtabs %}
 
 {% hint style="warning" %}
-**Not pictured yet:** Mega Blastoise, Zubat, Golbat, Crobat, Poliwag, Politoed, Mega Galarian Slowbro, Mega Slowbro, Treecko, Mega Sceptile, Mega Blaziken, Mega Swampert, Skitty, Mega Aggron, Bidoof, Riolu, Lucario, Skorupi, Drapion, Snover, Abomasnow, Sewaddle, Swadloon, Leavanny, Darmanitan (Zen), Vanillite, Vanillish, Vanilluxe, Helioptile, Heliolisk, Applin. These can still be Radiant, but their Radiant colours don't display properly at the moment, so there's no picture of them yet.
+**Not pictured yet:** Mega Blastoise, Zubat, Golbat, Crobat, Poliwag, Politoed, Mega Galarian Slowbro, Mega Slowbro, Mega Sceptile, Mega Blaziken, Mega Swampert, Skitty, Mega Aggron, Bidoof, Riolu, Lucario, Skorupi, Drapion, Snover, Abomasnow, Sewaddle, Swadloon, Leavanny, Darmanitan (Zen), Vanillite, Vanillish, Vanilluxe, Helioptile, Heliolisk, Applin. These can still be Radiant, but their Radiant colours don't display properly at the moment, so there's no picture of them yet.
 {% endhint %}
 <!-- GENERATED END -->

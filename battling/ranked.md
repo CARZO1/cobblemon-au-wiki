@@ -21,28 +21,30 @@ Type `/ranked` to open the Ranked menu and join the queue. You'll be matched aga
 
 * You can queue from either server. Ranked battles take place on the **Hub**, so you'll be moved there for the match.
 * Your team has to follow the rules of the current season's format. The menu shows what's allowed.
-* Tera is allowed in National Dex seasons. You'll need a **Tera Orb** for it.
+* Tera is allowed in National Dex doubles and Gen 9 OU. You'll need a **Tera Orb** for it.
+* Dynamax is allowed in Gen 8 OU.
 
 ***
 
 ## 🗓️ Seasons
 
-A ranked season lasts **one month**. **Season 1 ends on 31 October.** After that, a new season starts on the 1st of every month.
-
-National Dex is played every second month, with a different format in between:
+A ranked season lasts **one month**, and a new season starts on the 1st of every month. Each season has its own format:
 
 | Month | Format |
 | --- | --- |
-| November | National Dex |
-| December | Ubers |
-| January | National Dex |
+| December 2026 | Ubers |
+| January 2027 | National Dex |
 | February | Gen 7 OU |
 | March | National Dex |
 | April | Pokémon Champions |
-| May | National Dex |
+| May | Gen 9 OU |
 | June | Monotype |
 | July | National Dex |
 | August | Ubers |
+| September | Gen 8 OU |
+| October | Pokémon Champions |
+| November | National Dex |
+| December | Gen 7 OU |
 
 When a season ends:
 
