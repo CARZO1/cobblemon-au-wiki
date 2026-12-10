@@ -2,7 +2,7 @@
 description: Team up to take on 1 to 6 star raid bosses at Raid Dens around the world.
 ---
 
-<!-- Sources: test-server/config/cobblemonraiddens/common.json5 (spawning, tier weights 12.26/20.43/34.06/27.25/5/1/0, reset_time 7200 s, cycle_mode ALL, retry_failed_raids false, sync_rewards, reward_distribution random) and tier_{one..six}.json5 (players, cheers, party size, lives, boss/reward level, IVs, catch_rate, ha_rate 0.2, raid_ai, tier 5/6 default script, mark_titan), identical to network/_upload/{hub,survival}/config/cobblemonraiddens apart from formatting;
+<!-- Sources: test-server/config/cobblemonraiddens/common.json5 (spawning, tier weights 12.26/20.43/34.06/27.25/5/1/0, reset_time 7200 s, cycle_mode ALL, retry_failed_raids false, sync_rewards, reward_distribution random) and tier_{one..six}.json5 (players, cheers, party size, lives, boss/reward level, IVs, catch_rate, ha_rate 0.2, raid_ai, default scripts + HP set by dev/tools/set_raid_balance.py 8 Dec 2026, mark_titan), identical to network/_upload/{hub,survival}/config/cobblemonraiddens apart from formatting;
 test-server/config/openloader/packs/cobblemonau_raids.zip (30 Mega tier 6 bosses at weight 20, Eternal Floette weight 5, pseudo-legendary t6 bosses weight 0; tier 1-6 loot tables built by dev/tools/build_raid_loot.py, see network/docs/RAID-REWARDS.md for every chance), config/commandaliases/redeem.json (/redeem and /redeem combo for raid vouchers), blacklist.json5 (banned moves/abilities), raid rules config (Mega stripped from rewards), owner FAQ (claim bypass). Screenshot: Media/screenshots/raid.png (staff name tag blurred in the wiki copy). -->
 
 # Raid Dens
@@ -74,15 +74,18 @@ When the boss goes down, everyone gets a **Raid Pouch** and a chance to **catch 
 
 | Tier | Boss level | Boss HP | Catch chance | Pokémon you catch |
 | --- | --- | --- | --- | --- |
-| ⭐ 1 | 12 | 6x | 100% | Level 12 |
-| ⭐⭐ 2 | 25 | 8x | 100% | Level 25, 1 perfect IV |
-| ⭐⭐⭐ 3 | 40 | 12x | 80% | Level 40, 2 perfect IVs |
-| ⭐⭐⭐⭐ 4 | 55 | 18x | 70% | Level 55, 3 perfect IVs |
-| ⭐⭐⭐⭐⭐ 5 | 90 | 40x | 50% | Level 70, 4 perfect IVs |
-| ⭐⭐⭐⭐⭐⭐ 6 | 100 | 48x | 25% | Level 80, 5 perfect IVs, Titan mark |
+| ⭐ 1 | 12 | 5x | 100% | Level 12 |
+| ⭐⭐ 2 | 25 | 7x | 100% | Level 25, 1 perfect IV |
+| ⭐⭐⭐ 3 | 40 | 10x | 80% | Level 40, 2 perfect IVs |
+| ⭐⭐⭐⭐ 4 | 55 | 15x | 70% | Level 55, 3 perfect IVs |
+| ⭐⭐⭐⭐⭐ 5 | 90 | 35x | 50% | Level 70, 4 perfect IVs |
+| ⭐⭐⭐⭐⭐⭐ 6 | 100 | 42x | 25% | Level 80, 5 perfect IVs, Titan mark |
 
 * Every raid boss has a **20%** chance to have its hidden ability, and uses the normal shiny odds.
-* **5 and 6 star** bosses fight smarter. At half HP they wipe your team's stat boosts and raise their own Defence and Sp. Def.
+* From **3 stars** up, bosses fight back as their HP drops:
+  * they **wipe your team's stat boosts** (and any cheer still active), and **shake off their own stat drops and status**: 3 star at half HP, 5 and 6 star at 75% and half HP, 6 star again at 25%;
+  * **4, 5 and 6 star** bosses put up a **shield** at half HP: it raises their Defence and Sp. Def and stops new status conditions. 4 and 5 star shields break at 25% HP; a 6 star shield stays up to the end;
+  * **5 and 6 star** bosses also toughen up at half HP (+1 Defence and Sp. Def).
 * Pokémon you catch from a raid come in their **normal form**. A Mega boss won't stay Mega Evolved.
 
 ***

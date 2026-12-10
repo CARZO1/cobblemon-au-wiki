@@ -1,18 +1,26 @@
 ---
-description: Climb Mt. Coronet, beat Team Galactic, then fight Dialga and Palkia yourself at Spear Pillar.
+description: Two legendary fights you take on yourself. Climb Mt. Coronet for Dialga and Palkia, or break Team Rocket for the Legendary Birds.
 ---
 
 <!-- Sources: network/docs/WORLD-BOSS.md (owner's hand-off: trial order, tickets, lobby, the fight, downed/revive, barriers, rewards, win lock),
 worldboss 0.4.4 jar data/worldboss/worldboss/dialga_palkia.json (time limits 1320/1200/1080 s for 2/3/4 fighters, a lone fighter gets the 2-fighter clock, rangedScale 0.4, reward extras and chances, eligibility 1.5% damage or 40% on your feet) and loot_table/rewards/dialga_{participant,mvp}.json,
-config/worldboss/config.json (tickets $75,000, 1 to 4 fighters since worldboss 0.5.3 with minFighters 1, scaleAtLeast 2 = a solo fight is the 2-player boss, 60 s lobby, 10 s when full, 3 day wait after a loss, a win locks the boss for good),
-config/worldboss/trial.json as uploaded to the hub 18 Nov 2026 (9 tablets, 3 shrines, 5 machines, Mars singles / Jupiter doubles / Saturn triples at level 100 with no bag items, Cyrus doubles with the player's team at 50 and his at 70, hints after 3 and 6 wrong tries, no Sealed Door).
-Owner 18 Nov: leave out the Articuno, Zapdos and Moltres fight (not live). Owner 23 Nov: solo allowed, "the same difficulty as it is for 2 players". The second phase is left out on purpose: it's a surprise. -->
+worldboss 0.7.0 data/worldboss/worldboss/kanto_birds.json (time limits 1500/1380/1260 s, Articuno, Zapdos and Moltres one at a time, the same rewards without the Adamant Crystal and Lustrous Globe, plus a 20% Fusion Engine: worldboss 0.7.3, anyone can use it, never used up; what it makes is the surprise, so the page leaves it to the tooltip) and loot_table/rewards/kanto_birds_{participant,mvp}.json,
+config/worldboss/config.json (tickets $75,000 for either boss, 1 to 4 fighters at both arenas with minFighters 1, scaleAtLeast 2 = a solo fight is the 2-player boss, 60 s lobby, 10 s when full, 3 day wait after a loss, a win locks that boss for good),
+config/worldboss/trial.json as uploaded to the hub 18 Nov 2026 (9 tablets, 3 shrines, 5 machines, Mars singles / Jupiter doubles / Saturn triples at level 100 with no bag items, Cyrus doubles with the player's team at 50 and his at 70, hints after 3 and 6 wrong tries, no Sealed Door),
+config/worldboss/rocket.json on the test-server 9 Dec 2026 (the Team Rocket trial: hideouts in any order; grunts six Pokemon each (0.7.3); battles keep their damage on the team (0.7.3); Celadon = grunts, Rocket Voltorb Flip, Rocket Slots, the elevator, Proton's door lock, Proton singles; Mahogany = statues, password grunts and doors, the Electrode generator, Ariana doubles; Silph Co. = grunts, ten machines, Archer triples; Giovanni needs every grunt, all three admins and his door's riddle, doubles at 50 vs 70).
+Owner 23 Nov: solo allowed, "the same difficulty as it is for 2 players". The bosses' later phases are left out on purpose: they're a surprise. Never print the riddle's answer. -->
 
 # World Bosses
 
 {% hint style="info" %}
-<p align="center">World Bosses are legendary Pokémon you fight <strong>yourself</strong>, with a sword, a bow and quick feet. Climb Mt. Coronet, get past Team Galactic, then take on <strong>Dialga and Palkia at the same time</strong> at Spear Pillar on your own or with up to 3 friends.</p>
+<p align="center">World Bosses are legendary Pokémon you fight <strong>yourself</strong>, with a sword, a bow and quick feet. There are two: <strong>Dialga and Palkia</strong> at Spear Pillar, and <strong>the Legendary Birds</strong> on the roof of Silph Co. Take them on alone or with up to 3 friends.</p>
 {% endhint %}
+
+| | 🕰️ Dialga & Palkia | 🐦 The Legendary Birds |
+| --- | --- | --- |
+| 🗺️ **Trial** | The Mt. Coronet trial (Sinnoh) | The Team Rocket trial (Kanto and Johto) |
+| 👑 **Gatekeeper** | Cyrus | Giovanni |
+| 🏟️ **Arena** | Spear Pillar, at the summit of Mt. Coronet | The roof of Silph Co., Saffron City |
 
 ***
 
@@ -20,33 +28,33 @@ Owner 18 Nov: leave out the Articuno, Zapdos and Moltres fight (not live). Owner
 
 {% stepper %}
 {% step %}
-### Climb Mt. Coronet
+### Finish a trial
 
-Finish the Mt. Coronet trial: read the ancient tablets, wake the three lake guardians, shut down Team Galactic's machines and beat its three commanders. You only do this once.
+Each boss has its own trial: the Mt. Coronet trial for Dialga and Palkia, the Team Rocket trial for the Legendary Birds. You only do each one once.
 {% endstep %}
 
 {% step %}
-### Beat Cyrus
+### Beat the gatekeeper
 
-Cyrus waits at Spear Pillar on the summit. Beat him once and you can buy tickets for good.
+Cyrus waits at Spear Pillar, Giovanni in the president's office of Silph Co. Beat either one and you can buy tickets for good.
 {% endstep %}
 
 {% step %}
 ### Buy a ticket
 
-Type `/worldboss ticket buy`. Each ticket costs **$75,000**.
+Type `/worldboss ticket buy`. Each ticket costs **$75,000**, and it works for either boss.
 {% endstep %}
 
 {% step %}
 ### Ready up with your team
 
-Stand on the summit of Mt. Coronet with a ticket and type `/worldboss ready`. Fights take **1 to 4 players**, so you can go in alone if you're brave enough.
+With a ticket, stand at the boss's entrance (the summit of Mt. Coronet, or the roof access on Silph Co.'s top floor) and type `/worldboss ready`. Fights take **1 to 4 players**, so you can go in alone if you're brave enough. You can only ready up at an entrance whose gatekeeper you've beaten.
 {% endstep %}
 
 {% step %}
 ### Bring them down
 
-Beat Dialga and Palkia before the timer runs out.
+Beat the boss before the timer runs out.
 {% endstep %}
 {% endstepper %}
 
@@ -67,7 +75,7 @@ Mt. Coronet is the great mountain in the middle of Sinnoh, with Oreburgh, Eterna
 Right-click a commander or Cyrus to battle them. You need to be standing right next to them.
 
 {% hint style="success" %}
-📖 Type `/worldboss trial` to open your journal: every inscription you've read, the hints you've earned, the machines, the commanders and what to do next.
+📖 Type `/worldboss journal spear_pillar` to open your journal: every inscription you've read, the hints you've earned, the machines, the commanders and what to do next.
 {% endhint %}
 
 {% hint style="info" %}
@@ -82,14 +90,82 @@ Right-click a commander or Cyrus to battle them. You need to be standing right n
 | 📈 **Levels** | Everyone at level 100 | Your team at level 50, his at level 70 |
 | 🎒 **Bag items** | Not allowed | Not allowed |
 | 📏 **Gym rules** | Yes | Yes |
+| 🩹 **Afterwards** | Your team keeps its damage | Your team keeps its damage |
 
-The [gym rules](../battling/gyms.md#gym-rules) apply to every trial battle, so you can bring at most 2 Legendary or Mythical Pokémon. Expect tough teams: every commander has legendaries of their own.
+The [gym rules](../battling/gyms.md#gym-rules) apply to every trial battle, so you can bring at most 2 Legendary or Mythical Pokémon. Expect tough teams: every commander has legendaries of their own. Trial battles don't heal your team, so heal up between them.
+
+***
+
+## 🚀 The Team Rocket trial
+
+Team Rocket has caged Articuno, Zapdos and Moltres and is forcing them into a machine on the roof of Silph Co. Break into Team Rocket's three hideouts, then face Giovanni.
+
+All three hideouts are on the Kanto and Johto map: **under the Celadon Game Corner** (Celadon City), **under Mahogany Town** (Johto) and **inside Silph Co.** (Saffron City). The quickest way there is the gym warps in `/gyms`: Celadon is Erika's town, Saffron is Sabrina's and Mahogany is Pryce's. If you haven't unlocked those gyms yet, warp to one you have and travel from there.
+
+You can do the hideouts **in any order**. Walk into one and you'll get a message with a link to your dossier.
+
+{% hint style="success" %}
+📖 Type `/worldboss journal team_rocket` to open your **Team Rocket dossier**: a checklist for every hideout that shows what you've done, what to do next and how. It also remembers any password a grunt gives up.
+{% endhint %}
+
+### 🎰 Celadon Game Corner Hideout
+
+| Step | What to do |
+| --- | --- |
+| 🌀 **The maze floor** | Find your way through Team Rocket's spinning tiles. |
+| ⚔️ **A Rocket Grunt** | Beat the grunt on the maze floor. |
+| 🎰 **Team Rocket's machines** | Beat **Rocket Voltorb Flip** (flip every 2 and 3, and never a Voltorb) and **Rocket Slots** (stop each reel to line up 7, 7, 7). |
+| 🛗 **The elevator** | It only takes you down once you've beaten the grunt and both machines. |
+| ⚔️ **Another grunt** | Beat the grunt on the lower floor. |
+| 🔒 **Admin Proton's door** | Press the light beside the door: its lock is a harder Voltorb Flip. Win it once and the door opens for you from then on. |
+| 👤 **Admin Proton** | Beat Proton to clear the hideout. |
+
+### ❄️ Mahogany Hideout
+
+| Step | What to do |
+| --- | --- |
+| 🐱 **Persian statues** | The statues watch the halls, and red lines on the floor show where each one is looking. Step into a statue's gaze and a Rocket Grunt attacks: win and that statue leaves you alone, lose and you're marched back to the entrance. |
+| ⚔️ **Two Rocket Grunts** | Grunts talk when they lose. Each one gives up a password. |
+| 🔑 **Two password doors** | Right-click a door and type its password. Your dossier keeps every password you've learned. |
+| ⚡ **The Electrode generator** | Click the Electrodes in the generator room to knock them out before they discharge. |
+| 👤 **Admin Ariana** | Beat Ariana to clear the hideout. |
+
+### 🏢 Silph Co.
+
+| Step | What to do |
+| --- | --- |
+| ⚔️ **Two Rocket Grunts** | Beat both grunts in the building. |
+| 🔧 **Ten sabotaged machines** | Team Rocket has broken Silph Co.'s security panel, teleporters, power relays and lab vents. Fix them all, each with its own puzzle. |
+| 👤 **Admin Archer** | Beat Archer to clear the hideout. |
+
+### 👑 Giovanni
+
+Giovanni only sees players who have beaten **every Rocket Grunt** and **all three admins**. His office is behind a door with a riddle on it: right-click the door to read it. Your party is the answer.
+
+Beat Giovanni and you can buy tickets, and ready up at the roof access on his floor.
+
+### Battle rules
+
+| | Grunts | Admins | Giovanni |
+| --- | --- | --- | --- |
+| 🎯 **Format** | Singles | Proton: singles. Ariana: doubles. Archer: a **triple battle** | Doubles |
+| 📈 **Levels** | Everyone at level 100 | Everyone at level 100 | Your team at level 50, his at level 70 |
+| 🎒 **Bag items** | Not allowed | Not allowed | Not allowed |
+| 📏 **Gym rules** | Yes | Yes | Yes |
+| 🩹 **Afterwards** | Your team keeps its damage | Your team keeps its damage | Your team keeps its damage |
+
+Right-click a grunt, an admin or Giovanni to battle them. You need to be standing right next to them.
+
+{% hint style="warning" %}
+🩹 Trial battles don't heal your team. Lost HP, fainted Pokémon, burns, poison and used PP all carry over, so heal up between battles.
+{% endhint %}
 
 ***
 
 ## 🎟️ Tickets
 
-* Type `/worldboss ticket buy [amount]` to buy tickets for **$75,000** each. You can buy them once you've beaten Cyrus.
+* Type `/worldboss ticket buy [amount]` to buy tickets for **$75,000** each. You can buy them once you've beaten Cyrus or Giovanni.
+* A ticket works for either boss.
 * Your tickets are bound to you, so nobody else can use them.
 * A ticket is only used up when a fight actually starts. If the fight is called off, or the server restarts in the middle of it, you get your ticket back.
 
@@ -97,23 +173,25 @@ The [gym rules](../battling/gyms.md#gym-rules) apply to every trial battle, so y
 
 ## 🌀 Starting a fight
 
-* Stand on the **summit of Mt. Coronet** with a ticket and type `/worldboss ready`.
-* The first player to ready up opens a **60 second** lobby. If nobody else readies up, you fight on your own. Anyone else at the summit can ready up to join, and the countdown drops to 10 seconds once all 4 spots are full.
+* Stand at the boss's entrance with a ticket and type `/worldboss ready`: the **summit of Mt. Coronet** for Dialga and Palkia, the **roof access** on Silph Co.'s top floor for the Legendary Birds.
+* The first player to ready up opens a **60 second** lobby. If nobody else readies up, you fight on your own. Anyone else at the same entrance can ready up to join, and the countdown drops to 10 seconds once all 4 spots are full.
 * Changed your mind? `/worldboss unready` before the fight starts.
 * Missed the start? For the first 90 seconds of a fight, players with a ticket can still ready up into a free spot.
-* **One group at a time.** While a group is fighting, nobody else can get into Spear Pillar. You'll get a message in chat when it's free again.
+* **One group at a time** at each arena. While a group is fighting, nobody else can get in. You'll get a message in chat when it's free again.
 
 ***
 
 ## ⚔️ The fight
 
-Dialga and Palkia come down through portals at Spear Pillar **together**. Each has its own health bar, and a third bar counts down your time.
+**Dialga and Palkia** come down through portals at Spear Pillar **together**. Each has its own health bar, and a third bar counts down your time.
 
-| Players | Time limit |
-| --- | --- |
-| 1 or 2 | 22 minutes |
-| 3 | 20 minutes |
-| 4 | 18 minutes |
+**The Legendary Birds** come one at a time on the roof of Silph Co., in a storm: **Articuno**, then **Zapdos**, then **Moltres**. Team Rocket's machine in the middle of the roof is still running, so don't celebrate too early.
+
+| Players | Dialga & Palkia | The Legendary Birds |
+| --- | --- | --- |
+| 1 or 2 | 22 minutes | 25 minutes |
+| 3 | 20 minutes | 23 minutes |
+| 4 | 18 minutes | 21 minutes |
 
 If the timer runs out, the legends escape.
 
@@ -129,7 +207,7 @@ The fight scales with how many of you there are. Every extra player makes the le
 Smaller groups get more time to make up for it. Once a player is out of the fight, the legends ease off a little to match, but never below what a team of two would face. Their health is set when the fight starts, and a third or fourth player who joins late adds to it.
 
 {% hint style="warning" %}
-⚔️ **Going solo?** The legends don't get any easier: you face exactly what a team of two would, with the same 22 minutes, and there's nobody to revive you. It's meant for players who know the fight well.
+⚔️ **Going solo?** The legends don't get any easier: you face exactly what a team of two would, with the same time limit, and there's nobody to revive you. It's meant for players who know the fight well.
 {% endhint %}
 
 ### Hurting them
@@ -156,13 +234,13 @@ Nobody dies in a World Boss fight. A hit that would kill you **knocks you down**
 
 ### Barriers
 
-At certain points, each legend shields itself and starts to heal: Dialga's **Adamant Barrier** and Palkia's **Lustrous Barrier**. Glowing crystals rise around the arena. Smash them all with swords or balms to shatter the barrier. The boss is then stunned for a few seconds and takes **1.5 times damage**, so hit it hard.
+At certain points, each legend shields itself and starts to heal, such as Dialga's **Adamant Barrier**, Palkia's **Lustrous Barrier**, Articuno's **Glacial Shell** and Zapdos' **Storm Grid**. Glowing crystals rise around the arena. Smash them all with swords or balms to shatter the barrier. The boss is then stunned for a few seconds and takes **1.5 times damage**, so hit it hard.
 
 The legends keep attacking the whole time, so split your team between dodging and smashing.
 
 ### One down, one to go
 
-When one legend falls, it stays down, and the other one is **enraged** and gets faster. Bring down the second one to win.
+At Spear Pillar, when one legend falls it stays down, and the other one is **enraged** and gets faster. Bring down the second one to win. On the roof of Silph Co., each bird that falls makes way for the next.
 
 ***
 
@@ -170,7 +248,7 @@ When one legend falls, it stays down, and the other one is **enraged** and gets 
 
 To get rewards you need to be online when the fight ends, and either deal at least **1.5% of the damage** or spend **40% of the fight on your feet**. Damage to barrier crystals counts.
 
-Everyone who qualifies on a winning team gets:
+Both bosses pay almost the same rewards. Everyone who qualifies on a winning team gets:
 
 | Reward | Chance |
 | --- | --- |
@@ -181,8 +259,9 @@ Everyone who qualifies on a winning team gets:
 | 🔑 2 Mega Stone Crate keys | Always |
 | 🔑 A Hat, Shiny or Legendary Crate key | Always (Hat 75%, Shiny 20%, Legendary 5%) |
 | 🟣 Master Ball | 60% |
-| 💎 Adamant Crystal | 35% |
-| 🔮 Lustrous Globe | 35% |
+| 💎 Adamant Crystal (Dialga & Palkia only) | 35% |
+| 🔮 Lustrous Globe (Dialga & Palkia only) | 35% |
+| ⚙️ Fusion Engine (Legendary Birds only) | 20% |
 | 🧸 Plushie Crate key | 20% |
 | 🪙 2 Relic Coin Sacks | 20% |
 | 🔑 Paradox Crate key | 15% |
@@ -199,11 +278,15 @@ The **top 3 players by damage** also get **$25,000**, a [Catch Booster](../pokem
 | 🥈 2nd | Great Shiny Incense |
 | 🥉 3rd | Shiny Incense |
 
+{% hint style="info" %}
+⚙️ The **Fusion Engine** is Team Rocket's machine from the roof of Silph Co. Its tooltip tells you what it does. It's never used up, and you can trade or sell it.
+{% endhint %}
+
 ***
 
 ## 🔒 Win once, or wait and try again
 
-* **Win** and you've beaten Dialga and Palkia for good. You can't fight them again for rewards.
+* **Win** and you've beaten that boss for good. You can't fight it again for rewards, but the other boss is still yours to beat.
 * **Lose** (the timer runs out or everyone goes down) and everyone in that fight waits **3 days** before they can try again. Leaving a fight early counts as a loss for you, even if your team goes on to win.
 * `/worldboss` shows how long you have left to wait.
 
@@ -213,16 +296,18 @@ The **top 3 players by damage** also get **$25,000**, a [Catch Booster](../pokem
 
 | Command | What it does |
 | --- | --- |
-| `/worldboss` | Your World Boss status: tickets, Cyrus, bosses you've beaten and any wait |
-| `/worldboss trial` | Open your Mt. Coronet journal |
+| `/worldboss` | Your World Boss status: tickets, Cyrus, Giovanni, bosses you've beaten and any wait |
+| `/worldboss journal` | List your journals |
+| `/worldboss journal spear_pillar` | Open your Mt. Coronet journal |
+| `/worldboss journal team_rocket` | Open your Team Rocket dossier |
 | `/worldboss ticket` | How many tickets you're carrying, and whether you can buy more |
 | `/worldboss ticket buy [amount]` | Buy tickets ($75,000 each, up to 8 at a time) |
-| `/worldboss ready` | Ready up for the next fight (on the summit) |
+| `/worldboss ready` | Ready up for the next fight (at the summit or Silph Co.'s roof access) |
 | `/worldboss unready` | Leave the lobby before the fight starts |
-| `/worldboss join` | Go to the Spear Pillar lobby from the summit, when it's open |
+| `/worldboss join` | Go to the arena's lobby from its entrance, when it's open |
 | `/worldboss leave` | Leave a fight you're in |
 
-The commanders and Cyrus don't have a command: right-click them to battle.
+The commanders, Cyrus, Team Rocket's grunts and admins and Giovanni don't have a command: right-click them to battle.
 
 {% hint style="info" %}
 💡 Before you ready up: put on your best enchanted armour, bring a sharp sword and some food, and agree with your team on who goes for the crystals when a barrier goes up.
