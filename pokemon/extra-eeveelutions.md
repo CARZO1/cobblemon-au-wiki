@@ -7,6 +7,7 @@ data/cobblemon/species_additions/.../eevee.json (evolution requirements), data/c
 data/cobblemon/spawn_pool_world/*.json (wild spawns), assets/cobblemon/lang/en_us.json (names).
 Renders: dev/tools/render_eeveelutions.py --wiki <this repo> (normal left, shiny right).
 Bans: the gym ban config (Evereon, Aereon), the Battle Tower ban config (Evereon), network/_upload/*/config/gogyms/rules.json (Evereon).
+Evereon's abilities: our evereon_nerf.zip (species_additions, 8 Dec 2026) removes the mod's hidden Pure Power.
 NOTE: the spreadsheet's per-species stat tabs differ from the mod's data; this page uses the mod's numbers. -->
 
 # Extra Eeveelutions
@@ -70,7 +71,7 @@ NOTE: the spreadsheet's per-species stat tabs differ from the mod's data; this p
 | **Wyveon** | Dragon | 85 | 100 | 90 | 110 | 75 | 95 | 555 | Rivalry, Overcoat, *Rock Head* |
 | **Dungeon** | Ground | 75 | 115 | 100 | 70 | 75 | 60 | 495 | Arena Trap, Own Tempo, *Mold Breaker* |
 | **Eeveeon** | Normal | 85 | 105 | 85 | 100 | 95 | 110 | 580 | Adaptability, Anticipation, *Normalize* |
-| **Evereon** | Normal | 98 | 115 | 90 | 115 | 90 | 92 | 600 | Protean, Libero, *Pure Power* |
+| **Evereon** | Normal | 98 | 115 | 90 | 115 | 90 | 92 | 600 | Protean, Libero (no hidden ability) |
 
 ***
 
