@@ -89,10 +89,10 @@ Right-click a commander or Cyrus to battle them. You need to be standing right n
 | 🎯 **Format** | Mars: singles. Jupiter: doubles. Saturn: a **triple battle** | Doubles |
 | 📈 **Levels** | Everyone at level 100 | Your team at level 50, his at level 70 |
 | 🎒 **Bag items** | Not allowed | Not allowed |
-| 📏 **Gym rules** | Yes | Yes |
+| 📏 **Gym rules** | Yes | No |
 | 🩹 **Afterwards** | Your team keeps its damage | Your team keeps its damage |
 
-The [gym rules](../battling/gyms.md#gym-rules) apply to every trial battle, so you can bring at most 2 Legendary or Mythical Pokémon. Expect tough teams: every commander has legendaries of their own. Trial battles don't heal your team, so heal up between them.
+The [gym rules](../battling/gyms.md#gym-rules) apply to the commanders, so you can bring at most 2 Legendary or Mythical Pokémon against them. Expect tough teams: every commander has legendaries of their own. Cyrus has no gym rules: bring your strongest team. Trial battles don't heal your team, so heal up between them.
 
 ***
 
@@ -151,10 +151,10 @@ Beat Giovanni and you can buy tickets, and ready up at the roof access on his fl
 | 🎯 **Format** | Singles | Proton: singles. Ariana: doubles. Archer: a **triple battle** | Doubles |
 | 📈 **Levels** | Everyone at level 100 | Everyone at level 100 | Your team at level 50, his at level 70 |
 | 🎒 **Bag items** | Not allowed | Not allowed | Not allowed |
-| 📏 **Gym rules** | Yes | Yes | Yes |
+| 📏 **Gym rules** | Yes | Yes | No |
 | 🩹 **Afterwards** | Your team keeps its damage | Your team keeps its damage | Your team keeps its damage |
 
-Right-click a grunt, an admin or Giovanni to battle them. You need to be standing right next to them.
+Right-click a grunt, an admin or Giovanni to battle them. You need to be standing right next to them. Giovanni, like Cyrus, has no gym rules: bring your strongest team.
 
 {% hint style="warning" %}
 🩹 Trial battles don't heal your team. Lost HP, fainted Pokémon, burns, poison and used PP all carry over, so heal up between battles.

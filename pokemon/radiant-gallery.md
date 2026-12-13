@@ -64,7 +64,7 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 
 <figure><img src="../.gitbook/assets/radiants/radiant_lapras.png" alt="Radiant Lapras"><figcaption><p>Lapras</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/radiants/radiant_vaporeon.png" alt="Radiant Vaporeon, Jolteon, Flareon"><figcaption><p>Vaporeon, Jolteon, Flareon</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/radiants/radiant_eevee.png" alt="Radiant Eevee, Vaporeon, Jolteon, Flareon"><figcaption><p>Eevee, Vaporeon, Jolteon, Flareon</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_porygon.png" alt="Radiant Porygon, Porygon2, Porygon-Z"><figcaption><p>Porygon, Porygon2, Porygon-Z</p></figcaption></figure>
 
@@ -218,6 +218,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 
 <figure><img src="../.gitbook/assets/radiants/radiant_axew.png" alt="Radiant Axew, Fraxure, Haxorus"><figcaption><p>Axew, Fraxure, Haxorus</p></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/radiants/radiant_pawniard.png" alt="Radiant Pawniard, Bisharp, Kingambit, Halloween Kingambit"><figcaption><p>Pawniard, Bisharp, Kingambit, Halloween Kingambit</p></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/radiants/radiant_durant.png" alt="Radiant Durant"><figcaption><p>Durant</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_reshiram.png" alt="Radiant Reshiram"><figcaption><p>Reshiram</p></figcaption></figure>
@@ -329,8 +331,6 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 <figure><img src="../.gitbook/assets/radiants/radiant_cetoddle.png" alt="Radiant Cetoddle, Cetitan"><figcaption><p>Cetoddle, Cetitan</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_veluza.png" alt="Radiant Veluza"><figcaption><p>Veluza</p></figcaption></figure>
-
-<figure><img src="../.gitbook/assets/radiants/radiant_kingambit.png" alt="Radiant Halloween Kingambit"><figcaption><p>Halloween Kingambit</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_ironthorns.png" alt="Radiant Iron Thorns"><figcaption><p>Iron Thorns</p></figcaption></figure>
 
