@@ -279,7 +279,7 @@ The **top 3 players by damage** also get **$25,000**, a [Catch Booster](../pokem
 | 🥉 3rd | Shiny Incense |
 
 {% hint style="info" %}
-⚙️ The **Fusion Engine** is Team Rocket's machine from the roof of Silph Co. Its tooltip tells you what it does. It's never used up, and you can trade or sell it.
+⚙️ The **Fusion Engine** is Team Rocket's machine from the roof of Silph Co. Its tooltip tells you what it does. It works on the hub and on survival. It's never used up, and you can trade or sell it. If your inventory is full when you win one, it waits for you: type `/worldboss claim` on either server.
 {% endhint %}
 
 ***
@@ -297,7 +297,7 @@ The **top 3 players by damage** also get **$25,000**, a [Catch Booster](../pokem
 | Command | What it does |
 | --- | --- |
 | `/worldboss` | Your World Boss status: tickets, Cyrus, Giovanni, bosses you've beaten and any wait |
-| `/worldboss journal` | List your journals |
+| `/worldboss journal` | List your journals (this and the two below also work on survival) |
 | `/worldboss journal spear_pillar` | Open your Mt. Coronet journal |
 | `/worldboss journal team_rocket` | Open your Team Rocket dossier |
 | `/worldboss ticket` | How many tickets you're carrying, and whether you can buy more |
@@ -306,6 +306,7 @@ The **top 3 players by damage** also get **$25,000**, a [Catch Booster](../pokem
 | `/worldboss unready` | Leave the lobby before the fight starts |
 | `/worldboss join` | Go to the arena's lobby from its entrance, when it's open |
 | `/worldboss leave` | Leave a fight you're in |
+| `/worldboss claim` | Pick up a boss item that didn't fit in your inventory (any server) |
 
 The commanders, Cyrus, Team Rocket's grunts and admins and Giovanni don't have a command: right-click them to battle.
 

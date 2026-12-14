@@ -2,7 +2,7 @@
 description: Server ranks, the Supporter rank, and how to claim your rewards.
 ---
 
-<!-- Sources: network/docs/store-rank-category.html (rank order, cumulative bonus, /rankbonus on Hub), network/_upload/hub/config/commandaliases/rankbonus.json, test-server/config/commandaliases/supporter.json (lounge), network/docs/BATTLE-TOWER-DEPLOY.md (cobblemonau.battletower.free), dev/pokemorph-standalone (perk node).
+<!-- Sources: network/docs/store-rank-category.html (rank order, cumulative bonus, /rankbonus on Hub), network/_upload/hub/config/commandaliases/rankbonus.json, test-server/config/commandaliases/supporter.json (lounge), network/docs/BATTLE-TOWER-DEPLOY.md (cobblemonau.battletower.free), dev/pokemorph-standalone (perk node), network/docs/BATTLE-FACTORY.md (the Factory also accepts cobblemonau.battletower.free).
 Rank badges: network/_upload/cobblemonau_resourcepack.zip assets/minecraft/textures/ranks/*.png (copied to .gitbook/assets/ranks). Store links from the owner (24 Oct). No prices by owner request. -->
 
 # Ranks / Supporter
@@ -56,7 +56,7 @@ Supporter is a monthly rank that sits alongside the normal ranks. Supporters get
 | --- | --- |
 | 🦋 **PokéMorph** | Type `/pokemorph <1-6>` to turn into a Pokémon from your party. Flying Pokémon can fly in the overworld and on the Hub. `/pokemorph clear` turns you back. |
 | 🛋️ **Supporter Lounge** | A private area on the Hub. Type `/supporter` to go there. |
-| 🗼 **Free Battle Tower runs** | Start a new Battle Tower run without paying the entry fee. |
+| 🗼 **Free Battle Tower and Battle Factory runs** | Start a new Battle Tower or Battle Factory run without paying the entry fee. |
 | 📦 **Monthly Supporter kit** | Includes a Supporter Crate key, a Silver Bottle Cap Crate key and a claim block voucher. |
 
 ***

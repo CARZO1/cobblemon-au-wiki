@@ -55,8 +55,9 @@ Mythicals only live in a few places, so pick your spot carefully:
 | 🏜️ Desert | Genesect, Zeraora |
 | ⛰️ Mountains (open sky) | Jirachi |
 | 🔥 Savanna and volcanic biomes | Victini |
-| 🌊 River (near water) | Volcanion |
+| 🌵 Dry biomes like deserts, near water or lava | Volcanion |
 | ⛏️ **Anywhere underground below Y 30** | Diancie |
+| ⛏️ Underground near water, lava or obsidian | Volcanion |
 | 🌑 Deep Dark | Darkrai, Marshadow |
 | 🏛️ Ancient Cities and Strongholds | Meltan |
 | 🌌 The End | Deoxys, Jirachi, Hoopa (End Cities) |

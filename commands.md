@@ -7,7 +7,8 @@ _archive/live-server/mods/luckperms/luckperms-2026-08-21-21-07.json.gz (default 
 dev/{wager,champion,playergym,rankedrewards,nuzlocke,gogyms,shops,quests,combocmd,dexgenrewards,pokehunt,banlist,pokemorph-standalone,worldboss} command classes (syntax + level-0 nodes),
 cobblemonchallenge-fabric-2.5.0.jar, cobblemon-economy-0.0.19.jar, pvptoggle-1.4.0 (default true).
 Live mod lists: Downloads/{hub,survival} logs/logs/latest.log (14-15 Oct 2026).
-Owner 15 Oct: /pwiki, /hat, /casual free for everyone; /pc Rival and up; /boosters and /back are staff only (left out). -->
+Owner 15 Oct: /pwiki, /hat, /casual free for everyone; /pc Rival and up; /boosters and /back are staff only (left out).
+14 Dec 2026: /battle_factory + /playergyms CommandAliases (live from the 15 Dec 2am restart), battlefactory /battlefactory /bf_top /bf_info (survival only), cross-server /tpa and /home (live 13 Dec), /worldboss journal + claim on both servers from 15 Dec (World Boss rows follow events/world-bosses.md). -->
 
 # Player commands
 
@@ -37,6 +38,7 @@ Owner 15 Oct: /pwiki, /hat, /casual free for everyone; /pc Rival and up; /booste
 | `/gyms` | Gym menu for all four regions | Both |
 | `/end` | The End. You need 4 gym badges from one region. | Both |
 | `/battle_tower` | Battle Tower (in the End) | Both |
+| `/battle_factory` | Battle Factory (in the End) | Both |
 | `/resource` | Resource World | Both |
 | `/rtp` | Random teleport into the wild | Both |
 
@@ -47,16 +49,17 @@ Owner 15 Oct: /pwiki, /hat, /casual free for everyone; /pc Rival and up; /booste
 | Command | What it does | Server |
 | --- | --- | --- |
 | `/home set <name>` | Set a home where you're standing | Survival |
-| `/home tp <name>` | Teleport to a home | Survival |
-| `/home delete <name>` | Delete a home | Survival |
-| `/home list` | List your homes | Survival |
-| `/tpa <player>` | Ask to teleport to a player | Both |
+| `/home tp <name>` | Teleport to a home (from the Hub this takes you to Survival) | Both |
+| `/home delete <name>` | Delete a home | Both |
+| `/home list` | List your homes | Both |
+| `/tpa <player>` | Ask to teleport to a player, even one on the other server | Both |
 | `/tpahere <player>` | Ask a player to teleport to you | Both |
 | `/tpaccept` / `/tpdeny` | Accept or deny a teleport request | Both |
 | `/flan menu` | Manage the claim you're standing in | Survival |
 | `/flan list` | List your claims and their coordinates | Survival |
 | `/flan delete` | Delete the claim you're standing in | Survival |
-| `/redeem` | Turn claim block vouchers in your inventory into claim blocks | Survival |
+| `/redeem` | Cash in every raid Cash and BP Voucher in your inventory. On Survival it also turns claim block vouchers into claim blocks. | Both |
+| `/redeem combo` | Use a [Catch Combo voucher](network/raid-dens.md#vouchers) on the combo you're chaining | Both |
 
 {% hint style="info" %}
 Your claim tool is the **golden hoe** from the Starter kit. See the [FAQ](getting-started/faq.md) for how to claim land.
@@ -96,6 +99,7 @@ Your claim tool is the **golden hoe** from the Starter kit. See the [FAQ](gettin
 | `/champion challenge <region> [singles\|doubles]` | Challenge a region's Champion | Both |
 | `/champion accept` / `decline` / `ready` | Answer a title challenge, or skip the wait between games | Both |
 | `/champion lead` | Reopen the lead-pick menu during a title match | Both |
+| `/playergyms` | Open the [Player Gyms](battling/player-gyms.md) page of the gym menu | Both |
 | `/playergym` | Every [Player Gym](battling/player-gyms.md): leader, type, format, who's online, and your badges | Both |
 | `/playergym info [gym]` | The Player Gym rules and your badges, or one gym's details | Both |
 | `/playergym warp <gym>` | Warp to a Player Gym (from the Hub this takes you to Survival) | Both |
@@ -112,14 +116,19 @@ Your claim tool is the **golden hoe** from the Starter kit. See the [FAQ](gettin
 | `/bp_shop` | Spend Battle Points | Survival |
 | `/bt_info` | How the Battle Tower works | Survival |
 | `/bt_top [singles\|doubles]` | Battle Tower leaderboard | Survival |
+| `/battlefactory` | Open the [Battle Factory](battling/battle-factory.md) menu, or carry on from where your run is | Survival |
+| `/bf_info` | How the Battle Factory works | Survival |
+| `/bf_top [singles\|doubles]` | Battle Factory leaderboard | Survival |
 | `/nuzlocke` | The weekly [Nuzlocke Challenge](battling/nuzlocke.md) | Hub |
-| `/worldboss` | Your [World Boss](events/world-bosses.md) status: tickets, bosses beaten and any wait | Hub |
-| `/worldboss trial` | Open your Mt. Coronet trial journal | Hub |
+| `/worldboss` | Your [World Boss](events/world-bosses.md) status: tickets, Cyrus, Giovanni, bosses beaten and any wait | Hub |
+| `/worldboss journal` | List your trial journals | Both |
+| `/worldboss journal spear_pillar` / `team_rocket` | Open your Mt. Coronet journal or your Team Rocket dossier | Both |
 | `/worldboss ticket` | How many World Boss tickets you're carrying | Hub |
 | `/worldboss ticket buy [amount]` | Buy World Boss tickets (up to 8 at a time) | Hub |
-| `/worldboss ready` / `unready` | Join or leave the lobby for the next World Boss fight (on the summit of Mt. Coronet) | Hub |
-| `/worldboss join` | Go to the Spear Pillar lobby from the summit, when it's open | Hub |
+| `/worldboss ready` / `unready` | Join or leave the lobby for the next World Boss fight (at the summit of Mt. Coronet or the roof access of Silph Co.) | Hub |
+| `/worldboss join` | Go to the arena's lobby from its entrance, when it's open | Hub |
 | `/worldboss leave` | Leave a World Boss fight you're in | Hub |
+| `/worldboss claim` | Pick up a World Boss item that didn't fit in your inventory | Both |
 | `/bans` | See what's banned in gym battles and the Battle Tower | Both |
 | `/pvp` | Turn player-vs-player combat on or off (off by default) | Both |
 

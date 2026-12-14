@@ -2,7 +2,8 @@
 description: Warps, shortcuts and switching between servers.
 ---
 
-<!-- Sources: network/_upload/{hub,survival}/config/skiesguis/guis/warp_menu.json (menu entries), network/_upload/{hub,survival}/config/commandaliases/*.json and the 1.7.3 mirror alias sets (shortcut commands, E4 lock), network/_upload/hub/config/commandaliases/gyms.json, test-server/config/commandaliases/end.json (End requirement), test-server/config/blanketrtp/blanketrtp/config.jsonc (rtp radius, cooldown, glide). -->
+<!-- Sources: network/_upload/{hub,survival}/config/skiesguis/guis/warp_menu.json (menu entries), network/_upload/{hub,survival}/config/commandaliases/*.json and the 1.7.3 mirror alias sets (shortcut commands, E4 lock), network/_upload/hub/config/commandaliases/gyms.json, test-server/config/commandaliases/end.json (End requirement), test-server/config/blanketrtp/blanketrtp/config.jsonc (rtp radius, cooldown, glide).
+14 Dec 2026: /battle_factory (network/_upload/{hub,survival}/config/commandaliases/battle_factory.json: End permission = 4 badges of one region; hub hands off to survival) and the hub's /battle_tower hand-off, live from the 15 Dec 2am restart. -->
 
 # Getting around
 
@@ -31,6 +32,7 @@ description: Warps, shortcuts and switching between servers.
 | `/resource` | The Resource World | Hub |
 | `/end` | The End | Survival |
 | `/battle_tower` | Battle Tower | Survival |
+| `/battle_factory` | Battle Factory | Survival |
 | `/rtp` | A random spot in the wild | Survival |
 
 ***
@@ -39,7 +41,7 @@ description: Warps, shortcuts and switching between servers.
 
 You need to beat the first **4 gyms of one region** before you can enter the End. They have to be from the same region, so 2 Kanto badges and 2 Johto badges won't work.
 
-Once you've got them, type `/end`. The Battle Tower is in the End too, so the same requirement applies to `/battle_tower`.
+Once you've got them, type `/end`. The Battle Tower and the Battle Factory are in the End too, so the same requirement applies to `/battle_tower` and `/battle_factory`.
 
 ***
 
@@ -62,5 +64,5 @@ Warps that change server take a few seconds while you move over.
 {% endhint %}
 
 {% hint style="warning" %}
-⚠️ You can't warp out while you're in the middle of an Elite Four challenge or a Battle Tower run.
+⚠️ You can't warp out while you're in the middle of an Elite Four challenge, a Battle Tower run or a Battle Factory run.
 {% endhint %}

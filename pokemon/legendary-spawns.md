@@ -8,7 +8,10 @@ network/_upload/{hub,survival}/openloader-1.8/ultrarare_biome_filler.zip (Terapa
 lost_lore-fabric-3.1.0.jar. Corrections vs the sheet: Entei/Moltres Nether spawns need data/cobblemon/tags/worldgen/biome/is_nether.json from ultrarare_biome_filler.zip (added 15 Oct; ATM uses a #cobblemon:is_nether tag nothing else defined),
 Kyogre/Regice/Manaphy/Phione are fishing-only with a Lure requirement, Lugia = ocean monuments, Meltan = ancient cities/strongholds, Hoopa = end cities,
 Zygarde 50% Lv 50-80, Koraidon/Miraidon also on the surface, extra no-rain conditions, Ting-Lu + Silvally + deep dark Type: Null added.
-Arceus: ATM arceus.json "enabled": false; sold in the Glory Shop (network/_upload/*/config/rankedrewards/shop.json). -->
+Arceus: ATM arceus.json "enabled": false; sold in the Glory Shop (network/_upload/*/config/rankedrewards/shop.json).
+Re-checked 14 Dec 2026 against Datapacks/cobblemonau_custom_spawns.zip (md5 c59fba60, live from the 15 Dec 2am restart), which overrides every legendary/mythical file of ATM x MSD [v5.0].jar
+(data/special_spawns/spawn_pool_world/{legendary,mythical}/*.json) plus data/cobblemon/spawn_pool_world/{underground_terapagos,deepdark_silvally,deepdark_typenull,mt,mt2,herds/blackfog_herd}.json.
+Giratina = End only; Koraidon/Miraidon = End + underground below Y 0; Volcanion = arid (sky, near water/lava) + overworld underground (near water/lava/obsidian) + Crimson Forest; MT/MT2 have no time/weather multipliers in the pack. -->
 
 # Legendary & Mythical spawns
 
@@ -52,17 +55,17 @@ Legendaries spawn on **Survival** (overworld, Nether and End) and in the **Resou
 | Cobalion | Forest | 60 | 🌤️ |
 | Cosmog | Deep Dark | 10 to 36 | 🌑 |
 | Cresselia | Floral biomes | 70 | 🌙 Much more common on a full moon |
-| Dialga | The End, Jagged Peaks, Peaks | 70 | ☁️ |
+| Dialga | The End, Jagged Peaks, Peaks | 70 | ☁️ on the peaks, and more common on Jagged Peaks. The End: anywhere. |
 | Enamorus | Swamp | 50 to 70 | ☁️ |
 | Entei | Any overworld, any Nether biome | 60 | Overworld: ☁️, more common during the day. Nether: more common near lava, and extra likely in Basalt Deltas. |
 | Eternatus | The End | 80 | |
 | Fezandipiti | Mountains | 60 | 🌤️ |
-| Giratina | Soul Sand Valley | 70 | |
+| Giratina | The End | 70 | |
 | Glastrier | Freezing biomes | 60 | ☁️ |
-| Groudon | Badlands, Desert, Volcanic, Nether Wastes | 70 | ☁️ Below Y 127 |
+| Groudon | Badlands, Desert, Volcanic, Nether Wastes | 70 | ☁️ in the overworld. Below Y 127 in Nether Wastes. |
 | Heatran | Badlands, Volcanic, Basalt Deltas, Nether Wastes | 70 | 🌑 in Badlands. In Nether Wastes it spawns on lava below Y 127. |
 | Ho-Oh | Floral biomes, Plains | 70 | ☁️ 🌤️ |
-| Koraidon | Desert, any overworld | 60 to 80 | On the desert surface, or 🌑 underground below Y 0 anywhere (not the Deep Dark) |
+| Koraidon | The End, any overworld | 60 to 80 | Anywhere in the End, or 🌑 underground below Y 0 anywhere in the overworld (not the Deep Dark). More common the deeper you go. |
 | Kubfu | Bamboo Jungle and beaches | 10 to 30 | 🌤️ |
 | Kyurem | Glacial biomes | 70 | ☁️ |
 | Landorus | Savanna | 50 to 70 | ☁️ 🚫🌧️ |
@@ -71,14 +74,14 @@ Legendaries spawn on **Survival** (overworld, Nether and End) and in the **Resou
 | Lugia | Ocean Monuments | 70 | Underwater, inside the monument |
 | Mesprit | River, Coast, Island, Sky | 60 | ☁️ |
 | Mewtwo | Jungle | 70 | 🌤️ |
-| Miraidon | Freezing biomes, any overworld | 60 to 80 | On the surface in freezing biomes, or 🌑 underground below Y 0 anywhere (not the Deep Dark) |
+| Miraidon | The End, any overworld | 60 to 80 | Anywhere in the End, or 🌑 underground below Y 0 anywhere in the overworld (not the Deep Dark). More common the deeper you go. |
 | Moltres | Any overworld, any Nether biome | 60 | Overworld: ☁️, more common during the day |
 | Moltres (Galarian) | Beach | 60 | ☁️ |
 | Munkidori | Beach, River | 60 | 🌤️ |
 | Necrozma | The End | 70 | |
 | Ogerpon | Lush Caves | 60 | 🌑 |
 | Okidogi | Savanna | 60 | 🌤️ |
-| Palkia | The End, Jagged Peaks, Peaks | 70 | ☁️ |
+| Palkia | The End, Jagged Peaks, Peaks | 70 | ☁️ on the peaks, and more common on Jagged Peaks. The End: anywhere. |
 | Raikou | Any overworld | 60 | ☁️ |
 | Rayquaza | Any overworld, The End | 70 | Overworld: ☁️ ☀️ 🚫🌧️ above Y 150. The End: anywhere. |
 | Regidrago | Deep Dark | 70 | |
@@ -104,7 +107,7 @@ Legendaries spawn on **Survival** (overworld, Nether and End) and in the **Resou
 | Virizion | Forest | 60 | 🌤️ |
 | Wo-Chien | Spooky biomes, Swamp | 60 | 🌤️ |
 | Xerneas | Floral biomes | 70 | ☁️ ☀️ |
-| Yveltal | Forest, Sandy biomes, Soul Sand Valley | 70 | ☁️ 🌙 Below Y 127 |
+| Yveltal | Forest, Sandy biomes, Soul Sand Valley | 70 | Forest and Sandy biomes: ☁️ 🌙. Soul Sand Valley: below Y 127. |
 | Zacian | Spooky biomes | 70 | 🌤️ 🌧️ |
 | Zamazenta | Spooky biomes | 70 | 🌤️ 🌧️ |
 | Zapdos | Any overworld | 60 | ☁️ |
@@ -125,9 +128,9 @@ Legendaries spawn on **Survival** (overworld, Nether and End) and in the **Resou
 | Darkrai | Deep Dark | 70 | More common at night |
 | Deoxys | The End | 70 | |
 | Diancie | Any overworld | 60 | 🌑 Below Y 30. More common near amethyst geodes. Not in the Deep Dark or Lush Caves. |
-| Genesect | Desert, Crimson Forest | 70 | 🌤️ Below Y 127 |
+| Genesect | Desert, Crimson Forest | 70 | 🌤️ in the Desert. Below Y 127 in the Crimson Forest. |
 | Hoopa | End Cities | 60 | |
-| Jirachi | Mountains, The End | 60 | ☁️ |
+| Jirachi | Mountains, The End | 60 | ☁️ in the Mountains, and more common in the morning. The End: anywhere. |
 | Keldeo | Swamp | 60 | ☁️ |
 | Magearna | Floral biomes | 60 to 80 | ☀️ |
 | Magearna (Original Color) | Floral biomes | 60 to 80 | 🌙 |
@@ -135,10 +138,10 @@ Legendaries spawn on **Survival** (overworld, Nether and End) and in the **Resou
 | Meloetta | Floral biomes | 50 | ☁️ |
 | Meltan | Ancient Cities, Strongholds | 11 to 41 | 🌑 Below Y 0 in Ancient Cities, below Y 16 in Strongholds |
 | Mew | Floral biomes, Jungle | 60 | ☁️ More common around midday |
-| Pecharunt | Swamp | 50 to 75 | 🌤️ More common at night |
+| Pecharunt | Swamp | 50 to 75 | 🌤️ More common at night, and much more common near a Composter |
 | Shaymin | Floral biomes | 60 | ☁️ ☀️ 🚫🌧️ |
-| Victini | Savanna, Volcanic, Island | 50 | More common in the morning |
-| Volcanion | River, Nether Wastes, Crimson Forest | 70 | Near lava, obsidian or water. ☁️ in the River. |
+| Victini | Savanna, Volcanic, Island | 50 | 🌤️ More common in the morning |
+| Volcanion | Arid biomes, any overworld, Crimson Forest | 70 | Arid biomes: ☁️, near water or lava, more common during the day. Overworld: 🌑 underground near water, lava or obsidian, more common the deeper you go. Crimson Forest: anywhere. |
 | Zarude | Jungle | 60 | 🌤️ |
 | Zeraora | Desert | 60 | ☁️ |
 
@@ -167,8 +170,8 @@ A few of Cobblemon AU's exclusive Pokémon count as Legendaries too, and get the
 
 | Pokémon | Where | Level | Notes |
 | --- | --- | --- | --- |
-| MT | Any overworld | 63 | More common at night, in rain, and especially in thunderstorms. Can also spawn as an Alpha. |
-| MT2 | Any overworld | 73 | More common at night. Can also spawn as an Alpha. |
+| MT | Any overworld | 63 | Can also spawn as an Alpha. |
+| MT2 | Any overworld | 73 | Can also spawn as an Alpha. |
 | Black Fog | Ancient Cities | | Appears with a group of Gastly. Can also spawn as an Alpha. |
 | Crystal Onix | Dark places in the overworld | 14 to 50 | Rare rather than ultra-rare |
 | Black Tyranitar | Villages | 100 | Only spawns as an Alpha |

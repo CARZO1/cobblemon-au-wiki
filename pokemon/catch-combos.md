@@ -77,7 +77,7 @@ Knock out the same species in battle over and over. Your KO combo boosts the shi
 {% endhint %}
 
 * A boosted shiny is **reserved for you**, so other players can't steal it.
-* You'll get a message in chat when your combo pays off.
+* You'll get a message in chat, and hear a jingle, when your combo pays off.
 
 {% hint style="warning" %}
 ⚠️ When a combo-boosted shiny spawns, **both your catch combo and your KO combo go back to zero**. A shiny you find by normal luck doesn't reset anything.

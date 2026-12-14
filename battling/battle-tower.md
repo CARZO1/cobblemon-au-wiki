@@ -2,7 +2,8 @@
 description: Fight trainer after trainer in the Battle Tower, build a win streak, and spend Battle Points.
 ---
 
-<!-- Source: network/docs/BATTLE-TOWER.md (audited 25 Oct 2026 against test-server/live survival: entry, $500 fee + exemptions, 20 floors, run rules, Continue/Rest, how a streak ends, tiers and BP, trainers, signature teams, rules and bans, blocked commands, BP, the 71-item shop, the move tutor, leaderboard, commands). Operator notes and known gaps left out. Screenshot: Media/screenshots/battle tower.png. -->
+<!-- Source: network/docs/BATTLE-TOWER.md (audited 25 Oct 2026 against test-server/live survival: entry, $500 fee + exemptions, 20 floors, run rules, Continue/Rest, how a streak ends, tiers and BP, trainers, signature teams, rules and bans, blocked commands, BP, the 71-item shop, the move tutor, leaderboard, commands). Operator notes and known gaps left out. Screenshot: Media/screenshots/battle tower.png.
+14 Dec 2026 update: BP shop = the five live SkiesGUIs pages network/_upload/survival/config/skiesguis/guis/bt_shop{,2,3b,3,4}.json (28 Nov; Mini Card in Rare Goods, God Pack Ticket on Rare Goods II); 3,884 trainers (24 Nov); Tower rules mod 2.20.0 (100 streak = Ability / Double Ability Ribbon for the team, Tower Master Ribbon with both; live 29 Nov); Tower rules mod 2.22.0 countAsLegendary [dracovish] + Dracovish out of bannedPokemon (live from the 15 Dec 2am restart); hub /battle_tower hands off to survival (CommandAliases battle_tower.json, 15 Dec). -->
 
 # Battle Tower
 
@@ -18,7 +19,7 @@ description: Fight trainer after trainer in the Battle Tower, build a win streak
 
 | | |
 | --- | --- |
-| 📍 **Where** | In **the End** on **Survival**. Type `/battle_tower` to go there. |
+| 📍 **Where** | In **the End** on **Survival**. Type `/battle_tower` from either server to go there. |
 | 🔑 **Requirement** | The first **4 gym badges of any one region** (they don't stack across regions) |
 | 💵 **Entry fee** | **$500** to start a new run. Continuing a run you rested out of is free. |
 | ⭐ **Supporters** | **Free entry**, every run. See [Ranks / Supporter](../getting-started/supporting.md). |
@@ -67,7 +68,7 @@ You can't rest in the middle of a battle. If a battle ever freezes, a **\[ Leave
 <p align="center"><strong>Always press Rest before you log off.</strong> Logging off without resting is the most common way to lose a streak.</p>
 {% endhint %}
 
-A **100 win streak** is announced to the whole server.
+Reach a **100 win streak** and it's announced to the whole server, and every Pokémon on your team earns a ribbon: the **Ability Ribbon** for singles or the **Double Ability Ribbon** for doubles. A Pokémon that ends up with both also gets the **Tower Master Ribbon**.
 
 ***
 
@@ -97,7 +98,7 @@ One unbroken 100 win streak pays **559 BP**, while ten separate 10 win runs pay 
 
 ### The trainers
 
-There are over 2,600 Tower trainers with competitive teams, real EV spreads and smart AI that switches and times its Tera and Megas well. You'll never face the same trainer twice in one tier.
+There are nearly 3,900 Tower trainers with competitive teams, real EV spreads and smart AI that switches and times its Tera and Megas well. You'll never face the same trainer twice in one tier.
 
 * **Tower Aces** are themed teams scattered through the Tower, including tributes to gym leaders and Elite Four members.
 * **Seven signature teams** only appear past a **90 streak**, and they're the hardest fights in the building, with Pokémon like Arceus, Ultra Necrozma and Mega Darkrai. Some use Pokémon that players aren't allowed to bring.
@@ -109,14 +110,14 @@ There are over 2,600 Tower trainers with competitive teams, real EV spreads and 
 Type `/bt_info` in game to see every rule. You can also type `/bans` and click the toggle at the top to switch to the **Battle Tower** ban list. Your team is checked before **every** battle.
 
 * Exactly **3** Pokémon for singles, **4** for doubles
-* At most **1 Legendary** and **1 Paradox** Pokémon per team
+* At most **1 Legendary** and **1 Paradox** Pokémon per team. **Dracovish** counts as your Legendary, so you can't bring it alongside one.
 * No items during battles
 
 <details>
 
-<summary>🚫 Banned Pokémon (34)</summary>
+<summary>🚫 Banned Pokémon (33)</summary>
 
-Arceus, Aereon, Evereon, Chi-Yu, Chien-Pao, Calyrex, Deoxys, Dialga, Palkia, Giratina, Eternatus, Ho-Oh, Koraidon, Miraidon, Zacian (Crowned), Black Fog, MT, MT2, Shadow Lugia, Shadow Mewtwo, Armored Mewtwo, Black Tyranitar, Crystal Onix, Crystal Steelix, Galarian Slowbro Mega Y, Snowman Snorlax, Bloodmoon Ursaluna, Dracovish, Flutter Mane, Urshifu, Xerneas, Virus Groudon, Primal Dialga, Illusion Rayquaza.
+Arceus, Aereon, Evereon, Chi-Yu, Chien-Pao, Calyrex, Deoxys, Dialga, Palkia, Giratina, Eternatus, Ho-Oh, Koraidon, Miraidon, Zacian (Crowned), Black Fog, MT, MT2, Shadow Lugia, Shadow Mewtwo, Armored Mewtwo, Black Tyranitar, Crystal Onix, Crystal Steelix, Galarian Slowbro Mega Y, Snowman Snorlax, Bloodmoon Ursaluna, Flutter Mane, Urshifu, Xerneas, Virus Groudon, Primal Dialga, Illusion Rayquaza.
 
 </details>
 
@@ -165,6 +166,13 @@ Spend it with `/bp_shop` or at the shop NPC:
 | 55 | Life Orb |
 {% endtab %}
 
+{% tab title="Held Items III" %}
+| BP | Items |
+| --- | --- |
+| 12 | Black Belt, Black Glasses, Charcoal Stick, Dragon Fang, Fairy Feather, Hard Stone, Magnet, Metal Coat, Miracle Seed, Mystic Water, Never-Melt Ice, Poison Barb, Sharp Beak, Silk Scarf, Silver Powder, Soft Sand, Spell Tag, Twisted Spoon, Wise Glasses |
+| 20 | Power Anklet, Power Band, Power Belt, Power Bracer, Power Lens, Power Weight, Icy Rock, Smooth Rock, Iron Ball |
+{% endtab %}
+
 {% tab title="Rare Goods" %}
 | Item | BP | What it does |
 | --- | --- | --- |
@@ -173,8 +181,10 @@ Spend it with `/bp_shop` or at the shop NPC:
 | Rare Candy | 32 | One level |
 | Fertility Candy | 32 | +1 Fertility for breeding |
 | Booster Pack | 40 | A pack of Pokémon cards |
+| Fossilized Bird, Fish, Drake or Dino | 50 each | Half of a Galar fossil. See [Fossils & reviving](../pokemon/fossils.md). |
 | Silver Cap (HP, Atk, Def, SpA, SpD, Spe) | 75 each | Maxes one IV through hyper training |
 | Dizygotic Booster | 75 | An extra egg for your next 5 daycare eggs |
+| Rider's Relic | 150 | Boosts all of a Pokémon's riding stats |
 | Sparkling Booster | 150 | Better shiny odds for your next 5 daycare eggs |
 | Grow Card | 150 | Makes a Pokémon one size bigger (XS → S → M → L → XL) |
 | Shrink Card | 150 | Makes a Pokémon one size smaller |
@@ -182,10 +192,25 @@ Spend it with `/bp_shop` or at the shop NPC:
 | **Golden Bottle Cap** | **360** | Maxes every IV |
 | Master Candy | 500 | Sets a Pokémon to level 100 |
 | **Alpha Card** | **1,250** | Turns a Pokémon into an Alpha |
+| **Mini Card** | **1,250** | Shrinks a Pokémon to half size |
+| **Gameboy Bulbasaur, Charmander or Squirtle** | **2,500 each** | A level 5 starter wearing the Gameboy skin |
+{% endtab %}
+
+{% tab title="Rare Goods II" %}
+| Item | BP | What it does |
+| --- | --- | --- |
+| Catch Combo +2 Voucher | 40 | Adds 2 to your current [catch combo](../pokemon/catch-combos.md) |
+| Catch Combo +5 Voucher | 100 | Adds 5 to your current catch combo |
+| Mega Stone Crate key | 100 | Opens a Mega Stone Crate |
+| 2,500 Claim Blocks | 100 | Bonus claim blocks on Survival |
+| 5,000 Claim Blocks | 180 | Bonus claim blocks on Survival |
+| Plushie Crate key | 280 | Opens a Plushie Crate |
+| 10,000 Claim Blocks | 320 | Bonus claim blocks on Survival |
+| **God Pack Ticket** | **1,000** | Your next Booster Pack is a guaranteed God Pack |
 {% endtab %}
 {% endtabs %}
 
-Size Cards can't be used on Alphas.
+Size Cards and the Mini Card can't be used on Alphas.
 
 ***
 

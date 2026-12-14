@@ -4,13 +4,15 @@ description: Change how your Pokémon looks with cosmetic items, plus the specia
 
 <!-- Sources: test-server/config/openloader/packs/CobblemonMoreCosmetics Release v1.1.7-1.21.x.zip (data/cobblemon/cosmetic_items/morecosmetics/**: species, item, aspects; loaded live per Downloads/survival logs "Registered the cobblemon:cosmetic_items registry"),
 network/_upload/{hub,survival}/openloader-1.8/cobblemonau_easter_locked.zip (empties the 3 Easter item rules), cobblemonau_cosmetic_evolutions.zip (9 forms keep their look when evolving), Halloween_2025_DataPack.zip (halloween forms, event only). Easter forms left off the page for now (owner 26 Oct). Screenshot: Media/screenshots/halloween skins.png.
-pangoro_operator.json is left out: its "pokemon" field is ["operator"], so it never applies. -->
+pangoro_operator.json is left out: its "pokemon" field is ["operator"], so it never applies. Screenshot: Media/screenshots/cosmetic_skins.png. -->
 
 # Cosmetic forms
 
 {% hint style="info" %}
 <p align="center">Lots of Pokémon have alternate looks you can unlock with an everyday item. They're purely cosmetic: your Pokémon's stats, type and moves stay exactly the same.</p>
 {% endhint %}
+
+<figure><img src="../.gitbook/assets/screenshots/cosmetic-skins.jpg" alt="Three Pokémon showing off their cosmetic looks"><figcaption><p>Pokémon wearing cosmetic looks</p></figcaption></figure>
 
 ***
 

@@ -3,13 +3,15 @@ description: Take on the gyms of Kanto, Johto, Hoenn and Sinnoh, then the Elite 
 ---
 
 <!-- OWNER 22 Nov 2026: never say which NPC gyms, Elite Four members or hidden trainers are double battles (keep it a surprise). Player Gyms' singles/doubles is fine: the /gyms menu shows it. Sources: network/docs/GYM-LEADER-COMMANDS.md (13 Oct: GEN_9_SINGLES_FLAT_50 + maxItemUses 2 for gyms, prize 10,000 x gym number, badge item, gym N needs gym N-1, can't re-fight; E4 at the player's own levels, level 100 RunBun teams, win moves on / loss resets; hidden trainers Red/Ethan/Steven/Cynthia: E4 beaten, once only, no items, $100,000),
-network/_upload/{hub,survival}/config/skiesguis/guis/gyms_{kanto,johto,hoenn,sinnoh}.json (leaders, menu, locked gyms), the gym ban config (maxLegendaries 2, maxParadox 1, 26 Pokemon, 7 abilities, 16 moves, 49 items, 2 Tera types), test-server/config/commandaliases/end.json (4 badges of one region -> End), live hub logs (all four regions + E4 live). Player Gyms moved to battling/player-gyms.md (22 Nov). -->
+network/_upload/{hub,survival}/config/skiesguis/guis/gyms_{kanto,johto,hoenn,sinnoh}.json (leaders, menu, locked gyms), the gym ban config (maxLegendaries 2, maxParadox 2 on live hub + survival since at least 21 Nov 2026, 26 Pokemon, 7 abilities, 16 moves, 49 items, 2 Tera types), test-server/config/commandaliases/end.json (4 badges of one region -> End), live hub logs (all four regions + E4 live). Player Gyms moved to battling/player-gyms.md (22 Nov). Screenshot: Media/screenshots/brocks_gym.png. -->
 
 # Gyms & Elite Four
 
 {% hint style="info" %}
 <p align="center">Cobblemon AU has the gyms of <strong>four regions</strong>: Kanto, Johto, Hoenn and Sinnoh. Beat all 8 gyms in a region to take on its <strong>Elite Four</strong>, then challenge for the region's <a href="champions.md">Champion</a> title. There are also <a href="player-gyms.md">Player Gyms</a>, run by real players.</p>
 {% endhint %}
+
+<figure><img src="../.gitbook/assets/screenshots/brocks-gym.jpg" alt="The outside of Brock's Gym in Kanto"><figcaption><p>Brock's Gym, the first gym in Kanto</p></figcaption></figure>
 
 ***
 
@@ -100,7 +102,7 @@ Type `/gyms` to open the gym menu. Use the arrows to flip between regions, then 
 Your team is checked before every gym, Elite Four and hidden trainer battle. If it breaks a rule, the leader tells you why and won't battle.
 
 * At most **2 Legendary or Mythical** Pokémon, combined.
-* At most **1 Paradox** Pokémon.
+* At most **2 Paradox** Pokémon.
 * Some Pokémon, abilities, moves, held items and Tera Types are banned, including most server-exclusive forms, every Z-Crystal, and Shadow and Crystal Tera.
 
 Type `/bans` in game to see the full gym ban list.

@@ -3,7 +3,8 @@ description: Swap a Pokémon for a random one from other players. Survival only.
 ---
 
 <!-- Sources: Downloads/survival logs/logs/latest.log (WonderTrade 1.6.0 on survival only), _archive/network-survival-1.7.3-mirror/config/wondertrade/main.json (cooldown 60 min, poolMinLevel 1, poolMaxLevel 70, adjustNewPokemonToLevelRange, empty blacklist) + pool.json (~270 entries),
-_archive/network-survival-1.7.3-mirror/config/commandaliases/wt.json + wondertrade.json, hub alias "only on the Survival server", owner (Survival only). Wonder Trade mod stores species/form/level/shiny/gender/nature/ability/IVs/EVs/ball/friendship/nickname; moves and held items are not kept. The CobbleSafari Rotom Phone Wonder Trade app is a different thing and is disabled. -->
+_archive/network-survival-1.7.3-mirror/config/commandaliases/wt.json + wondertrade.json, hub alias "only on the Survival server", owner (Survival only). Wonder Trade mod stores species/form/level/shiny/gender/nature/ability/IVs/EVs/ball/friendship/nickname; moves and held items are not kept. The CobbleSafari Rotom Phone Wonder Trade app is a different thing and is disabled.
+14 Dec 2026: the pool-count line under each broadcast (survival config/wtpoolstats.json, live from 13 Dec: "In the pool: X Shiny | Y Legendary | Z Ultra Beast | W Paradox", Legendary = legendary + mythical, no pool total by owner request). -->
 
 # Wonder Trade
 
@@ -48,7 +49,7 @@ Check the message in chat, then click it to confirm. Your Pokémon goes into the
 | ⏱️ **Cooldown** | One trade every **60 minutes** |
 | 📊 **Level** | What you get back is between level 1 and 70 |
 | ✨ **Anything goes** | Shinies and Legendaries can go into the pool, so you might get lucky |
-| 📢 **Announcements** | Every Pokémon added to the pool is announced in chat, and shinies stand out in yellow |
+| 📢 **Announcements** | Every Pokémon added to the pool is announced in chat, and shinies stand out in yellow. The announcement also shows how many **Shiny**, **Legendary** (including Mythical), **Ultra Beast** and **Paradox** Pokémon are in the pool right now, so you know when it's worth a trade. |
 
 ***
 

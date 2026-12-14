@@ -4,7 +4,8 @@ description: Join a team, claim GO Gyms around the world, and defend them for da
 
 <!-- Sources: dev/gogyms/src (player messages, MAX_DEFENDERS 6, MAX_HEARTS 3, battle flow, Rocket invasion, underdog bounty, one species per gym), test-server/config/gogyms/config.json (battleLevel 50, blockedGimmicks, reclaimLockMinutes 5, incomePerDay 1000, heartDecayHours 24, healCheersPerDay 6, boostHours 24, dailyResetHour 4 Australia/Sydney, noClaimRadius 16, visibleRadius 80, uniqueSpeciesPerGym, underdogBounty.* base 1000 perHour 250 max 10000 minHoldMinutes 60 minDefenders 2 nearbyRadius 32, rocket.* minParticipationDamage 100 liberationBonus 300 settleGraceMinutes 3 winnerMoney 50000),
 config/gogyms/rocket_teams.json (trainer names, boosts 1.25 / 1.3 / 1.4),
-owner 15 Oct (maxGymsPerPlayer raised 3 -> 6 on live), owner 27 Oct (first live invasion ran 60 minutes), network/_upload/{hub,survival}/config/gogyms/rules.json (ban list), Downloads/survival logs/logs/latest.log ("Wild Gyms loaded: 62 gym(s)"), rules.json alias rule 12. -->
+owner 15 Oct (maxGymsPerPlayer raised 3 -> 6 on live), owner 27 Oct (first live invasion ran 60 minutes), network/_upload/{hub,survival}/config/gogyms/rules.json (ban list), Downloads/survival logs/logs/latest.log ("Wild Gyms loaded: 62 gym(s)"), rules.json alias rule 12.
+14 Dec 2026: gogyms 0.4.3/0.4.4 (live from 30 Nov): a gym click with no team opens the team menu first; rocket.schedule = one invasion a week, Thu-Sun, start 18:00-20:00 Australia/Sydney, 60 minutes, same slot on both servers (test-server config shows the shape; live has it enabled, plus a 25 Dec -> 26 Dec override). -->
 
 # GO Gyms
 
@@ -18,7 +19,7 @@ owner 15 Oct (maxGymsPerPlayer raised 3 -> 6 on live), owner 27 Oct (first live 
 
 ## 🔴🔵🟡 Pick a team
 
-Type `/teams` and choose one of three teams:
+Type `/teams` and choose one of three teams. If you right-click a GO Gym before you've picked one, the team menu opens first.
 
 | Team | Motto |
 | --- | --- |
@@ -139,7 +140,7 @@ Hold a raid **cheer** item and right-click a gym where **you** have a defender t
 
 ## 🚀 Team Rocket invasions
 
-Every so often, **Team Rocket** takes over every GO Gym on the network at once. You'll see an announcement in chat when it starts, and the gyms turn black with a big red **R** above them. An invasion usually lasts an hour or two, and you'll get a warning in chat 10 minutes before Team Rocket leaves.
+Once a week, **Team Rocket** takes over every GO Gym on the network at once. The invasion happens on a random evening between **Thursday and Sunday**, starting some time between **6pm and 8pm** (Sydney time), and lasts about **an hour**. You'll see an announcement in chat when it starts, and the gyms turn black with a big red **R** above them. You'll also get a warning in chat 10 minutes before Team Rocket leaves.
 
 ### What happens to the gyms
 

@@ -3,13 +3,15 @@ description: Rent a plot in the Player Market, run your own shops, and buy from 
 ---
 
 <!-- Sources: network/docs/MARKET-PLAYER-GUIDE.md (player guide, staff section left out), network/_upload/hub/config/shops.json + dev/shops (rent tiers $30k/$25k/$20k a week, 1 plot per player, 4 weeks prepaid, 3-day grace, 2% tax, 8-block buy range, Y 256, 10 s teleport cooldown, blocked items), owner FAQ doc.
-Shop packs (64 included, +8 slots for $2,500/week, max 128): owner confirmed shops 1.5.0 live on 18 Oct. -->
+Shop packs (64 included, +8 slots for $2,500/week): owner confirmed shops 1.5.0 live on 18 Oct; max 192 since 28 Nov 2026 (shops.maxShopPacks 16 on live hub). shops 1.7.0 (live 27 Nov): selling shops match tier 1-6 raid pouches by tier only. Screenshot: Media/screenshots/player_shops.png. -->
 
 # Player Market
 
 {% hint style="info" %}
 <p align="center">The Market is a trading district on the Hub. Rent your own plot, build a shop, and sell to other players, even while you're offline. Everyone can visit, browse and buy. Type <code>/market</code> to go there.</p>
 {% endhint %}
+
+<figure><img src="../.gitbook/assets/screenshots/player-shops.jpg" alt="Player-built shops in the Market on the Hub"><figcaption><p>Player shops in the Market</p></figcaption></figure>
 
 ***
 
@@ -101,6 +103,7 @@ For example, `/shop create 500 16` sells **16 at a time for $500**.
 {% endstepper %}
 
 * A shop only sells items that are **exactly** the same as the one you held: same enchantments, durability and name.
+* **Raid Pouches** are the exception. A shop selling a 1 to 6 star Raid Pouch sells any pouch of that star tier, whichever boss it came from, so you can stock mixed pouches in one chest. 7 star pouches still have to match exactly.
 * `/shop price <price>` changes the price. `/shop remove`, or breaking the sign, closes the shop.
 * Right-click your own shop sign to see how much stock is left.
 * Money goes **straight to your balance**, even when you're offline. A **2% sales tax** is taken from each sale.
@@ -111,7 +114,7 @@ For example, `/shop create 500 16` sells **16 at a time for $500**.
 Your plot includes **64 shops**. When you make your 65th, you'll get a message in chat. Click **\[Click to confirm]** within 60 seconds to add **8 more shop slots** for **$2,500 a week** on top of your rent.
 
 * The first payment only covers the rent time you've already paid for. With 2 weeks left, it's $5,000.
-* Every 8 shops after that works the same way, up to **128 shops** per plot.
+* Every 8 shops after that works the same way, up to **192 shops** per plot.
 * Close shops and your rent goes back down at your next extension. There are no refunds for time already paid.
 * `/plot list` shows how many shops you have, your limit and your weekly rent.
 

@@ -3,7 +3,8 @@ description: Team up to take on 1 to 6 star raid bosses at Raid Dens around the 
 ---
 
 <!-- Sources: test-server/config/cobblemonraiddens/common.json5 (spawning, tier weights 12.26/20.43/34.06/27.25/5/1/0, reset_time 7200 s, cycle_mode ALL, retry_failed_raids false, sync_rewards, reward_distribution random) and tier_{one..six}.json5 (players, cheers, party size, lives, boss/reward level, IVs, catch_rate, ha_rate 0.2, raid_ai, default scripts + HP set by dev/tools/set_raid_balance.py 8 Dec 2026, mark_titan), identical to network/_upload/{hub,survival}/config/cobblemonraiddens apart from formatting;
-test-server/config/openloader/packs/cobblemonau_raids.zip (30 Mega tier 6 bosses at weight 20, Eternal Floette weight 5, pseudo-legendary t6 bosses weight 0; tier 1-6 loot tables built by dev/tools/build_raid_loot.py, see network/docs/RAID-REWARDS.md for every chance), config/commandaliases/redeem.json (/redeem and /redeem combo for raid vouchers), blacklist.json5 (banned moves/abilities), raid rules config (Mega stripped from rewards), owner FAQ (claim bypass). Screenshot: Media/screenshots/raid.png (staff name tag blurred in the wiki copy). -->
+test-server/config/openloader/packs/cobblemonau_raids.zip (30 Mega tier 6 bosses at weight 20, Eternal Floette weight 5, pseudo-legendary t6 bosses weight 0; tier 1-6 loot tables built by dev/tools/build_raid_loot.py, see network/docs/RAID-REWARDS.md for every chance), config/commandaliases/redeem.json (/redeem and /redeem combo for raid vouchers), blacklist.json5 (banned moves/abilities), raid rules config (Mega stripped from rewards), owner FAQ (claim bypass). Screenshot: Media/screenshots/raid.png (staff name tag blurred in the wiki copy). 
+14 Dec 2026: Raid Dens 0.14.5 (live 11 Dec): boss self-cleanse removed from tiers 3-6 on 11 Dec (dev/tools/set_raid_balance.py; player boost wipes, shields and the 5 star +1 Def/SpD kept). Raid Adventures (Datapacks build: dev/tools/build_raid_adventures.py -> cobblemonau_raid_adventures.zip): Raid Dens' own 15 tier-5 adventure bosses + an adventure copy of every active tier-6 boss (4 star stage, 5 star stage, then the boss, ~11% of 6 star dens); key = Raidite (stock ore, deep deepslate, new chunks only; Vote Crate also has Raidite since 11 Dec); path picked with Raid Dens' Show Mouse key (Left Alt; patch notes 1.4.4). During a raid /pc (browse only) and /pokeheal work outside a real battle; party/PC moves refused (live from the 15 Dec 2am restart). -->
 
 # Raid Dens
 
@@ -68,6 +69,10 @@ When the boss goes down, everyone gets a **Raid Pouch** and a chance to **catch 
 ⚠️ Each den can only be cleared **once** before it resets, and a failed raid can't be retried. Bring your best!
 {% endhint %}
 
+{% hint style="info" %}
+💡 During a raid, whenever you're not in the middle of a battle (for example between the stages of a [Raid Adventure](#raid-adventures)), you can still use `/pc` to look through your boxes and `/pokeheal` to heal your party, if your rank has them. Moving Pokémon between your PC and your party is blocked until the raid is over.
+{% endhint %}
+
 ***
 
 ## 📊 The tiers
@@ -83,7 +88,7 @@ When the boss goes down, everyone gets a **Raid Pouch** and a chance to **catch 
 
 * Every raid boss has a **20%** chance to have its hidden ability, and uses the normal shiny odds.
 * From **3 stars** up, bosses fight back as their HP drops:
-  * they **wipe your team's stat boosts** (and any cheer still active), and **shake off their own stat drops and status**: 3 star at half HP, 5 and 6 star at 75% and half HP, 6 star again at 25%;
+  * they **wipe your team's stat boosts** (and any cheer still active): 3 and 4 star at half HP, 5 and 6 star at 75% and half HP, 6 star again at 25%;
   * **4, 5 and 6 star** bosses put up a **shield** at half HP: it raises their Defence and Sp. Def and stops new status conditions. 4 and 5 star shields break at 25% HP; a 6 star shield stays up to the end;
   * **5 and 6 star** bosses also toughen up at half HP (+1 Defence and Sp. Def).
 * Pokémon you catch from a raid come in their **normal form**. A Mega boss won't stay Mega Evolved.
@@ -97,6 +102,21 @@ When the boss goes down, everyone gets a **Raid Pouch** and a chance to **catch 
 Aerodactyl, Aggron, Alakazam, Ampharos, Blastoise, Blaziken, Charizard X, Chesnaught, Delphox, Dragalge, Eelektross, Excadrill, Froslass, Gardevoir, Gengar, Glimmora, Golurk, Greninja, Houndoom, Kangaskhan, Lucario, Manectric, Mawile, Sceptile, Scizor, Scolipede, Scovillain, Staraptor, Swampert and Venusaur.
 
 There's also a rare 6 star **Eternal Floette**, the only way to get one.
+
+***
+
+## 🗺️ Raid Adventures
+
+Some 5 and 6 star dens hold a **Raid Adventure**: a raid in several stages, where you choose your path on the way to the final boss.
+
+* 🔑 **You need Raidite to start one.** Raidite Ore is found deep underground in deepslate, but only in newly generated land, so the [Resource World](resource-world.md) is a great place to look. Vote Crates can give Raidite too.
+* 🧭 **Pick your path.** Between stages you choose which boss to take on next. Hold **Left Alt** to free your mouse, then click the path you want.
+* ⭐⭐⭐⭐⭐ **5 star adventures** lead to one of these bosses: Aerodactyl, Arctovish, Arctozolt, Dracovish, Dracozolt, Dragapult, Dragonite, Garchomp, Goodra, Hisuian Goodra, Hydreigon, Kommo-o, Metagross, Salamence or Tyranitar.
+* ⭐⭐⭐⭐⭐⭐ **6 star adventures** can turn up for any 6 star boss. You fight through a 4 star stage and a 5 star stage before you reach the 6 star boss.
+
+{% hint style="warning" %}
+⚠️ If Left Alt doesn't free your mouse, another key may be sharing it. Riding Freelook used to sit on Left Alt, so move it to another key (like Left Ctrl) in **Options → Controls → Key Binds**.
+{% endhint %}
 
 ***
 

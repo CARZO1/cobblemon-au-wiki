@@ -52,7 +52,7 @@ For example, 4 Fire Gems and 4 Fire Tera Shards make a **Fire Booster Pack**.
 
 ### ✨ God Packs
 
-Every pack you open has a **1 in 5,000** chance to be a **God Pack**, packed with ultra-rare cards. A **God Pack Ticket** guarantees your next pack is one.
+Every pack you open has a **1 in 5,000** chance to be a **God Pack**, packed with ultra-rare cards. A **God Pack Ticket** guarantees your next pack is one. You can buy them in the [Battle Tower](../battling/battle-tower.md) BP Shop.
 
 <figure><img src="../.gitbook/assets/screenshots/god-pack.jpg" alt="Opening a God Pack"><figcaption><p>Opening a God Pack</p></figcaption></figure>
 

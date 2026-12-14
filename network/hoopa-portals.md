@@ -13,13 +13,15 @@ balmBossDamagePercent 5, dispenser 30 s. 15 Nov 2026 (owner, live): underground 
 safarifee parisEntryFee 500 / megalopolisEntryFee 1000; hyperspace_clusters 1-5 star herds, no legendaries/UBs; auspicious balls 1-3 rolls over candy/hyperberry/ball/treasure, once per player;
 enableShardsClusters true (obstacle_shardcluster 1-3 megashards); quasartico_executive via build_quasartico_trades.py (40+4 Star Piece / 60+Phoenix Ashes / 64+Red Chain Core / 64+Rainbow Feather);
 Warp Ride nerfed in safari_tweaks (difficulty.json: UB pool 0-3% by portal rank, shiny 1/8000-1/2000, 0-3 perfect IVs); Ultra Space treasure tables (Recon armour ~0.5% a piece, UB items);
-Catch Booster: Hiker 'large' 4 prism_l + 4 pale_l, Giratina 5% (build_catch_boost.py). Dungeon donuts left out: their ingredients have no survival source. Hideaways left out (needs Trial Edition, not installed). -->
+Catch Booster: Hiker 'large' 4 prism_l + 4 pale_l, Giratina 5% (build_catch_boost.py). Dungeon donuts left out: their ingredients have no survival source. Hideaways left out (needs Trial Edition, not installed). 2 Dec 2026: enableNotification true on live (ring messages back on). Screenshot: Media/screenshots/hoopa_portal.png. -->
 
 # Hoopa Portals
 
 {% hint style="info" %}
 <p align="center">Every so often a strange golden ring appears near a player. Rumour has it Hoopa put them there. Step through and you could end up digging for treasure in the <strong>Sinnoh Underground</strong>, climbing Ho-Oh's <strong>Bell Tower</strong>, lost in Giratina's <strong>Distortion World</strong>, exploring the city of <strong>Hyperspace Kalos</strong> or riding the wormholes of <strong>Ultra Megalopolis</strong>.</p>
 {% endhint %}
+
+<figure><img src="../.gitbook/assets/screenshots/hoopa-portal.jpg" alt="A golden Hoopa Ring standing beside a road at night"><figcaption><p>A Hoopa Ring</p></figcaption></figure>
 
 ***
 
@@ -39,7 +41,7 @@ Each ring leads to one dungeon:
 * 🏙️ **Hyperspace Kalos**
 * 🛸 **Ultra Megalopolis**
 
-The only way into these dungeons is through one of these naturally spawning rings, so keep an eye out! 👀
+The only way into these dungeons is through one of these naturally spawning rings, so keep an eye out! 👀 If a ring appears within 80 blocks of you, you'll get a message in chat.
 
 ***
 

@@ -9,7 +9,8 @@ GTS sales tax config (2%),
 network/_upload/hub/config/shops.json + dev/shops PlayerCommands.java (market rules and commands),
 network/_upload/survival/config/flan/flan_config.json (claim blocks),
 network/_upload/hub/config/skiesguis/guis/gyms_*.json (4 regions),
-test-server/config/commandaliases/end.json (End requirement), network/kits.md (Starter kit), owner (new-player question + purge cache note, 26 Oct) -->
+test-server/config/commandaliases/end.json (End requirement), network/kits.md (Starter kit), owner (new-player question + purge cache note, 26 Oct).
+14 Dec 2026: cross-server /home from the hub (live 13 Dec); Battle Factory in survival's End; Quicksort 0.11.1 on hub + survival since 9 Dec (vanilla chest on a diamond block = range 10, emerald block = 5; targets = chests and Iron Chests that already hold the item and are in line of sight; patch notes 1.4.4). -->
 
 # Frequently Asked Questions
 
@@ -51,6 +52,18 @@ Yes. If you die, you keep all of your items.
 
 <details>
 
+<summary>Can my chests sort items for me?</summary>
+
+Yes. Place a normal chest on top of a **diamond block** and it becomes a sorting chest. Put items in and close it, and they fly into the chests within **10 blocks** that already hold the same item. A chest on an **emerald block** works the same way within **5 blocks**.
+
+* The chests you sort into can be normal chests or Iron Chests, but the sorting chest itself has to be a normal chest.
+* The sorting chest has to be able to see the other chests, so a wall or another row of chests in between blocks it.
+* Items only go into a chest that already has some of that item in it.
+
+</details>
+
+<details>
+
 <summary>How do I view crafting recipes?</summary>
 
 Open your inventory and press **Ctrl + O**. You can search for an item and click it to see its recipe.
@@ -86,7 +99,7 @@ Close the game completely, then:
 
 <summary>What's the difference between Hub and Survival?</summary>
 
-**Hub** has the lobby, Pokémon Center, PokéMart, the gyms, crates, the Player Market, the Safari Zone and the Resource World. **Survival** is the main world where you build and claim land, plus the Nether, the End and the Battle Tower.
+**Hub** has the lobby, Pokémon Center, PokéMart, the gyms, crates, the Player Market, the Safari Zone and the Resource World. **Survival** is the main world where you build and claim land, plus the Nether, the End, the Battle Tower and the Battle Factory.
 
 Your Pokémon, items, money and progress are shared between both. Type `/hub` or `/survival` to switch.
 
@@ -248,7 +261,7 @@ There are plenty of ways, including:
 * selling Pokémon and items on the GTS (`/gts`) or in your own Market shop
 * selling items at the PokéMart
 * completing quests (`/quest`)
-* beating gyms
+* beating gyms, and the trainers you meet out in the wild
 * opening vote crates
 * filling in your Pokédex (`/dexrewards`)
 
@@ -388,7 +401,7 @@ Claims only work on **Survival**. You start with 500 claim blocks and earn more 
 
 Stand in a safe spot inside your claim and type `/home set <name>`. To go back at any time, type `/home tp <name>`, or just `/home tp` if you only have one home.
 
-Homes are on Survival. Using `/home` on the Hub sends you over to Survival.
+Homes are on Survival, but you can use `/home tp <name>` on the Hub too. It takes you over to Survival and straight to that home.
 
 </details>
 

@@ -5,13 +5,15 @@ description: Breed Pokémon in a Daycare, hatch eggs in an Incubator, and pass d
 <!-- Sources: test-server/mods/daycareplus-1.5.0+1.21.1.jar (lang, breeding rules, recipes, behaviour), _archive/network-{hub,survival}-1.7.3-mirror/config/daycareplus/server-config.json (max_pastures_per_player 2, pasture_inventory_size 16, ticks_per_egg_attempt 12000, success_rate 0.75, produce_for_offline_players, use_competitive_mode, consume_held_items false, inherit_moves_from_both_parents, masuda_multiplier 2, ticks_per_egg_cycle 200) + incubators.json,
 Destiny Knot passes 5 IVs (checked in mod code), cobblemonau_breeding.zip (Destiny Knot allowed), network/_upload/hub/config/cobblemon/main.json (shinyRate 32768), network/_upload/survival/config/skiesguis/guis/bt_shop*.json (Fertility Candy, Dizygotic/Sparkling Booster, Mirror Herb),
 network/_upload/{hub,survival}/openloader-1.8/cobblemonau_easter_locked.zip (Easter forms lay normal eggs). network/docs/BREEDING-EXPLAINER.md is out of date; not used.
-Owner pasted the live server-config.json on 16 Oct: max_fertility 4, shiny_booster_rate 2.0 (test-server copy updated to match). The Sparkling Booster's exact strength is left vague on purpose. -->
+Owner pasted the live server-config.json on 16 Oct: max_fertility 4, shiny_booster_rate 2.0 (test-server copy updated to match). The Sparkling Booster's exact strength is left vague on purpose. Screenshot: Media/screenshots/breeding_menu.png. -->
 
 # Breeding & eggs
 
 {% hint style="info" %}
 <p align="center">Put two compatible Pokémon in a <strong>Daycare</strong> and they'll lay eggs, even while you're offline. Collect the eggs with an <strong>Incubator</strong> and they'll hatch while you carry it around.</p>
 {% endhint %}
+
+<figure><img src="../.gitbook/assets/screenshots/breeding-menu.jpg" alt="The Daycare menu open on a Pasture block"><figcaption><p>The Daycare menu</p></figcaption></figure>
 
 ***
 

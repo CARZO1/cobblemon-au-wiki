@@ -4,7 +4,8 @@ description: Server-exclusive Pokémon and forms from Lost Lore, and how to get 
 
 <!-- Sources: test-server/mods/lost_lore-fabric-3.1.0.jar (data/lost_lore/recipe/*, data/lost_lore/mega_showdown/{form_change_interact,form_change_toggle_interact,held_form_change,mega,z_crystal_item}/*, data/cobblemon/fossils/*, data/cobblemon/cosmetic_items/*, lang en_us.json, spawn_pool_world/*),
 network/_upload/{hub,survival}/openloader-1.8/ultrarare_biome_filler.zip (Lost Lore spawn weights x0.03, Black Fog herd), network/_upload/{hub,survival}/openloader-1.8/cobblemonau_no_recipes.zip (Light of Life recipe blocked), ATM x MSD [4.0].zip (no wild Eternal Floette),
-cobblemonau_raids.zip (Eternal Floette tier 6 raid boss), the gym ban config + the Battle Tower ban config (bans). -->
+cobblemonau_raids.zip (Eternal Floette tier 6 raid boss), the gym ban config + the Battle Tower ban config (bans).
+14 Dec 2026: Datapacks/cobblemonau_custom_spawns.zip overrides Lost Lore's mt.json / mt2.json with no time or weather multipliers. Screenshot: Media/screenshots/lost_lore.png. -->
 
 # Lost Lore exclusives
 
@@ -12,14 +13,16 @@ cobblemonau_raids.zip (Eternal Floette tier 6 raid boss), the gym ban config + t
 <p align="center">Cobblemon AU runs <strong>Lost Lore</strong>, which adds Pokémon and forms you won't find in normal Cobblemon: ancient horrors, corrupted legends, crystal Pokémon and more.</p>
 {% endhint %}
 
+<figure><img src="../.gitbook/assets/screenshots/lost-lore.jpg" alt="Three Lost Lore Pokémon standing in a dark hall"><figcaption><p>Lost Lore Pokémon on Cobblemon AU</p></figcaption></figure>
+
 ***
 
 ## 🌍 Found in the wild
 
 | Pokémon | Type | Where | Rarity | Notes |
 | --- | --- | --- | --- | --- |
-| **MT** | Steel | Anywhere in the overworld | Ultra-rare | Counts as a Legendary. More common at night, in rain and especially in thunderstorms. Can spawn as an Alpha. |
-| **MT2** | Steel / Electric | Anywhere in the overworld | Ultra-rare | Counts as a Legendary. More common at night. Can spawn as an Alpha. |
+| **MT** | Steel | Anywhere in the overworld | Ultra-rare | Counts as a Legendary. Can spawn as an Alpha. |
+| **MT2** | Steel / Electric | Anywhere in the overworld | Ultra-rare | Counts as a Legendary. Can spawn as an Alpha. |
 | **Black Fog** | Ghost / Dark | Ancient Cities | Ultra-rare | Counts as a Legendary. Appears with a group of Gastly. Can spawn as an Alpha. |
 | **Crystal Onix** | Crystal | Dark places in the overworld | Rare | Counts as a Legendary. Evolves into **Crystal Steelix**. |
 | **Black Tyranitar** | Rock / Dark | Villages | Alpha only | Counts as a Legendary. Level 100 with 6 perfect IVs. |
