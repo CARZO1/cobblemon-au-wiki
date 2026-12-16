@@ -3,7 +3,7 @@ description: Ranked battles, monthly seasons, and Glory, the currency you earn b
 ---
 
 <!-- Sources: network/_upload/hub/config/cobbleranked/season.yaml (monthly seasons, Season 1 ends 31 Oct 2026, rotation, soft Elo reset 0.5, W/L reset),
-network/_upload/hub/config/cobbleranked/rewards.yaml (season placing rewards per format, Special Hat for #1 Singles/Doubles, random formats x0.75),
+network/_upload/hub/config/cobbleranked/rewards.yaml (season placing rewards per format, {season_hat} champion hat for every #1: special version Singles/Doubles, regular Random; random formats x0.75),
 network/_upload/hub/config/rankedrewards/config.json (3 win / 1 loss, RANKED + RANDOM only, minTurns, dailyCap 30, pairDailyCap 3, quitters unpaid, participation 10/25/50/100),
 network/_upload/hub/config/rankedrewards/shop.json (categories and Prestige items). Glory live on both servers since 15 Oct 2026. -->
 
@@ -93,7 +93,7 @@ The top 100 players in each format get rewards when the season ends:
 | #26 to #50 | 250 |
 | #51 to #100 | 100 |
 
-Every place also comes with **cash and crate keys**, and the bigger rewards go to the higher places. The **#1** player in each format also gets an exclusive **Champion title**, and the #1 Singles and #1 Doubles players get **The Special Hat**, which you can't get any other way.
+Every place also comes with **cash and crate keys**, and the bigger rewards go to the higher places. The **#1** player in each format also gets an exclusive **Champion title** and **the season's champion hat**, which you can't get any other way. The hat changes from season to season. The #1 Singles and #1 Doubles players get a special version of it, and the Random battle champions get the regular version.
 
 Random battle formats pay a little less Glory than the normal formats.
 
