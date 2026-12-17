@@ -40,7 +40,7 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 
 <figure><img src="../.gitbook/assets/radiants/radiant_mankey.png" alt="Radiant Mankey, Primeape, Annihilape"><figcaption><p>Mankey, Primeape, Annihilape</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/radiants/radiant_poliwhirl.png" alt="Radiant Poliwhirl, Poliwrath"><figcaption><p>Poliwhirl, Poliwrath</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/radiants/radiant_poliwag.png" alt="Radiant Poliwag, Poliwhirl, Poliwrath, Politoed"><figcaption><p>Poliwag, Poliwhirl, Poliwrath, Politoed</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_abra.png" alt="Radiant Abra, Kadabra, Alakazam, Mega Alakazam"><figcaption><p>Abra, Kadabra, Alakazam, Mega Alakazam</p></figcaption></figure>
 
@@ -182,6 +182,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 <figure><img src="../.gitbook/assets/radiants/radiant_buneary.png" alt="Radiant Buneary, Lopunny, Mega Lopunny"><figcaption><p>Buneary, Lopunny, Mega Lopunny</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_gible.png" alt="Radiant Gible, Gabite, Garchomp"><figcaption><p>Gible, Gabite, Garchomp</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/radiants/radiant_riolu.png" alt="Radiant Riolu, Lucario, Mega Lucario"><figcaption><p>Riolu, Lucario, Mega Lucario</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_croagunk.png" alt="Radiant Croagunk, Toxicroak"><figcaption><p>Croagunk, Toxicroak</p></figcaption></figure>
 
@@ -358,6 +360,6 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 {% endtabs %}
 
 {% hint style="warning" %}
-**Not pictured yet:** Mega Blastoise, Zubat, Golbat, Crobat, Poliwag, Politoed, Mega Galarian Slowbro, Mega Slowbro, Mega Sceptile, Mega Blaziken, Mega Swampert, Skitty, Mega Aggron, Bidoof, Riolu, Lucario, Skorupi, Drapion, Snover, Abomasnow, Sewaddle, Swadloon, Leavanny, Darmanitan (Zen), Vanillite, Vanillish, Vanilluxe, Helioptile, Heliolisk, Applin. These can still be Radiant, but their Radiant colours don't display properly at the moment, so there's no picture of them yet.
+**Not pictured yet:** Mega Blastoise, Zubat, Golbat, Crobat, Mega Galarian Slowbro, Mega Slowbro, Mega Sceptile, Mega Blaziken, Mega Swampert, Skitty, Mega Aggron, Bidoof, Skorupi, Drapion, Snover, Abomasnow, Sewaddle, Swadloon, Leavanny, Darmanitan (Zen), Vanillite, Vanillish, Vanilluxe, Helioptile, Heliolisk, Applin. These can still be Radiant, but their Radiant colours don't display properly at the moment, so there's no picture of them yet.
 {% endhint %}
 <!-- GENERATED END -->

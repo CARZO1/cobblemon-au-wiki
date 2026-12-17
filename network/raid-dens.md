@@ -91,8 +91,8 @@ When the boss goes down, everyone gets a **Raid Pouch** and a chance to **catch 
   * they **wipe your team's stat boosts** (and any cheer still active): 3 and 4 star at half HP, 5 and 6 star at 75% and half HP, 6 star again at 25%;
   * **4, 5 and 6 star** bosses put up a **shield** at half HP: it raises their Defence and Sp. Def and stops new status conditions. 4 and 5 star shields break at 25% HP; a 6 star shield stays up to the end;
   * **5 and 6 star** bosses also toughen up at half HP (+1 Defence and Sp. Def);
-  * **3, 4 and 5 star** bosses, and **6 star bosses that aren't Mega**, **Terastallize** at half HP: they turn into the den's Tera type, so bring Pokémon that hit that type hard.
-* **Tera types are random from 3 stars up.** A 3, 4 or 5 star boss is its own type about half the time. Otherwise it's a surprise, like a Water Tera Absol. Check the crystal's colour or Tera icon before you go in: that's the type the boss turns into, and a Pokémon you catch keeps that Tera type.
+  * **3, 4 and 5 star** bosses, and **6 star bosses that aren't Mega**, **Terastallize** at half HP: their type changes to their Tera type.
+* **Surprise Tera types from 3 stars up.** The crystal always shows the Pokémon's own type, but about half of 3, 4 and 5 star bosses Terastallize into a different type at half HP (an Absol in a Dark crystal might turn Water). Bring a mixed team! A Pokémon you catch keeps the Tera type its boss had.
 * Pokémon you catch from a raid come in their **normal form**. A Mega boss won't stay Mega Evolved.
 
 ***
