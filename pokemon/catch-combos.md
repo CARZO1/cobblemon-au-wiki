@@ -7,6 +7,7 @@ description: Catch, battle or fish the same Pokémon over and over to boost your
 Sources: network/_upload/{hub,survival}/config/unchained/{spawn,capture,fish,resurrection,egg,snack}/*.json (thresholds, enabled, breakStreakOnSuccess, lockToPlayer, marbles),
 network/_upload/hub/config/cobblemon/main.json (shinyRate 32768), the chain spawn-bias config,
 dev/combocmd ComboCmd.java (/combo shows catch + fishing chains). Shiny odds = (1 + bonus) / 32768. Snack, shiny-on-capture and spawn IV/HA boosters are disabled.
+17 Dec 2026 (owner): spawn/shinySpawnBooster.json thresholds 20/40/60/80/120/160/200/240 -> +1/3/5/7/11/15/23/63 (was 25/50/75/100/150/200/250/300 -> ...+31), LIVE files on hub + survival; 240 = 1 in 512 (owner).
 Fossil shiny odds combine Cobblemon's fossilMachineShinyChance 4000 (main.json) with unchained's extra (1 + bonus) / 32768 roll, which only runs once a bonus is unlocked (AbstractBoosterRunner skips a 0 boost). -->
 
 # Catch combos
@@ -43,16 +44,19 @@ Catch the same species over and over. Your catch combo boosts the shiny odds for
 
 | Catch combo | Shiny odds | Perfect IVs |
 | --- | --- | --- |
-| 0 to 24 | 1 in 32,768 | |
-| 25 | 1 in 16,384 | |
+| 0 to 19 | 1 in 32,768 | |
+| 20 | 1 in 16,384 | |
 | 30 | | plus a 1 in 200 hidden ability chance |
-| 50 | 1 in 8,192 | 1 |
-| 75 | 1 in 5,461 | |
-| 100 | 1 in 4,096 | 2 |
-| 150 | 1 in 2,731 | 3 |
-| 200 | 1 in 2,048 | 4 |
-| 250 | 1 in 1,365 | |
-| 300+ | 1 in 1,024 | |
+| 40 | 1 in 8,192 | |
+| 50 | | 1 |
+| 60 | 1 in 5,461 | |
+| 80 | 1 in 4,096 | |
+| 100 | | 2 |
+| 120 | 1 in 2,731 | |
+| 150 | | 3 |
+| 160 | 1 in 2,048 | |
+| 200 | 1 in 1,365 | 4 |
+| 240+ | 1 in 512 | |
 
 ***
 
@@ -62,18 +66,18 @@ Knock out the same species in battle over and over. Your KO combo boosts the shi
 
 | KO combo | Shiny odds |
 | --- | --- |
-| 0 to 24 | 1 in 32,768 |
-| 25 | 1 in 16,384 |
-| 50 | 1 in 8,192 |
-| 75 | 1 in 5,461 |
-| 100 | 1 in 4,096 |
-| 150 | 1 in 2,731 |
-| 200 | 1 in 2,048 |
-| 250 | 1 in 1,365 |
-| 300+ | 1 in 1,024 |
+| 0 to 19 | 1 in 32,768 |
+| 20 | 1 in 16,384 |
+| 40 | 1 in 8,192 |
+| 60 | 1 in 5,461 |
+| 80 | 1 in 4,096 |
+| 120 | 1 in 2,731 |
+| 160 | 1 in 2,048 |
+| 200 | 1 in 1,365 |
+| 240+ | 1 in 512 |
 
 {% hint style="info" %}
-💡 If you catch **and** knock out the same species, the two combos are **added together** for the shiny odds. For example, a catch combo of 150 plus a KO combo of 150 counts as 300, which is 1 in 1,024.
+💡 If you catch **and** knock out the same species, the two combos are **added together** for the shiny odds. For example, a catch combo of 120 plus a KO combo of 120 counts as 240, which is 1 in 512.
 {% endhint %}
 
 * A boosted shiny is **reserved for you**, so other players can't steal it.
