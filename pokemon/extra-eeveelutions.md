@@ -4,7 +4,8 @@ description: How to evolve Eevee into all 19 Eeveelutions, including the 11 extr
 
 <!-- Sources: owner spreadsheet "Eeveelution Evolution Methods" (Methods tab), checked against test-server/mods/extra-eeveelutions-1.2.jar:
 data/cobblemon/species_additions/.../eevee.json (evolution requirements), data/cobblemon/species/custom/*.json (types, base stats, abilities),
-data/cobblemon/spawn_pool_world/*.json (wild spawns), assets/cobblemon/lang/en_us.json (names).
+data/cobblemon/spawn_pool_world/*.json (wild spawns; minereon.json + dungeon.json as fixed by cobblemonau_custom_spawns.zip from 20 Dec 2026:
+Minereon = cave spawn, sky light 0-7, not the Deep Dark; Dungeon's "Abyss" spawn = Deep Dark), assets/cobblemon/lang/en_us.json (names).
 Renders: dev/tools/render_eeveelutions.py --wiki <this repo> (normal left, shiny right).
 Bans: the gym ban config (Evereon, Aereon), the Battle Tower ban config (Evereon), network/_upload/*/config/gogyms/rules.json (Evereon).
 Evereon's abilities: our evereon_nerf.zip (species_additions, 8 Dec 2026) removes the mod's hidden Pure Power.
@@ -113,11 +114,11 @@ Every extra Eeveelution except Evereon can also spawn in the wild. They're **ult
 | Acideon | Swamps |
 | Champeon | Windswept Savannas |
 | Aereon | Meadows and Windswept Hills |
-| Minereon | Anywhere in the overworld |
+| Minereon | Underground in caves anywhere in the overworld, except the Deep Dark |
 | Hiveon | Anywhere in the overworld, near a beehive or bee nest |
 | Automeon | Anywhere in the overworld, near an iron block and a redstone torch |
 | Wyveon | Mountain peaks, but not snowy ones |
-| Dungeon | Badlands. Also a rare spawn underground in Abyss biomes. |
+| Dungeon | Badlands. Also a rare spawn underground in the Deep Dark. |
 | Eeveeon | Anywhere in the overworld |
 | Evereon | Doesn't spawn. Evolve it from Eevee. |
 

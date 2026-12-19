@@ -8,6 +8,8 @@ data/cobblemon/recipe/{fossil_analyzer,restoration_tank,monitor}.json, FossilMul
 monitorShinyRate/monitorAlphaRate), lang en_us.json (names).
 network/_upload/{hub,survival}/config/cobblemon/main.json: fossilMachineShinyChance 4000, fossilMachineAlphaChance 800, monitorShinyRate 8000, monitorAlphaRate 1600.
 test-server/config/unchained/resurrection/*.json (revive combo, see catch-combos.md). test-server/mods/lost_lore-fabric-3.1.0.jar data/cobblemon/fossils (clones).
+Type: Null tab (19 Dec 2026, owner; live from the 20 Dec 2am restart): cobblemonau_recipes.zip data/cobblemonau/recipe/typenull_fossil.json + data/cobblemon/fossils/typenull.json
+(dev/tools/typenull_fossil.py; result from ATM x MSD v5: typenull min_perfect_ivs=3; the Netherite Helmet result carries custom_data, a plain helmet doesn't match).
 Where to find: Cobblemon worldgen fossil sites (loot_table/fossils/*, suspicious blocks); Datapacks/cobblemonau_safari_tweaks (Underground treasure: real fossils diggable, special CobbleSafari fossils off;
 dimensional_objectives/underground_final.json = 1 of 15 real fossils; cstrader/hiker.json sphere -> fossil trades); config/safarifee.json undergroundEntryFee 500.
 Images: Media/wiki-renders/fossil machine.png. -->
@@ -119,6 +121,20 @@ These aren't fossils, but they revive in the same machine. Each one comes out wi
 | Nether Star + Mystic Water | Clone Squirtle |
 
 See [Lost Lore exclusives](lost-lore.md) for more about the clones.
+{% endtab %}
+
+{% tab title="Type: Null" %}
+Type: Null doesn't spawn in the wild. Instead, craft a **Type: Null Fossil** and revive it in the machine. It comes out with at least **3 perfect IVs**.
+
+| | | |
+| --- | --- | --- |
+| Netherite Ingot | Nether Star | Netherite Ingot |
+| Up-Grade | Netherite Helmet | Up-Grade |
+| Netherite Ingot | Nether Star | Netherite Ingot |
+
+The fossil looks like a glowing Netherite Helmet called **Type: Null Fossil**. Put it in the Fossil Analyzer on its own. A plain Netherite Helmet won't work.
+
+To get Silvally, evolve your Type: Null.
 {% endtab %}
 {% endtabs %}
 

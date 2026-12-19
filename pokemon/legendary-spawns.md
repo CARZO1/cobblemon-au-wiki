@@ -9,6 +9,8 @@ lost_lore-fabric-3.1.0.jar. Corrections vs the sheet: Entei/Moltres Nether spawn
 Kyogre/Regice/Manaphy/Phione are fishing-only with a Lure requirement, Lugia = ocean monuments, Meltan = ancient cities/strongholds, Hoopa = end cities,
 Zygarde 50% Lv 50-80, Koraidon/Miraidon also on the surface, extra no-rain conditions, Ting-Lu + Silvally + deep dark Type: Null added.
 Arceus: ATM arceus.json "enabled": false; sold in the Glory Shop (network/_upload/*/config/rankedrewards/shop.json).
+19 Dec 2026 (owner, live from the 20 Dec 2am restart): Type: Null + Silvally have NO wild spawn (deepdark_typenull/deepdark_silvally removed, 4.0 typenull.json no longer restored;
+build_custom_spawns.py NO_WILD_SPECIES); Type: Null = crafted Type: Null Fossil (fossils.md).
 Re-checked 14 Dec 2026 against Datapacks/cobblemonau_custom_spawns.zip (md5 c59fba60, live from the 15 Dec 2am restart), which overrides every legendary/mythical file of ATM x MSD [v5.0].jar
 (data/special_spawns/spawn_pool_world/{legendary,mythical}/*.json) plus data/cobblemon/spawn_pool_world/{underground_terapagos,deepdark_silvally,deepdark_typenull,mt,mt2,herds/blackfog_herd}.json.
 Giratina = End only; Koraidon/Miraidon = End + underground below Y 0; Volcanion = arid (sky, near water/lava) + overworld underground (near water/lava/obsidian) + Crimson Forest; MT/MT2 have no time/weather multipliers in the pack. -->
@@ -90,7 +92,7 @@ Legendaries spawn on **Survival** (overworld, Nether and End) and in the **Resou
 | Regirock | Desert | 70 | ☁️ |
 | Registeel | Mountains | 70 | ☁️ |
 | Reshiram | Basalt Deltas | 70 | Below Y 127 |
-| Silvally | Deep Dark | 45 to 55 | |
+| Silvally | Doesn't spawn | | Evolve it from Type: Null. |
 | Spectrier | Spooky biomes | 60 | ☁️ |
 | Suicune | Any overworld | 60 | ☁️ |
 | Tapu Bulu | Forest, Island, Beach | 60 | 🌤️ Not in floral or freezing biomes |
@@ -102,7 +104,7 @@ Legendaries spawn on **Survival** (overworld, Nether and End) and in the **Resou
 | Thundurus | Plains | 50 to 70 | ☁️ |
 | Ting-Lu | Badlands | 60 | 🌤️ Not in freezing biomes |
 | Tornadus | Plains | 50 to 70 | ☁️ |
-| Type: Null | Island, Beach, Deep Dark | 35 to 50 | Island and Beach: 🌤️, not in freezing biomes. Also spawns in the Deep Dark. |
+| Type: Null | Doesn't spawn | | Revive it from a **Type: Null Fossil** in a Fossil Machine. See [Fossils & reviving](fossils.md). |
 | Uxie | River, Coast, Island, Sky | 60 | ☁️ |
 | Virizion | Forest | 60 | 🌤️ |
 | Wo-Chien | Spooky biomes, Swamp | 60 | 🌤️ |
