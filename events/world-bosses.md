@@ -5,7 +5,7 @@ description: Two legendary fights you take on yourself. Climb Mt. Coronet for Di
 <!-- Sources: network/docs/WORLD-BOSS.md (owner's hand-off: trial order, tickets, lobby, the fight, downed/revive, barriers, rewards, win lock),
 worldboss 0.4.4 jar data/worldboss/worldboss/dialga_palkia.json (time limits 1320/1200/1080 s for 2/3/4 fighters, a lone fighter gets the 2-fighter clock, rangedScale 0.4, reward extras and chances, eligibility 1.5% damage or 40% on your feet) and loot_table/rewards/dialga_{participant,mvp}.json,
 worldboss 0.7.0 data/worldboss/worldboss/kanto_birds.json (time limits 1500/1380/1260 s, Articuno, Zapdos and Moltres one at a time, the same rewards without the Adamant Crystal and Lustrous Globe, plus a 20% Fusion Engine: worldboss 0.7.3, anyone can use it, never used up; what it makes is the surprise, so the page leaves it to the tooltip) and loot_table/rewards/kanto_birds_{participant,mvp}.json,
-config/worldboss/config.json (tickets $75,000 for either boss, 1 to 4 fighters at both arenas with minFighters 1, scaleAtLeast 2 = a solo fight is the 2-player boss, 60 s lobby, 10 s when full, 3 day wait after a loss, a win locks that boss for good),
+config/worldboss/config.json (tickets $75,000, one kind per arena since worldboss 0.9.1: Spear Pillar Ticket / Silph Co. Rooftop Ticket; old tickets = World Boss Ticket, any arena; 1 to 4 fighters at both arenas with minFighters 1, scaleAtLeast 2 = a solo fight is the 2-player boss, 60 s lobby, 10 s when full, 3 day wait after a loss, a win locks that boss for good),
 config/worldboss/trial.json as uploaded to the hub 18 Nov 2026 (9 tablets, 3 shrines, 5 machines, Mars singles / Jupiter doubles / Saturn triples at level 100 with no bag items, Cyrus doubles with the player's team at 50 and his at 70, hints after 3 and 6 wrong tries, no Sealed Door),
 config/worldboss/rocket.json on the test-server 9 Dec 2026 (the Team Rocket trial: hideouts in any order; grunts six Pokemon each (0.7.3); battles keep their damage on the team (0.7.3); Celadon = grunts, Rocket Voltorb Flip, Rocket Slots, the elevator, Proton's door lock, Proton singles; Mahogany = statues, password grunts and doors, the Electrode generator, Ariana doubles; Silph Co. = grunts, ten machines, Archer triples; Giovanni needs every grunt, all three admins and his door's riddle, doubles at 50 vs 70).
 Owner 23 Nov: solo allowed, "the same difficulty as it is for 2 players". The bosses' later phases are left out on purpose: they're a surprise. Never print the riddle's answer. -->
@@ -42,7 +42,7 @@ Cyrus waits at Spear Pillar, Giovanni in the president's office of Silph Co. Bea
 {% step %}
 ### Buy a ticket
 
-Type `/worldboss ticket buy`. Each ticket costs **$75,000**, and it works for either boss.
+Each boss has its own ticket, **$75,000** each: a **Spear Pillar Ticket** for Dialga and Palkia, a **Silph Co. Rooftop Ticket** for the Legendary Birds. Type `/worldboss ticket buy spear_pillar` or `/worldboss ticket buy team_rocket`, or just `/worldboss ticket buy` while you stand at that boss's entrance.
 {% endstep %}
 
 {% step %}
@@ -164,8 +164,8 @@ Right-click a grunt, an admin or Giovanni to battle them. You need to be standin
 
 ## 🎟️ Tickets
 
-* Type `/worldboss ticket buy [amount]` to buy tickets for **$75,000** each. You can buy them once you've beaten Cyrus or Giovanni.
-* A ticket works for either boss.
+* Type `/worldboss ticket buy spear_pillar [amount]` (Dialga and Palkia) or `/worldboss ticket buy team_rocket [amount]` (the Legendary Birds) to buy tickets for **$75,000** each. You can buy a boss's tickets once you've beaten its gatekeeper: Cyrus for Spear Pillar, Giovanni for Silph Co.
+* A ticket only works for its own boss. Tickets bought before they were split up are now called **World Boss Tickets** and still work for either.
 * Your tickets are bound to you, so nobody else can use them.
 * A ticket is only used up when a fight actually starts. If the fight is called off, or the server restarts in the middle of it, you get your ticket back.
 
@@ -301,7 +301,7 @@ The **top 3 players by damage** also get **$25,000**, a [Catch Booster](../pokem
 | `/worldboss journal spear_pillar` | Open your Mt. Coronet journal |
 | `/worldboss journal team_rocket` | Open your Team Rocket dossier |
 | `/worldboss ticket` | How many tickets you're carrying, and whether you can buy more |
-| `/worldboss ticket buy [amount]` | Buy tickets ($75,000 each, up to 8 at a time) |
+| `/worldboss ticket buy <spear_pillar\|team_rocket> [amount]` | Buy a boss's tickets ($75,000 each, up to 8 at a time) |
 | `/worldboss ready` | Ready up for the next fight (at the summit or Silph Co.'s roof access) |
 | `/worldboss unready` | Leave the lobby before the fight starts |
 | `/worldboss join` | Go to the arena's lobby from its entrance, when it's open |
