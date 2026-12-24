@@ -10,7 +10,7 @@ config/worldboss/trial.json as uploaded to the hub 18 Nov 2026 (9 tablets, 3 shr
 config/worldboss/rocket.json on the test-server 9 Dec 2026 (the Team Rocket trial: hideouts in any order; grunts six Pokemon each (0.7.3); battles keep their damage on the team (0.7.3); Celadon = grunts, Rocket Voltorb Flip, Rocket Slots, the elevator, Proton's door lock, Proton singles; Mahogany = statues, password grunts and doors, the Electrode generator, Ariana doubles; Silph Co. = grunts, ten machines, Archer triples; Giovanni needs every grunt, all three admins and his door's riddle, doubles at 50 vs 70).
 Owner 23 Nov: solo allowed, "the same difficulty as it is for 2 players". The bosses' later phases are left out on purpose: they're a surprise. Never print the riddle's answer. -->
 
-# World Bosses
+# Boss Battles
 
 {% hint style="info" %}
 <p align="center">World Bosses are legendary Pokémon you fight <strong>yourself</strong>, with a sword, a bow and quick feet. There are two: <strong>Dialga and Palkia</strong> at Spear Pillar, and <strong>the Legendary Birds</strong> on the roof of Silph Co. Take them on alone or with up to 3 friends.</p>

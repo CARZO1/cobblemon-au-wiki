@@ -51,6 +51,8 @@ Two buttons appear in chat:
 * **\[ Continue ]**: face the next trainer
 * **\[ Rest ]**: leave the Tower and **keep your streak** for next time. Coming back is free.
 
+A saved streak belongs to the **team and format** you made it with. Bring the same Pokémon back and pick the same format (Singles or Doubles) to continue it. If you'd rather start fresh, try to enter with your new team and press **\[ Give up this streak ]**. Your best streak and your BP stay.
+
 You can't rest in the middle of a battle. If a battle ever freezes, a **\[ Leave the battle ]** button appears after 5 minutes so you can get out with your streak safe.
 
 ### How a streak ends
@@ -80,9 +82,9 @@ Every 10 wins, the trainers get tougher and you earn more BP per win. Both stop 
 | --- | --- | --- |
 | 0 to 9 | 1 | Ordinary Pokémon |
 | 10 to 19 | 2 | Ordinary Pokémon |
-| 20 to 49 | 3 to 5 | Sub-legendaries, Paradox and Ultra Beasts start appearing |
-| 50 to 79 | 6 to 8 | Box-art Legendaries can appear |
-| 80 to 89 | 9 | Two Legendaries on every team |
+| 20 to 49 | 3 to 5 | Some teams bring a sub-legendary, Paradox Pokémon or Ultra Beast |
+| 50 to 79 | 6 to 8 | Some teams bring a box-art Legendary |
+| 80 to 89 | 9 | More Megas, and teams with two Legendaries |
 | **90+** | **10** | The toughest teams in the Tower |
 
 | Streak reached | Total BP earned |
@@ -98,9 +100,10 @@ One unbroken 100 win streak pays **559 BP**, while ten separate 10 win runs pay 
 
 ### The trainers
 
-There are nearly 3,900 Tower trainers with competitive teams, real EV spreads and smart AI that switches and times its Tera and Megas well. You'll never face the same trainer twice in one tier.
+There are over 6,500 Tower trainers with competitive teams, real EV spreads and smart AI that switches and times its Tera and Megas well. You'll never face the same trainer twice in one tier.
 
-* **Tower Aces** are themed teams scattered through the Tower, including tributes to gym leaders and Elite Four members.
+* **Themed teams** make up about 4 in 10 fights. Expect weather teams, Trick Room, fossils, starters, knights, haunted houses, whole teams of one type or colour, and plenty of Pokémon you rarely see in battle.
+* **Tower Aces** are tribute teams scattered through the Tower, including tributes to gym leaders and Elite Four members.
 * **Seven signature teams** only appear past a **90 streak**, and they're the hardest fights in the building, with Pokémon like Arceus, Ultra Necrozma and Mega Darkrai. Some use Pokémon that players aren't allowed to bring.
 
 ***
