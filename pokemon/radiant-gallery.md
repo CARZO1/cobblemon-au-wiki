@@ -185,6 +185,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 
 <figure><img src="../.gitbook/assets/radiants/radiant_buneary.png" alt="Radiant Buneary, Lopunny, Mega Lopunny"><figcaption><p>Buneary, Lopunny, Mega Lopunny</p></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/radiants/radiant_spiritomb.png" alt="Radiant Spiritomb"><figcaption><p>Spiritomb</p></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/radiants/radiant_gible.png" alt="Radiant Gible, Gabite, Garchomp"><figcaption><p>Gible, Gabite, Garchomp</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_riolu.png" alt="Radiant Riolu, Lucario, Mega Lucario"><figcaption><p>Riolu, Lucario, Mega Lucario</p></figcaption></figure>
