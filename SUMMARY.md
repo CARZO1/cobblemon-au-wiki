@@ -20,6 +20,7 @@
 * [Kits](network/kits.md)
 * [Homes & teleports](network/homes-and-teleports.md)
 * [Land claims](network/land-claims.md)
+* [Guilds](network/guilds.md)
 * [Player Towns](network/player-towns.md)
 * [The Resource World](network/resource-world.md)
 * [Raid Dens (1 to 6 star)](network/raid-dens.md)

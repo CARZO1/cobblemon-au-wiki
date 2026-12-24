@@ -68,6 +68,8 @@ Stand in your claim and type `/flan menu`, then click the **book** icon to add a
 | **Visitor** | Use doors, buttons, levers, trapdoors, gates, beds and the Ender Chest, and trade with villagers |
 | **Co-Owner** | Pretty much everything you can: build, break, open chests, send out and battle Pokémon, and edit the claim |
 
+In a [guild](guilds.md)? Your guild-mates can use your claims automatically, without being added.
+
 ***
 
 ## ⚙️ Useful settings

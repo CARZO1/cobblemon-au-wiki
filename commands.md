@@ -163,6 +163,22 @@ Your claim tool is the **golden hoe** from the Starter kit. See the [FAQ](gettin
 
 ***
 
+## 🛡️ Guilds
+
+See [Guilds](network/guilds.md) for the full list.
+
+| Command | What it does | Server |
+| --- | --- | --- |
+| `/guild create <tag> <name>` | Start a guild | Both |
+| `/guild invite <player>` | Invite a player to your guild | Both |
+| `/guild accept [tag]` | Join a guild that invited you | Both |
+| `/gc <message>` | Talk in guild chat (on its own, switches guild chat mode on or off) | Both |
+| `/guild info [tag]` | Show a guild's members and who's online | Both |
+| `/guild claims on` / `off` | Share your claims with your guild, or stop sharing | Both |
+| `/guild leave` | Leave your guild | Both |
+
+***
+
 ## 💬 Chat & other
 
 | Command | What it does | Server |
