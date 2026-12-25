@@ -216,11 +216,15 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 
 <figure><img src="../.gitbook/assets/radiants/radiant_darumaka.png" alt="Radiant Darumaka, Darmanitan"><figcaption><p>Darumaka, Darmanitan</p></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/radiants/radiant_maractus.png" alt="Radiant Maractus"><figcaption><p>Maractus</p></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/radiants/radiant_zorua.png" alt="Radiant Zorua, Zoroark, Hisuian Zorua, Hisuian Zoroark"><figcaption><p>Zorua, Zoroark, Hisuian Zorua, Hisuian Zoroark</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_emolga.png" alt="Radiant Emolga"><figcaption><p>Emolga</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_alomomola.png" alt="Radiant Alomomola"><figcaption><p>Alomomola</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/radiants/radiant_ferroseed.png" alt="Radiant Ferroseed, Ferrothorn"><figcaption><p>Ferroseed, Ferrothorn</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_litwick.png" alt="Radiant Litwick, Lampent, Chandelure, Mega Chandelure"><figcaption><p>Litwick, Lampent, Chandelure, Mega Chandelure</p></figcaption></figure>
 
@@ -253,6 +257,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 
 <figure><img src="../.gitbook/assets/radiants/radiant_inkay.png" alt="Radiant Inkay, Malamar, Mega Malamar"><figcaption><p>Inkay, Malamar, Mega Malamar</p></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/radiants/radiant_skrelp.png" alt="Radiant Skrelp, Dragalge"><figcaption><p>Skrelp, Dragalge</p></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/radiants/radiant_sylveon.png" alt="Radiant Sylveon"><figcaption><p>Sylveon</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_goomy.png" alt="Radiant Goomy, Sliggoo, Goodra, Hisuian Sliggoo, Hisuian Goodra"><figcaption><p>Goomy, Sliggoo, Goodra, Hisuian Sliggoo, Hisuian Goodra</p></figcaption></figure>
@@ -273,6 +279,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 **Alola**
 
 <figure><img src="../.gitbook/assets/radiants/radiant_salandit.png" alt="Radiant Salandit, Salazzle"><figcaption><p>Salandit, Salazzle</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/radiants/radiant_comfey.png" alt="Radiant Comfey"><figcaption><p>Comfey</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_wimpod.png" alt="Radiant Wimpod, Golisopod"><figcaption><p>Wimpod, Golisopod</p></figcaption></figure>
 
@@ -315,6 +323,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 
 <figure><img src="../.gitbook/assets/radiants/radiant_zamazenta.png" alt="Radiant Zamazenta, Crowned Zamazenta"><figcaption><p>Zamazenta, Crowned Zamazenta</p></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/radiants/radiant_regieleki.png" alt="Radiant Regieleki"><figcaption><p>Regieleki</p></figcaption></figure>
+
 {% endtab %}
 
 {% tab title="Gen 9" %}
@@ -332,6 +342,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 
 <figure><img src="../.gitbook/assets/radiants/radiant_tadbulb.png" alt="Radiant Tadbulb, Bellibolt"><figcaption><p>Tadbulb, Bellibolt</p></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/radiants/radiant_shroodle.png" alt="Radiant Shroodle, Grafaiai"><figcaption><p>Shroodle, Grafaiai</p></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/radiants/radiant_bramblin.png" alt="Radiant Bramblin, Brambleghast"><figcaption><p>Bramblin, Brambleghast</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_tinkatink.png" alt="Radiant Tinkatink, Tinkatuff, Tinkaton"><figcaption><p>Tinkatink, Tinkatuff, Tinkaton</p></figcaption></figure>
@@ -341,6 +353,8 @@ Lots of other Pokémon can roll as Radiant as well, but they look the same as th
 <figure><img src="../.gitbook/assets/radiants/radiant_veluza.png" alt="Radiant Veluza"><figcaption><p>Veluza</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_fluttermane.png" alt="Radiant Flutter Mane"><figcaption><p>Flutter Mane</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/radiants/radiant_ironmoth.png" alt="Radiant Iron Moth"><figcaption><p>Iron Moth</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/radiants/radiant_ironthorns.png" alt="Radiant Iron Thorns"><figcaption><p>Iron Thorns</p></figcaption></figure>
 
