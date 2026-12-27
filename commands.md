@@ -120,15 +120,15 @@ Your claim tool is the **golden hoe** from the Starter kit. See the [FAQ](gettin
 | `/bf_info` | How the Battle Factory works | Survival |
 | `/bf_top [singles\|doubles]` | Battle Factory leaderboard | Survival |
 | `/nuzlocke` | The weekly [Nuzlocke Challenge](battling/nuzlocke.md) | Hub |
-| `/worldboss` | Your [World Boss](events/world-bosses.md) status: tickets, Cyrus, Giovanni, bosses beaten and any wait | Hub |
-| `/worldboss journal` | List your trial journals | Both |
-| `/worldboss journal spear_pillar` / `team_rocket` | Open your Mt. Coronet journal or your Team Rocket dossier | Both |
-| `/worldboss ticket` | How many World Boss tickets you're carrying | Hub |
-| `/worldboss ticket buy [amount]` | Buy World Boss tickets (up to 8 at a time) | Hub |
-| `/worldboss ready` / `unready` | Join or leave the lobby for the next World Boss fight (at the summit of Mt. Coronet or the roof access of Silph Co.) | Hub |
-| `/worldboss join` | Go to the arena's lobby from its entrance, when it's open | Hub |
-| `/worldboss leave` | Leave a World Boss fight you're in | Hub |
-| `/worldboss claim` | Pick up a World Boss item that didn't fit in your inventory | Both |
+| `/bossbattle` | Every [World Boss](events/world-bosses.md), what you still need to do to fight it, and a button for your next step | Hub |
+| `/bossbattle journal` | List your trial journals | Both |
+| `/bossbattle journal spear_pillar` / `team_rocket` | Open your Mt. Coronet journal or your Team Rocket dossier | Both |
+| `/bossbattle ticket` | How many World Boss tickets you're carrying | Hub |
+| `/bossbattle ticket buy [amount]` | Buy World Boss tickets (up to 8 at a time) | Hub |
+| `/bossbattle ready` / `unready` | Join or leave the lobby for the next World Boss fight (at the summit of Mt. Coronet or the roof access of Silph Co.) | Hub |
+| `/bossbattle join` | Go to the arena's lobby from its entrance, when it's open | Hub |
+| `/bossbattle leave` | Leave a World Boss fight you're in | Hub |
+| `/bossbattle claim` | Pick up a World Boss item that didn't fit in your inventory | Both |
 | `/bans` | See what's banned in gym battles and the Battle Tower | Both |
 | `/pvp` | Turn player-vs-player combat on or off (off by default) | Both |
 

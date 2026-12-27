@@ -5,7 +5,7 @@ description: Two legendary fights you take on yourself. Climb Mt. Coronet for Di
 <!-- Sources: network/docs/WORLD-BOSS.md (owner's hand-off: trial order, tickets, lobby, the fight, downed/revive, barriers, rewards, win lock),
 worldboss 0.4.4 jar data/worldboss/worldboss/dialga_palkia.json (time limits 1320/1200/1080 s for 2/3/4 fighters, a lone fighter gets the 2-fighter clock, rangedScale 0.4, reward extras and chances, eligibility 1.5% damage or 40% on your feet) and loot_table/rewards/dialga_{participant,mvp}.json,
 worldboss 0.7.0 data/worldboss/worldboss/kanto_birds.json (time limits 1500/1380/1260 s, Articuno, Zapdos and Moltres one at a time, the same rewards without the Adamant Crystal and Lustrous Globe, plus a 20% Fusion Engine: worldboss 0.7.3, anyone can use it, never used up; what it makes is the surprise, so the page leaves it to the tooltip) and loot_table/rewards/kanto_birds_{participant,mvp}.json,
-config/worldboss/config.json (tickets $75,000, one kind per arena since worldboss 0.9.1: Spear Pillar Ticket / Silph Co. Rooftop Ticket; old tickets = World Boss Ticket, any arena; 1 to 4 fighters at both arenas with minFighters 1, scaleAtLeast 2 = a solo fight is the 2-player boss, 60 s lobby, 10 s when full, 3 day wait after a loss, a win locks that boss for good),
+config/worldboss/config.json (tickets $50,000, one kind per arena since worldboss 0.9.1: Spear Pillar Ticket / Silph Co. Rooftop Ticket; old tickets = World Boss Ticket, any arena; 1 to 4 fighters at both arenas with minFighters 1, scaleAtLeast 2 = a solo fight is the 2-player boss, 60 s lobby, 10 s when full, 3 day wait after a loss, a win locks that boss for good),
 config/worldboss/trial.json as uploaded to the hub 18 Nov 2026 (9 tablets, 3 shrines, 5 machines, Mars singles / Jupiter doubles / Saturn triples at level 100 with no bag items, Cyrus doubles with the player's team at 50 and his at 70, hints after 3 and 6 wrong tries, no Sealed Door),
 config/worldboss/rocket.json on the test-server 9 Dec 2026 (the Team Rocket trial: hideouts in any order; grunts six Pokemon each (0.7.3); battles keep their damage on the team (0.7.3); Celadon = grunts, Rocket Voltorb Flip, Rocket Slots, the elevator, Proton's door lock, Proton singles; Mahogany = statues, password grunts and doors, the Electrode generator, Ariana doubles; Silph Co. = grunts, ten machines, Archer triples; Giovanni needs every grunt, all three admins and his door's riddle, doubles at 50 vs 70).
 Owner 23 Nov: solo allowed, "the same difficulty as it is for 2 players". The bosses' later phases are left out on purpose: they're a surprise. Never print the riddle's answer. -->
@@ -30,6 +30,8 @@ Owner 23 Nov: solo allowed, "the same difficulty as it is for 2 players". The bo
 {% step %}
 ### Finish a trial
 
+Type `/bossbattle` to see every boss, what you still need to do, and a button for your next step.
+
 Each boss has its own trial: the Mt. Coronet trial for Dialga and Palkia, the Team Rocket trial for the Legendary Birds. You only do each one once.
 {% endstep %}
 
@@ -42,13 +44,13 @@ Cyrus waits at Spear Pillar, Giovanni in the president's office of Silph Co. Bea
 {% step %}
 ### Buy a ticket
 
-Each boss has its own ticket, **$75,000** each: a **Spear Pillar Ticket** for Dialga and Palkia, a **Silph Co. Rooftop Ticket** for the Legendary Birds. Type `/worldboss ticket buy spear_pillar` or `/worldboss ticket buy team_rocket`, or just `/worldboss ticket buy` while you stand at that boss's entrance.
+Each boss has its own ticket, **$50,000** each: a **Spear Pillar Ticket** for Dialga and Palkia, a **Silph Co. Rooftop Ticket** for the Legendary Birds. Type `/bossbattle ticket buy spear_pillar` or `/bossbattle ticket buy team_rocket`, or just `/bossbattle ticket buy` while you stand at that boss's entrance.
 {% endstep %}
 
 {% step %}
 ### Ready up with your team
 
-With a ticket, stand at the boss's entrance (the summit of Mt. Coronet, or the roof access on Silph Co.'s top floor) and type `/worldboss ready`. Fights take **1 to 4 players**, so you can go in alone if you're brave enough. You can only ready up at an entrance whose gatekeeper you've beaten.
+With a ticket, stand at the boss's entrance (the summit of Mt. Coronet, or the roof access on Silph Co.'s top floor) and type `/bossbattle ready`. Fights take **1 to 4 players**, so you can go in alone if you're brave enough. You can only ready up at an entrance whose gatekeeper you've beaten.
 {% endstep %}
 
 {% step %}
@@ -75,7 +77,7 @@ Mt. Coronet is the great mountain in the middle of Sinnoh, with Oreburgh, Eterna
 Right-click a commander or Cyrus to battle them. You need to be standing right next to them.
 
 {% hint style="success" %}
-📖 Type `/worldboss journal spear_pillar` to open your journal: every inscription you've read, the hints you've earned, the machines, the commanders and what to do next.
+📖 Type `/bossbattle journal spear_pillar` to open your journal: every inscription you've read, the hints you've earned, the machines, the commanders and what to do next.
 {% endhint %}
 
 {% hint style="info" %}
@@ -105,7 +107,7 @@ All three hideouts are on the Kanto and Johto map: **under the Celadon Game Corn
 You can do the hideouts **in any order**. Walk into one and you'll get a message with a link to your dossier.
 
 {% hint style="success" %}
-📖 Type `/worldboss journal team_rocket` to open your **Team Rocket dossier**: a checklist for every hideout that shows what you've done, what to do next and how. It also remembers any password a grunt gives up.
+📖 Type `/bossbattle journal team_rocket` to open your **Team Rocket dossier**: a checklist for every hideout that shows what you've done, what to do next and how. It also remembers any password a grunt gives up.
 {% endhint %}
 
 ### 🎰 Celadon Game Corner Hideout
@@ -164,7 +166,7 @@ Right-click a grunt, an admin or Giovanni to battle them. You need to be standin
 
 ## 🎟️ Tickets
 
-* Type `/worldboss ticket buy spear_pillar [amount]` (Dialga and Palkia) or `/worldboss ticket buy team_rocket [amount]` (the Legendary Birds) to buy tickets for **$75,000** each. You can buy a boss's tickets once you've beaten its gatekeeper: Cyrus for Spear Pillar, Giovanni for Silph Co.
+* Type `/bossbattle ticket buy spear_pillar [amount]` (Dialga and Palkia) or `/bossbattle ticket buy team_rocket [amount]` (the Legendary Birds) to buy tickets for **$50,000** each. You can buy a boss's tickets once you've beaten its gatekeeper: Cyrus for Spear Pillar, Giovanni for Silph Co.
 * A ticket only works for its own boss. Tickets bought before they were split up are now called **World Boss Tickets** and still work for either.
 * Your tickets are bound to you, so nobody else can use them.
 * A ticket is only used up when a fight actually starts. If the fight is called off, or the server restarts in the middle of it, you get your ticket back.
@@ -173,9 +175,9 @@ Right-click a grunt, an admin or Giovanni to battle them. You need to be standin
 
 ## 🌀 Starting a fight
 
-* Stand at the boss's entrance with a ticket and type `/worldboss ready`: the **summit of Mt. Coronet** for Dialga and Palkia, the **roof access** on Silph Co.'s top floor for the Legendary Birds.
+* Stand at the boss's entrance with a ticket and type `/bossbattle ready`: the **summit of Mt. Coronet** for Dialga and Palkia, the **roof access** on Silph Co.'s top floor for the Legendary Birds.
 * The first player to ready up opens a **60 second** lobby. If nobody else readies up, you fight on your own. Anyone else at the same entrance can ready up to join, and the countdown drops to 10 seconds once all 4 spots are full.
-* Changed your mind? `/worldboss unready` before the fight starts.
+* Changed your mind? `/bossbattle unready` before the fight starts.
 * Missed the start? For the first 90 seconds of a fight, players with a ticket can still ready up into a free spot.
 * **One group at a time** at each arena. While a group is fighting, nobody else can get in. You'll get a message in chat when it's free again.
 
@@ -279,7 +281,7 @@ The **top 3 players by damage** also get **$25,000**, a [Catch Booster](../pokem
 | 🥉 3rd | Shiny Incense |
 
 {% hint style="info" %}
-⚙️ The **Fusion Engine** is Team Rocket's machine from the roof of Silph Co. Its tooltip tells you what it does. It works on the hub and on survival. It's never used up, and you can trade or sell it. If your inventory is full when you win one, it waits for you: type `/worldboss claim` on either server.
+⚙️ The **Fusion Engine** is Team Rocket's machine from the roof of Silph Co. Its tooltip tells you what it does. It works on the hub and on survival. It's never used up, and you can trade or sell it. If your inventory is full when you win one, it waits for you: type `/bossbattle claim` on either server.
 {% endhint %}
 
 ***
@@ -288,7 +290,7 @@ The **top 3 players by damage** also get **$25,000**, a [Catch Booster](../pokem
 
 * **Win** and you've beaten that boss for good. You can't fight it again for rewards, but the other boss is still yours to beat.
 * **Lose** (the timer runs out or everyone goes down) and everyone in that fight waits **3 days** before they can try again. Leaving a fight early counts as a loss for you, even if your team goes on to win.
-* `/worldboss` shows how long you have left to wait.
+* `/bossbattle` shows how long you have left to wait.
 
 ***
 
@@ -296,17 +298,17 @@ The **top 3 players by damage** also get **$25,000**, a [Catch Booster](../pokem
 
 | Command | What it does |
 | --- | --- |
-| `/worldboss` | Your World Boss status: tickets, Cyrus, Giovanni, bosses you've beaten and any wait |
-| `/worldboss journal` | List your journals (this and the two below also work on survival) |
-| `/worldboss journal spear_pillar` | Open your Mt. Coronet journal |
-| `/worldboss journal team_rocket` | Open your Team Rocket dossier |
-| `/worldboss ticket` | How many tickets you're carrying, and whether you can buy more |
-| `/worldboss ticket buy <spear_pillar\|team_rocket> [amount]` | Buy a boss's tickets ($75,000 each, up to 8 at a time) |
-| `/worldboss ready` | Ready up for the next fight (at the summit or Silph Co.'s roof access) |
-| `/worldboss unready` | Leave the lobby before the fight starts |
-| `/worldboss join` | Go to the arena's lobby from its entrance, when it's open |
-| `/worldboss leave` | Leave a fight you're in |
-| `/worldboss claim` | Pick up a boss item that didn't fit in your inventory (any server) |
+| `/bossbattle` | Every boss, what you still need to do to fight it, and a button for your next step |
+| `/bossbattle journal` | List your journals (this and the two below also work on survival) |
+| `/bossbattle journal spear_pillar` | Open your Mt. Coronet journal |
+| `/bossbattle journal team_rocket` | Open your Team Rocket dossier |
+| `/bossbattle ticket` | How many tickets you're carrying, and whether you can buy more |
+| `/bossbattle ticket buy <spear_pillar\|team_rocket> [amount]` | Buy a boss's tickets ($50,000 each, up to 8 at a time) |
+| `/bossbattle ready` | Ready up for the next fight (at the summit or Silph Co.'s roof access) |
+| `/bossbattle unready` | Leave the lobby before the fight starts |
+| `/bossbattle join` | Go to the arena's lobby from its entrance, when it's open |
+| `/bossbattle leave` | Leave a fight you're in |
+| `/bossbattle claim` | Pick up a boss item that didn't fit in your inventory (any server) |
 
 The commanders, Cyrus, Team Rocket's grunts and admins and Giovanni don't have a command: right-click them to battle.
 
