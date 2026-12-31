@@ -6,6 +6,8 @@ description: The player guide for the Cobblemon AU network.
 
 # Welcome to Cobblemon AU
 
+<figure><img src=".gitbook/assets/screenshots/hub-world.jpg" alt="The Cobblemon AU Hub seen from above, with its Poké Ball plaza and giant Arceus statue"><figcaption><p>The Hub</p></figcaption></figure>
+
 ## 🎮 Jump in
 
 | | |
