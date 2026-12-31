@@ -44,7 +44,7 @@ Mega Stones **can't be crafted**. Here's how to get them:
 
 * voting (100-vote milestone)
 * quests (100 quests claimed, plus some weekly quests)
-* Pokédex rewards (200 species)
+* Pokédex rewards (200 and 500 species)
 * rank bonuses (Expert and up)
 * Tier 6 raids (3% chance per pouch)
 * reaching 1500 Elo in Ranked Singles

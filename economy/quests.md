@@ -56,7 +56,7 @@ Complete the goal, then claim your reward from the board.
 | 🌅 **Daily quests** | Every day at **4am** (Sydney time) |
 | 📅 **Weekly quests** | Every **Monday at 4am** (Sydney time) |
 
-* Daily quests pay money. Weekly quests pay more, and some also give **crate keys**.
+* Daily quests pay money. Weekly quests pay more, and a few also give **crate keys**: up to **2 keys a week**.
 * Make sure you have room in your inventory before claiming a key.
 
 ***
@@ -67,23 +67,23 @@ Every quest you claim counts towards your lifetime total. Hit these and the rewa
 
 | Quests claimed | Reward |
 | --- | --- |
-| 10 | $5,000 |
-| 25 | $10,000 |
-| 50 | $20,000 + Plushie Crate key |
-| 75 | $25,000 |
-| 100 | $35,000 + Mega Stone Crate key |
-| 150 | $45,000 |
-| 200 | $55,000 + Hat Crate key |
-| 250 | $65,000 |
-| 300 | $75,000 + Shiny Crate key |
-| 350 | $85,000 |
-| 400 | $100,000 + Legendary Crate key |
-| 500 | $120,000 |
-| 600 | $140,000 |
-| 700 | $160,000 + Hat Crate key |
-| 800 | $180,000 |
-| 900 | $200,000 |
-| 1,000 | $250,000 + Radiant Crate key |
+| 10 | $1,700 |
+| 25 | $3,300 |
+| 50 | $6,700 + Plushie Crate key |
+| 75 | $8,300 |
+| 100 | $11,700 + Mega Stone Crate key |
+| 150 | $15,000 |
+| 200 | $18,300 + Hat Crate key |
+| 250 | $21,700 |
+| 300 | $25,000 + Shiny Crate key |
+| 350 | $28,300 |
+| 400 | $33,300 + Shiny Crate key |
+| 500 | $40,000 |
+| 600 | $46,700 |
+| 700 | $53,300 + Hat Crate key |
+| 800 | $60,000 |
+| 900 | $66,700 |
+| 1,000 | $83,300 + Radiant Crate key |
 
 ***
 

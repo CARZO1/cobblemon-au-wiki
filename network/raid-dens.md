@@ -79,12 +79,12 @@ When the boss goes down, everyone gets a **Raid Pouch** and a chance to **catch 
 
 | Tier | Boss level | Boss HP | Catch chance | Pokémon you catch |
 | --- | --- | --- | --- | --- |
-| ⭐ 1 | 12 | 5x | 100% | Level 12 |
-| ⭐⭐ 2 | 25 | 7x | 100% | Level 25, 1 perfect IV |
-| ⭐⭐⭐ 3 | 40 | 10x | 80% | Level 40, 2 perfect IVs |
-| ⭐⭐⭐⭐ 4 | 55 | 15x | 70% | Level 55, 3 perfect IVs |
-| ⭐⭐⭐⭐⭐ 5 | 90 | 35x | 50% | Level 70, 4 perfect IVs |
-| ⭐⭐⭐⭐⭐⭐ 6 | 100 | 42x | 25% | Level 80, 5 perfect IVs, Titan mark |
+| ⭐ 1 | 12 | 5x | 70% | Level 12 |
+| ⭐⭐ 2 | 25 | 7x | 60% | Level 25, 1 perfect IV |
+| ⭐⭐⭐ 3 | 40 | 10x | 50% | Level 40, 2 perfect IVs |
+| ⭐⭐⭐⭐ 4 | 55 | 15x | 40% | Level 55, 3 perfect IVs |
+| ⭐⭐⭐⭐⭐ 5 | 90 | 35x | 30% | Level 70, 4 perfect IVs |
+| ⭐⭐⭐⭐⭐⭐ 6 | 100 | 42x | 20% | Level 80, 5 perfect IVs, Titan mark |
 
 * Every raid boss has a **20%** chance to have its hidden ability, and uses the normal shiny odds.
 * From **3 stars** up, bosses fight back as their HP drops:

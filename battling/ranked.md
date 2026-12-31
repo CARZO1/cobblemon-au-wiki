@@ -64,7 +64,7 @@ When a season ends:
 | Play 10, 25, 50 or 100 ranked matches in a season | **20, 50, 100 or 200** bonus Glory |
 
 * Ranked and Random battles pay Glory. Casual battles don't.
-* **Your Glory never resets.** It carries over from season to season.
+* **Your Glory carries over** from season to season.
 * The match bonus pays your highest milestone only, and it arrives the next time you join after the month ends.
 
 {% hint style="warning" %}
@@ -112,7 +112,7 @@ Type `/gloryshop` to spend your Glory. The shop has:
 | 🗓️ **Monthly** | Golden Caps, Master Balls, Master Candy and more |
 | 🎩 **Hats** | Exclusive hats |
 | 🗡️ **Armory** | Pokémon-themed weapons |
-| 👑 **Prestige** | **Arceus**, Shiny Cards, Alpha Cards and Mini Cards |
+| 👑 **Prestige** | **Arceus** (30,000 Glory), Shiny Cards, Alpha Cards and Mini Cards |
 
 ***
 

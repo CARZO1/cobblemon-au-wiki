@@ -43,8 +43,8 @@ These forms come from special items. Most are crafted. Press **Ctrl + O** in you
 
 | Form | Item | How it works |
 | --- | --- | --- |
-| 🌑 **Shadow Mewtwo** / **Shadow Lugia** | Shadow Energy | Use it on Mewtwo or Lugia with very high friendship. It's used up, turns them Shadow type with a Shadow Tera Type, and drops their friendship to 0. |
-| 🌑 **Shadow Mega Mewtwo X / Y** | Shadow Mewtwonite X / Y | Held by Shadow Mewtwo. Crafted from a normal Mewtwonite and a Shadow Gem. |
+| 🌑 **Shadow Mewtwo** / **Shadow Lugia** | Shadow Energy | Use it on Mewtwo or Lugia with very high friendship. It's used up and drops their friendship to 0. The Shadow look is **cosmetic**: they keep their normal types (Psychic, and Psychic / Flying) and can't learn Shadow moves. |
+| 🌑 **Shadow Mega Mewtwo X / Y** | Shadow Mewtwonite X / Y | Held by Shadow Mewtwo. Crafted from a normal Mewtwonite and a Shadow Gem. Same types as a normal Mega Mewtwo. |
 | 🛡️ **Armored Mewtwo** | Binding Armor | Use it on Mewtwo. Use it again to take the armour off. |
 | 🛡️ **Mega Armored Mewtwo** | Mewtwonite A | Held by Armored Mewtwo. Crafted from a Mewtwonite, Binding Armor and more. |
 | ⏳ **Primal Dialga** | Time Gear | Held by Dialga. Crafted from an Adamant Orb and an Amethyst Shard. |
@@ -58,7 +58,6 @@ These forms come from special items. Most are crafted. Press **Ctrl + O** in you
 
 | Z-Crystal | For |
 | --- | --- |
-| Shadowium Z | Shadow-type moves |
 | Crystalium Z | Crystal-type moves |
 | Dark Tyranitarium Z | Black Tyranitar |
 
@@ -98,5 +97,5 @@ These change how a Pokémon looks. Give them through the interaction wheel the s
 ***
 
 {% hint style="warning" %}
-⚠️ Many Lost Lore Pokémon are **banned in gym battles and the Battle Tower**, including MT, MT2, Black Fog, Shadow Mewtwo and Lugia, Armored Mewtwo, Black Tyranitar, Crystal Onix and Steelix, Snowman Snorlax, Virus Groudon and Illusion Rayquaza. Shadow and Crystal Tera Types are banned too. Type `/bans` in game for the full lists.
+⚠️ Many Lost Lore Pokémon are **banned in gym battles and the Battle Tower**, including MT, MT2, Black Fog, Shadow Mewtwo and Lugia, Armored Mewtwo, Black Tyranitar, Crystal Onix and Steelix, Snowman Snorlax, Virus Groudon and Illusion Rayquaza. The Crystal Tera Type is banned too, and Shadow Tera no longer exists. Type `/bans` in game for the full lists.
 {% endhint %}

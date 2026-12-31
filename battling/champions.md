@@ -1,12 +1,12 @@
 ---
-description: Beat a region's Elite Four, then challenge for its Champion title.
+description: Beat a region's Elite Four, complete its Pokédex, then challenge for its Champion title.
 ---
 
 <!-- Sources: network/docs/CHAMPION.md (champion mod 1.5.0 player rules: ranked National Dex preset rules, team lock, team preview + lead pick, strikes, cooldowns, commands), network/_upload/hub/config/champion.json (kanto/johto/hoenn/sinnoh, winsNeeded 2, lockTeams, secondsBetweenGames 45, leadSelectSeconds 60, challengeExpiryHours 72, challengeCooldownHours 24, strikesToForfeit 3, strikeWindowDays 14, oneTitlePerPlayer, titleLossCooldownDays 7, prefix [Champion]). Re-read 25 Oct (CHAMPION.md updated 07:33): weekly Champion kit on hub, hub vs survival label limits, dodged challengers skip the 24h wait. Staff commands left out. -->
 # Player Champions
 
 {% hint style="info" %}
-<p align="center">Every region has a <strong>Champion</strong>, and it's a real player. Beat a region's Elite Four and you can challenge its Champion for the title. Win, and the title is yours until someone takes it from you.</p>
+<p align="center">Every region has a <strong>Champion</strong>, and it's a real player. Beat a region's Elite Four, complete its Pokédex, and you can challenge its Champion for the title. Win, and the title is yours until someone takes it from you.</p>
 {% endhint %}
 
 ***
@@ -23,9 +23,18 @@ Type `/champion` to see who holds each title, or visit the **Hall of Fame** on t
 
 {% stepper %}
 {% step %}
-### Beat the Elite Four
+### Beat the Elite Four and complete the Pokédex
 
-You can only challenge for a region's title after you've beaten that region's **Elite Four**.
+You can only challenge for a region's title after you've beaten that region's **Elite Four** and completed its **Pokédex**: every Pokémon in it caught, except the Legendary and Mythical ones.
+
+| Region | Pokémon to catch |
+| --- | --- |
+| Kanto | 146 |
+| Johto | 94 |
+| Hoenn | 125 |
+| Sinnoh | 93 |
+
+Type `/champion info` to see how many you've caught.
 {% endstep %}
 
 {% step %}
@@ -48,34 +57,20 @@ It's a **best of 3**. The first player to win 2 games takes the title.
 {% endstepper %}
 
 {% hint style="success" %}
-<p align="center">If a title is <strong>empty</strong>, the first eligible player to challenge for it claims it straight away, with no battle.</p>
+<p align="center">If a title is <strong>empty</strong>, it goes automatically to the <strong>first player</strong> who has beaten that region's Elite Four and completed its Pokédex. No battle needed!</p>
 {% endhint %}
 
 ***
 
 ## 📏 Battle rules
 
-Title matches use the same rules as the **Smogon National Dex** format in [Ranked](ranked.md). Type `/champion info` in game to see the exact rules the server is using.
+Singles matches use Smogon's **\[Gen 9] National Dex** rules, and doubles use Smogon's **\[Gen 9] National Dex Doubles** rules. Type `/champion info` in game to see the exact rules the server is using.
 
 | | |
 | --- | --- |
-| 🐾 **Team** | 6 Pokémon, battling at **level 50** |
+| 🐾 **Team** | Up to 6 Pokémon, all battling at **level 100** |
 | 🚫 **Bans** | The National Dex ban list for Pokémon, moves, abilities and items, plus the usual clauses (species, sleep, OHKO, evasion, endless battle) |
 | ❤️ **Healing** | Both teams are fully healed before every game |
-
-### 🌟 Limits depend on the server
-
-A title match uses the rules of the server it's played on, and the two servers are slightly different:
-
-| Limit | 🌲 Survival | 🏙️ Hub |
-| --- | --- | --- |
-| Legendaries | 1 | 2 |
-| Mythicals | 1 | 6 |
-| Paradox Pokémon | 1 | 6 |
-| Ultra Beasts | 1 | 2 |
-| Megas | 1 | 1 |
-
-Survival also bans a few more Pokémon (such as Megas, Primals, Guzzlord, Shedinja and Urshifu), while the Hub bans Darkrai and the move Wicked Blow. Always type `/champion info` on the server you're battling on to check the exact rules before you build your team.
 
 ### 🔒 Your team is locked
 
@@ -133,8 +128,8 @@ Lose your title and you lose the kit with it.
 | Command | What it does |
 | --- | --- |
 | `/champion` | See every region's Champion |
-| `/champion info` | The current title match rules |
-| `/champion challenge <region> [singles\|doubles]` | Challenge for a title, or claim an empty one |
+| `/champion info` | The title match rules and your Pokédex progress |
+| `/champion challenge <region> [singles\|doubles]` | Challenge for a title |
 | `/champion accept` / `decline` | Answer a challenge (Champions only) |
 | `/champion ready` | Skip the break between games |
 | `/champion lead` | Reopen the lead-pick menu |

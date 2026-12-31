@@ -2,7 +2,7 @@
 description: Take on the gyms of Kanto, Johto, Hoenn and Sinnoh, then the Elite Four and the hidden trainers.
 ---
 
-<!-- OWNER 22 Nov 2026: never say which NPC gyms, Elite Four members or hidden trainers are double battles (keep it a surprise). Player Gyms' singles/doubles is fine: the /gyms menu shows it. Sources: network/docs/GYM-LEADER-COMMANDS.md (13 Oct: GEN_9_SINGLES_FLAT_50 + maxItemUses 2 for gyms, prize 10,000 x gym number, badge item, gym N needs gym N-1, can't re-fight; E4 at the player's own levels, level 100 RunBun teams, win moves on / loss resets; hidden trainers Red/Ethan/Steven/Cynthia: E4 beaten, once only, no items, $100,000),
+<!-- OWNER 22 Nov 2026: never say which NPC gyms, Elite Four members or hidden trainers are double battles (keep it a surprise). Player Gyms' singles/doubles is fine: the /gyms menu shows it. Sources: network/docs/GYM-LEADER-COMMANDS.md (13 Oct: GEN_9_SINGLES_FLAT_50 + maxItemUses 2 for gyms, prize 7,500 x gym number since 1 Jan 2027, badge item, gym N needs gym N-1, can't re-fight; E4 at the player's own levels, level 100 RunBun teams, win moves on / loss resets; hidden trainers Red/Ethan/Steven/Cynthia: E4 beaten, once only, no items, $100,000),
 network/_upload/{hub,survival}/config/skiesguis/guis/gyms_{kanto,johto,hoenn,sinnoh}.json (leaders, menu, locked gyms), the gym ban config (maxLegendaries 2, maxParadox 2 on live hub + survival since at least 21 Nov 2026, 26 Pokemon, 7 abilities, 16 moves, 49 items, 2 Tera types), test-server/config/commandaliases/end.json (4 badges of one region -> End), live hub logs (all four regions + E4 live). Player Gyms moved to battling/player-gyms.md (22 Nov). Screenshot: Media/screenshots/brocks_gym.png. -->
 
 # Gyms & Elite Four
@@ -89,7 +89,7 @@ Type `/gyms` to open the gym menu. Use the arrows to flip between regions, then 
 | --- | --- |
 | 📊 **Level** | Your Pokémon are set to **level 50** for the battle |
 | 🎒 **Items** | You can use up to **2** bag items per battle |
-| 🏅 **Reward** | The gym's **badge**, plus **$10,000 × the gym number** ($10,000 for Gym 1, up to $80,000 for Gym 8) |
+| 🏅 **Reward** | The gym's **badge**, plus **$7,500 × the gym number** ($7,500 for Gym 1, up to $60,000 for Gym 8) |
 
 {% hint style="success" %}
 🌌 Beat the first **4 gyms of any one region** to unlock **the End** and the [Battle Tower](battle-tower.md). The 4 badges have to come from the same region.

@@ -93,6 +93,7 @@ Every card gives one bonus while it's in your worn binder. Bonuses from differen
 * ✨ **Shiny** cards get an extra **+0.9%**.
 * 🔬 **Grading** makes a card **3% stronger per grade**, so a grade 10 card is 30% stronger.
 * The strongest possible card, a **shiny Mythic graded 10**, gives about **+10.9%**.
+* Some bonuses are **much smaller per card**, because they're so strong. Even the best card only gives about **+2 Health** (1 heart), **+1 Luck**, **+1 Armour**, **+2.6 Mining Speed** or **+0.5% Card Drop Chance**.
 
 **The most each bonus can give you:**
 
@@ -104,7 +105,11 @@ Your binder adds up everything, but some bonuses stop working past a limit. Anyt
 | 🌿 Spawn boost for a type | **+200%** | Up to 3 times as many Pokémon of that type |
 | 🍀 Luck | **+10** | |
 | 🛡️ Armour | Up to **30** armour in total, counting your gear | Minecraft's own armour limit |
-| ❤️ Max Health, ⛏️ Mining Speed, 👟 Movement Speed, ⚔️ Attack Damage, 💨 Attack Speed | No limit | |
+| ❤️ Max Health | **+20** | 10 extra hearts |
+| ⛏️ Mining Speed | **+26** | The same as Efficiency V |
+| 👟 Movement Speed | **+250%** | |
+| ⚔️ Attack Damage | **+500%** | |
+| 💨 Attack Speed | **+250%** | |
 
 * **Luck** gives you better finds when digging in the Underground, better drops from trainers you beat, and more treasure when fishing.
 * The **spawn boost** only brings more of the Pokémon that can already spawn where you are. It never brings out Legendaries or Mythicals.

@@ -204,9 +204,9 @@ Spend it with `/bp_shop` or at the shop NPC:
 | --- | --- | --- |
 | Catch Combo +2 Voucher | 40 | Adds 2 to your current [catch combo](../pokemon/catch-combos.md) |
 | Catch Combo +5 Voucher | 100 | Adds 5 to your current catch combo |
-| Mega Stone Crate key | 100 | Opens a Mega Stone Crate |
 | 2,500 Claim Blocks | 100 | Bonus claim blocks on Survival |
 | 5,000 Claim Blocks | 180 | Bonus claim blocks on Survival |
+| Mega Stone Crate key | 240 | Opens a Mega Stone Crate |
 | Plushie Crate key | 280 | Opens a Plushie Crate |
 | 10,000 Claim Blocks | 320 | Bonus claim blocks on Survival |
 | **God Pack Ticket** | **1,000** | Your next Booster Pack is a guaranteed God Pack |
