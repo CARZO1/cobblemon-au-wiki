@@ -1,14 +1,14 @@
 ---
-description: Take on the gyms of Kanto, Johto, Hoenn and Sinnoh, then the Elite Four and the hidden trainers.
+description: Take on the gyms of Kanto, Johto, Hoenn, Sinnoh and Kalos, then the Elite Four and the hidden trainers.
 ---
 
-<!-- OWNER 22 Nov 2026: never say which NPC gyms, Elite Four members or hidden trainers are double battles (keep it a surprise). Player Gyms' singles/doubles is fine: the /gyms menu shows it. Sources: network/docs/GYM-LEADER-COMMANDS.md (13 Oct: GEN_9_SINGLES_FLAT_50 + maxItemUses 2 for gyms, prize 7,500 x gym number since 1 Jan 2027, badge item, gym N needs gym N-1, can't re-fight; E4 at the player's own levels, level 100 RunBun teams, win moves on / loss resets; hidden trainers Red/Ethan/Steven/Cynthia: E4 beaten, once only, no items, $100,000),
-network/_upload/{hub,survival}/config/skiesguis/guis/gyms_{kanto,johto,hoenn,sinnoh}.json (leaders, menu, locked gyms), the gym ban config (maxLegendaries 2, maxParadox 2 on live hub + survival since at least 21 Nov 2026, 26 Pokemon, 7 abilities, 16 moves, 49 items, 2 Tera types), test-server/config/commandaliases/end.json (4 badges of one region -> End), live hub logs (all four regions + E4 live). Player Gyms moved to battling/player-gyms.md (22 Nov). Screenshot: Media/screenshots/brocks_gym.png. -->
+<!-- OWNER 22 Nov 2026: never say which NPC gyms, Elite Four members or hidden trainers are double battles (keep it a surprise). Player Gyms' singles/doubles is fine: the /gyms menu shows it. Sources: network/docs/GYM-LEADER-COMMANDS.md (13 Oct: GEN_9_SINGLES_FLAT_50 + maxItemUses 2 for gyms, leaders' levels 50/55/60 from dev/tools/gym_revamp.py since the Jan 2027 reset, prize 7,500 x gym number since 1 Jan 2027, badge item, gym N needs gym N-1, can't re-fight; E4 at the player's own levels, level 100 RunBun teams, win moves on / loss resets; hidden trainers Red/Ethan/Steven/Cynthia: E4 beaten, once only, no items, $100,000),
+network/_upload/{hub,survival}/config/skiesguis/guis/gyms_{kanto,johto,hoenn,sinnoh,kalos}.json (leaders, menu, locked gyms), the gym ban config (maxLegendaries 2, maxParadox 2 on live hub + survival since at least 21 Nov 2026, 26 Pokemon, 7 abilities, 16 moves, 49 items, 2 Tera types), test-server/config/commandaliases/end.json (4 badges of one region -> End), live hub logs (all four regions + E4 live). Player Gyms moved to battling/player-gyms.md (22 Nov). Screenshot: Media/screenshots/brocks_gym.png. -->
 
 # Gyms & Elite Four
 
 {% hint style="info" %}
-<p align="center">Cobblemon AU has the gyms of <strong>four regions</strong>: Kanto, Johto, Hoenn and Sinnoh. Beat all 8 gyms in a region to take on its <strong>Elite Four</strong>, then challenge for the region's <a href="champions.md">Champion</a> title. There are also <a href="player-gyms.md">Player Gyms</a>, run by real players.</p>
+<p align="center">Cobblemon AU has the gyms of <strong>five regions</strong>: Kanto, Johto, Hoenn, Sinnoh and Kalos. Beat all 8 gyms in a region to take on its <strong>Elite Four</strong>, then challenge for the region's <a href="champions.md">Champion</a> title. There are also <a href="player-gyms.md">Player Gyms</a>, run by real players.</p>
 {% endhint %}
 
 <figure><img src="../.gitbook/assets/screenshots/brocks-gym.jpg" alt="The outside of Brock's Gym in Kanto"><figcaption><p>Brock's Gym, the first gym in Kanto</p></figcaption></figure>
@@ -79,6 +79,19 @@ Type `/gyms` to open the gym menu. Use the arrows to flip between regions, then 
 | 7 | Candice | Ice |
 | 8 | Volkner | Electric |
 {% endtab %}
+
+{% tab title="Kalos" %}
+| # | Leader | Type |
+| --- | --- | --- |
+| 1 | Viola | Bug |
+| 2 | Grant | Rock |
+| 3 | Korrina | Fighting |
+| 4 | Ramos | Grass |
+| 5 | Clemont | Electric |
+| 6 | Valerie | Fairy |
+| 7 | Olympia | Psychic |
+| 8 | Wulfric | Ice |
+{% endtab %}
 {% endtabs %}
 
 ***
@@ -87,7 +100,8 @@ Type `/gyms` to open the gym menu. Use the arrows to flip between regions, then 
 
 | | |
 | --- | --- |
-| 📊 **Level** | Your Pokémon are set to **level 50** for the battle |
+| 📊 **Your level** | Your Pokémon are set to **level 50** for the battle |
+| 📈 **Leader's level** | **50** in gyms 1-4, **55** in gyms 5-6 and **60** in gyms 7-8 |
 | 🎒 **Items** | You can use up to **2** bag items per battle |
 | 🏅 **Reward** | The gym's **badge**, plus **$7,500 × the gym number** ($7,500 for Gym 1, up to $60,000 for Gym 8) |
 
@@ -129,6 +143,10 @@ Sidney → Phoebe → Glacia → **Drake**
 {% tab title="Sinnoh" %}
 Aaron → Bertha → Flint → **Lucian**
 {% endtab %}
+
+{% tab title="Kalos" %}
+Malva → Siebold → Wikstrom → **Drasna**
+{% endtab %}
 {% endtabs %}
 
 * Face the four members **in order**. Win and you move on to the next room.
@@ -137,13 +155,13 @@ Aaron → Bertha → Flint → **Lucian**
 * You can use up to **3** bag items per battle.
 * You can't warp out in the middle of an Elite Four run.
 
-Beat the final member and you've conquered that region's Elite Four. That lets you challenge for the region's [Champion](champions.md) title, take on its hidden trainer, and enter the [Nuzlocke Challenge](nuzlocke.md).
+Beat the final member and you've conquered that region's Elite Four. That lets you challenge for the region's [Champion](champions.md) title, take on its hidden trainer if it has one, and enter the [Nuzlocke Challenge](nuzlocke.md).
 
 ***
 
 ## 🔍 Hidden trainers
 
-Each region hides one legendary trainer, waiting for players who've beaten its Elite Four.
+Kanto, Johto, Hoenn and Sinnoh each hide one legendary trainer, waiting for players who've beaten that region's Elite Four.
 
 | Region | Trainer |
 | --- | --- |

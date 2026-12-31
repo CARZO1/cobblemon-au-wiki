@@ -22,6 +22,7 @@ You arrive here every time you join. The Hub holds the lobby, the regions and mo
 | 🗾 **Kanto** | The Kanto and Johto gyms |
 | 🌋 **Hoenn** | The Hoenn gyms |
 | 🏔️ **Sinnoh** | The Sinnoh gyms |
+| 🗼 **Kalos** | The Kalos gyms |
 | 🏆 **Elite Four** | The Elite Four of every region |
 | 🌿 **Safari Zone** | Catch Pokémon with Safari Balls. See [Safari Zone](safari-zone.md). |
 | 🏪 **Player Market** | Rent a plot and run your own shop |

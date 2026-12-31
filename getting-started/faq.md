@@ -29,7 +29,7 @@ test-server/config/commandaliases/end.json (End requirement), network/kits.md (S
 Welcome! Here's how to get started:
 
 1. **Pick your starter.** Press **M** to choose your starter Pokémon.
-2. **Claim your Starter kit.** Type `/kits` on the Hub and choose **Starter**. You get stone tools, 32 torches, 20 Poké Balls and a **golden hoe**, which is your land claim tool.
+2. **Claim your Starter kit.** Type `/kits` on the Hub and choose **Starter**. You get $2,000, stone tools, 32 torches, 20 Poké Balls and a **golden hoe**, which is your land claim tool.
 3. **Head to Survival.** There are two worlds you'll spend most of your time in:
    * **Survival** (`/survival`) is the main world. Build your base here. Everything you build stays forever, and it's the only place you can claim land.
    * **The Resource World** (`/resource`) is a fresh world for mining, chopping and gathering. It moves to a brand new area every week, so don't build anything you want to keep there.
@@ -185,7 +185,7 @@ Press **M**. The four tabs in the middle of the menu let you view and change mov
 
 <summary>How do I challenge gyms and become Champion?</summary>
 
-Type `/gyms` to open the gym menu. There are four regions: **Kanto, Johto, Hoenn and Sinnoh**. Use the arrows to flip between them. You don't have to finish one region before starting another.
+Type `/gyms` to open the gym menu. There are five regions: **Kanto, Johto, Hoenn, Sinnoh and Kalos**. Use the arrows to flip between them. You don't have to finish one region before starting another.
 
 Beat all 8 Gym Leaders in a region to unlock that region's **Elite Four**. Beat the Elite Four and you can challenge the region's Champion with `/champion challenge <region>`. Type `/hall_of_fame` or `/champion` to see who holds each title.
 

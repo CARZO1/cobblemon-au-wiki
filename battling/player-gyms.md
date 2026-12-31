@@ -14,7 +14,7 @@ description: Challenge the gyms run by real players and earn their type badges.
 
 ## 🗺️ Finding the gyms
 
-* Type `/gyms` and use the arrows to go past Sinnoh to the **Player Gyms** page. Each gym shows its leader, type, singles or doubles, the leader's record, whether they're online, and whether you have the badge. **Left-click** a gym to warp there, **right-click** to see its details in chat.
+* Type `/gyms` and use the arrows to go past Kalos to the **Player Gyms** page. Each gym shows its leader, type, singles or doubles, the leader's record, whether they're online, and whether you have the badge. **Left-click** a gym to warp there, **right-click** to see its details in chat.
 * Type `/playergyms` to jump straight to that Player Gyms page.
 * Or type `/playergym` for the same list in chat, with clickable **\[Warp]**, **\[Challenge]** and **\[Info]** buttons.
 * Player Gyms are built on **Survival**. Warping from the Hub takes you over to Survival automatically.

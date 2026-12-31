@@ -32,6 +32,7 @@ Type `/kits` on the Hub and choose **Starter**. You'll get:
 * a **golden hoe** (this is your land claim tool)
 * 32 torches
 * 20 Poké Balls
+* $2,000
 
 You can claim it again every 30 days.
 {% endstep %}
@@ -72,7 +73,7 @@ Type `/warps` for a menu of every location, or use the shortcuts below.
 | 🏆 **Hall of Fame** | See who holds each region's Champion title | `/hall_of_fame` |
 | 🌿 **Safari Zone** | Catch Pokémon with Safari Balls | `/safari` |
 | 🏪 **Player Market** | Rent a plot and run your own shop | `/market` |
-| ⚔️ **Gyms** | Challenge the gyms of Kanto, Johto, Hoenn and Sinnoh | `/gyms` |
+| ⚔️ **Gyms** | Challenge the gyms of Kanto, Johto, Hoenn, Sinnoh and Kalos | `/gyms` |
 
 You can get back to the lobby at any time with `/hub`.
 

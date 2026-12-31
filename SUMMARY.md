@@ -6,7 +6,6 @@
 
 * [Joining the server](getting-started/joining.md)
 * [Your first steps](getting-started/first-steps.md)
-* [The new server (January 2027)](getting-started/new-server-2027.md)
 * [Server rules](getting-started/rules.md)
 * [Frequently Asked Questions](getting-started/faq.md)
 * [Voice Chat](getting-started/voice-chat.md)

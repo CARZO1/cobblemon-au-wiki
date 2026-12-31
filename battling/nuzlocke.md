@@ -2,7 +2,7 @@
 description: The weekly Nuzlocke Challenge. Beat 8 leaders in a row, and lose your whole team if you fall.
 ---
 
-<!-- Sources: network/_upload/hub/config/nuzlocke/config.json (leadersPerRun 8, resetDay FRIDAY 18:00 Australia/Brisbane, requiredPermissions = any region's E4, teamSize 6, GEN_9_SINGLES_FLAT_100, regions Kanto/Johto/Hoenn/Sinnoh, pool of 32, bannedItems revives, bannedMoves revivalblessing, moneyPerWin 10000, completionRewards),
+<!-- Sources: network/_upload/hub/config/nuzlocke/config.json (leadersPerRun 8, resetDay FRIDAY 18:00 Australia/Brisbane, requiredPermissions = any region's E4, teamSize 6, GEN_9_SINGLES_FLAT_100, regions Kanto/Johto/Hoenn/Sinnoh/Kalos, pool of 40, bannedItems revives, bannedMoves revivalblessing, moneyPerWin 10000, completionRewards),
 dev/nuzlocke/src (rules text shown to players, commands, arenas, no items in battle), Downloads/hub logs/logs/latest.log (nuzlocke live on hub only). Second Chance (nuzlocke 1.5.0, 18 Oct 2026): config resetPrice 500000, only after a LOST run, once per week, sold by the Nuzlocke Reset NPC on the Hub. -->
 
 # Nuzlocke Challenge
@@ -30,7 +30,7 @@ dev/nuzlocke/src (rules text shown to players, commands, arenas, no items in bat
 
 ## 🗓️ This week's leaders
 
-Every week, **8 leaders** are picked at random from all **32 gym leaders** of Kanto, Johto, Hoenn and Sinnoh. Everyone faces the same 8, in the same order. A new lineup comes out every **Friday at 6pm AEST**.
+Every week, **8 leaders** are picked at random from all **40 gym leaders** of Kanto, Johto, Hoenn, Sinnoh and Kalos. Everyone faces the same 8, in the same order. A new lineup comes out every **Friday at 6pm AEST**.
 
 Type `/nuzlocke lineup` to see this week's leaders before you commit.
 

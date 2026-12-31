@@ -22,6 +22,7 @@ Everyone gets the **Starter** kit. You can claim it again every 30 days.
 | Golden Hoe (your land claim tool) | 1 |
 | Torches | 32 |
 | Poké Balls | 20 |
+| Money | $2,000 |
 
 ***
 

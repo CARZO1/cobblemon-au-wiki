@@ -28,7 +28,7 @@ description: Warps, shortcuts and switching between servers.
 | `/hall_of_fame` | Hall of Fame | Hub |
 | `/safari` | Safari Zone | Hub |
 | `/market` | Player Market | Hub |
-| `/gyms` | Gym menu (Kanto, Johto, Hoenn and Sinnoh) | Hub |
+| `/gyms` | Gym menu (Kanto, Johto, Hoenn, Sinnoh and Kalos) | Hub |
 | `/resource` | The Resource World | Hub |
 | `/end` | The End | Survival |
 | `/battle_tower` | Battle Tower | Survival |

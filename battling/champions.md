@@ -13,7 +13,7 @@ description: Beat a region's Elite Four, complete its Pokédex, then challenge f
 
 ## 🗺️ The titles
 
-There's a Champion title for each region: **Kanto**, **Johto**, **Hoenn** and **Sinnoh**. A Champion gets a **\[Champion]** tag in chat, and the whole server hears about it when a title changes hands.
+There's a Champion title for each region: **Kanto**, **Johto**, **Hoenn**, **Sinnoh** and **Kalos**. A Champion gets a **\[Champion]** tag in chat, and the whole server hears about it when a title changes hands.
 
 Type `/champion` to see who holds each title, or visit the **Hall of Fame** on the Hub (`/hall_of_fame`).
 
@@ -33,6 +33,7 @@ You can only challenge for a region's title after you've beaten that region's **
 | Johto | 94 |
 | Hoenn | 125 |
 | Sinnoh | 93 |
+| Kalos | 66 |
 
 Type `/champion info` to see how many you've caught.
 {% endstep %}
