@@ -39,7 +39,7 @@ description: Warps, shortcuts and switching between servers.
 
 ## 🌌 Getting into the End
 
-You need to beat the first **4 gyms of one region** before you can enter the End. They have to be from the same region, so 2 Kanto badges and 2 Johto badges won't work.
+You need to beat the first **4 gyms of one region** before you can enter the End. They have to be from the same region, so 2 Kanto badges and 2 Johto badges won't work. This goes for End portals too: without the badges, you'll be sent straight back out.
 
 Once you've got them, type `/end`. The Battle Tower and the Battle Factory are in the End too, so the same requirement applies to `/battle_tower` and `/battle_factory`.
 

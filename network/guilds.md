@@ -2,7 +2,7 @@
 description: Team up with your friends. Guilds get their own chat across Hub and Survival, and guild-mates can build in each other's land claims.
 ---
 
-<!-- Sources: dev/cauguilds (CAU Guilds 1.1.0, built 22 Dec 2026 for the 1 Jan 2027 reset): GuildsConfig defaults (maxMembers 15, inviteMinutes 10, tag 2-5 letters/digits, name 3-24 letters/digits/spaces/' - _, reservedWords, claimSharing on, notSharedPermissions = claim editing, PvP, flight and no-hunger perks; a claim group the owner sets wins; showMotdOnJoin), GuildService (one guild per player, leader must transfer before leaving, last member leaving disbands, disband confirm 30 s), GuildCommands (player commands are level 0; staff /guild admin left out), harness dev/cauguilds/test/gtest-results-20261222.txt. Staged in network/_upload/guilds-release: don't publish this page before the mod is live. -->
+<!-- Sources: dev/cauguilds (CAU Guilds 1.2.0: tag colours in TagColor; public chat tag = config/styled-chat.json, same-server chat only; built 22 Dec 2026 for the 1 Jan 2027 reset): GuildsConfig defaults (maxMembers 15, inviteMinutes 10, tag 2-5 letters/digits, name 3-24 letters/digits/spaces/' - _, reservedWords, claimSharing on, notSharedPermissions = claim editing, PvP, flight and no-hunger perks; a claim group the owner sets wins; showMotdOnJoin), GuildService (one guild per player, leader must transfer before leaving, last member leaving disbands, disband confirm 30 s), GuildCommands (player commands are level 0; staff /guild admin left out), harness dev/cauguilds/test/gtest-results-20261222.txt. Staged in network/_upload/guilds-release: don't publish this page before the mod is live. -->
 
 # Guilds
 
@@ -18,7 +18,7 @@ description: Team up with your friends. Guilds get their own chat across Hub and
 {% step %}
 ### Pick a tag and a name
 
-Your **tag** is 2 to 5 letters or numbers, like **AUS**. It shows in square brackets next to your guild's name: **\[AUS] Aussie Battlers**.
+Your **tag** is 2 to 5 letters or numbers, like **AUS**. It shows in square brackets next to your guild's name, **\[AUS] Aussie Battlers**, and in front of your name when you chat.
 
 Your **name** can be 3 to 24 characters and use letters, numbers and spaces. Tags and names have to be unique, and anything that sounds like staff (Admin, Mod, Staff and so on) isn't allowed.
 {% endstep %}
@@ -75,7 +75,7 @@ If you give a guild-mate a role in your claim with `/flan menu` (Visitor or Co-O
 
 | Rank | What they can do |
 | --- | --- |
-| ★ **Leader** | Everything below, plus promote and demote players, rename the guild, change the tag, hand the guild over and disband it |
+| ★ **Leader** | Everything below, plus promote and demote players, rename the guild, change the tag and its colour, hand the guild over and disband it |
 | ☆ **Officer** | Invite players, remove Members and set the message of the day |
 | **Member** | Use guild chat and guild-mates' claims |
 
@@ -106,6 +106,14 @@ Leaders and Officers can type `/guild motd <message>`. Members see it every time
 <summary>Rename the guild or change its tag</summary>
 
 The Leader can type `/guild rename <name>` or `/guild tag <tag>`. The same rules apply as when you made the guild.
+
+</details>
+
+<details>
+
+<summary>Change the colour of your tag</summary>
+
+The Leader can type `/guild color <colour>`, for example `/guild color gold`. It changes the tag's colour everywhere, including in front of your members' names in chat. Type `/guild color` on its own to see all 15 colours. New guilds start with a green tag.
 
 </details>
 
@@ -164,4 +172,5 @@ The Leader types `/guild disband`, then `/guild disband confirm` within 30 secon
 | `/guild transfer <player>` | Make someone else the Leader | Leader |
 | `/guild rename <name>` | Rename the guild | Leader |
 | `/guild tag <tag>` | Change the guild's tag | Leader |
+| `/guild color <colour>` | Change the colour of the guild's tag | Leader |
 | `/guild disband` | Delete the guild | Leader |
