@@ -210,6 +210,7 @@ Spend it with `/bp_shop` or at the shop NPC:
 | Plushie Crate key | 280 | Opens a Plushie Crate |
 | 10,000 Claim Blocks | 320 | Bonus claim blocks on Survival |
 | **God Pack Ticket** | **1,000** | Your next Booster Pack is a guaranteed God Pack |
+| **Prismatic Card** | **3,000** | Right-click your Pokémon to give it a rainbow shimmer |
 {% endtab %}
 {% endtabs %}
 

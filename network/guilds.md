@@ -2,7 +2,7 @@
 description: Team up with your friends. Guilds get their own chat across Hub and Survival, and guild-mates can build in each other's land claims.
 ---
 
-<!-- Sources: dev/cauguilds (CAU Guilds 1.0.0, built 22 Dec 2026 for the 1 Jan 2027 reset): GuildsConfig defaults (maxMembers 15, inviteMinutes 10, tag 2-5 letters/digits, name 3-24 letters/digits/spaces/' - _, reservedWords, claimSharing on, notSharedPermissions = claim editing, PvP, flight and no-hunger perks; a claim group the owner sets wins; showMotdOnJoin), GuildService (one guild per player, leader must transfer before leaving, last member leaving disbands, disband confirm 30 s), GuildCommands (player commands are level 0; staff /guild admin left out), harness dev/cauguilds/test/gtest-results-20261222.txt. Staged in network/_upload/guilds-release: don't publish this page before the mod is live. -->
+<!-- Sources: dev/cauguilds (CAU Guilds 1.1.0, built 22 Dec 2026 for the 1 Jan 2027 reset): GuildsConfig defaults (maxMembers 15, inviteMinutes 10, tag 2-5 letters/digits, name 3-24 letters/digits/spaces/' - _, reservedWords, claimSharing on, notSharedPermissions = claim editing, PvP, flight and no-hunger perks; a claim group the owner sets wins; showMotdOnJoin), GuildService (one guild per player, leader must transfer before leaving, last member leaving disbands, disband confirm 30 s), GuildCommands (player commands are level 0; staff /guild admin left out), harness dev/cauguilds/test/gtest-results-20261222.txt. Staged in network/_upload/guilds-release: don't publish this page before the mod is live. -->
 
 # Guilds
 
@@ -32,7 +32,7 @@ Type `/guild create <tag> <name>`, for example `/guild create AUS Aussie Battler
 {% step %}
 ### Invite your friends
 
-Type `/guild invite <player>`. They have **10 minutes** to type `/guild accept` to join. They can be on either server.
+Type `/guild invite <player>`. They get a message in chat with **Accept** and **Deny** buttons to click, and have **10 minutes** to answer. Typing `/guild accept` works too. They can be on either server.
 {% endstep %}
 {% endstepper %}
 
