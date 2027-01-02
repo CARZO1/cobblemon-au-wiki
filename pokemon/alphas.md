@@ -20,7 +20,7 @@ dev/alphadex 1.2.0 (species list, what counts, recipe) + the live config/alphade
 
 ## 🔍 Finding Alphas
 
-* **In the wild.** Alphas spawn in herds, in the same biomes as the normal version. They're rare, so keep an eye out for an oversized Pokémon in the distance.
+* **In the wild.** Alphas spawn in herds, in the same biomes as the normal version. They're rare, so keep an eye out for an oversized Pokémon in the distance. A wild Alpha is a few levels above the strongest Pokémon in your party, up to **level 75**.
 * **Fossils.** Every revived fossil has a 1 in 800 chance to come out as an Alpha. See [Fossils & reviving](fossils.md).
 * **Honey.** Pokémon drawn in by Honey have a 1 in 4,000 chance to be an Alpha.
 * **Hopo Berry bait.** Fishing with Hopo Berries gives a small chance of reeling in an Alpha.
@@ -55,7 +55,7 @@ The Alphadex is a Pokédex just for Alphas. It shows all **434** Pokémon that c
 | **25%** (109) | $15,000 and a Mega Stone Key |
 | **50%** (217) | $30,000 and a Shiny Key |
 | **75%** (326) | $50,000 and an Ultra Beast Key |
-| **100%** (434) | $100,000 and a **Legendary Key** |
+| **100%** (434) | $500,000 and a **Legendary Key** |
 
 Open the Alphadex and click a reward to claim it.
 
