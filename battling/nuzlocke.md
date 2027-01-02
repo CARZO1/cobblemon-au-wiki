@@ -47,7 +47,7 @@ Type `/nuzlocke lineup` to see this week's leaders before you commit.
 * **No items during battles.** Revives, Max Revives and Revival Herbs are banned for the whole run, and so is the move Revival Blessing.
 * **These 6 are your only team.** You can't swap in other Pokémon.
 * **Every battle is at level 100.**
-* **Gym rules apply.** Your team is checked against the normal gym ban list when you start and before every battle.
+* **The Nuzlocke has its own ban list.** Type `/bans` and click the toggle at the top until it says **Nuzlocke**. Your team is checked when you start and before every battle.
 * A server restart or a battle stopped by staff costs you nothing. You just face that leader again.
 
 ***

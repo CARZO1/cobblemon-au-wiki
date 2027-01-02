@@ -93,7 +93,7 @@ Dirt, grass, sand, gravel, mud, every kind of leaves, flowers and other natural 
 
 ### 🎨 Decorator's Emporium
 
-Glass, stained glass, terracotta and other decorative blocks.
+Glass, stained glass, terracotta, paintings (including random Pokémon artwork) and other decorative blocks.
 
 ### 🌾 Farm Materials
 

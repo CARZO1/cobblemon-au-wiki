@@ -77,6 +77,7 @@ Your claim tool is the **golden hoe** from the Starter kit. See the [FAQ](gettin
 | `/combo` | Check your current catch chain | Both |
 | `/dexrewards` | Claim Pokédex rewards | Both |
 | `/pokehunt` | See this round's Wanted Pokémon | Both |
+| `/alphadex` | See which [Alphas](pokemon/alphas.md) you still need, and claim rewards | Both |
 | `/legendperfume` | Check your active [Legendary or Mythical Perfume](pokemon/legendary-perfumes.md) | Both |
 | `/pwiki <pokemon>` | Open the Pokémon wiki: stats, types, spawns, evolutions and moves | Both |
 
@@ -129,7 +130,7 @@ Your claim tool is the **golden hoe** from the Starter kit. See the [FAQ](gettin
 | `/bossbattle join` | Go to the arena's lobby from its entrance, when it's open | Hub |
 | `/bossbattle leave` | Leave a World Boss fight you're in | Hub |
 | `/bossbattle claim` | Pick up a World Boss item that didn't fit in your inventory | Both |
-| `/bans` | See what's banned in gym battles and the Battle Tower | Both |
+| `/bans` | See what's banned in gyms, player gyms, the Nuzlocke and the Battle Tower | Both |
 | `/pvp` | Turn player-vs-player combat on or off (off by default) | Both |
 
 ***
@@ -174,6 +175,7 @@ See [Guilds](network/guilds.md) for the full list.
 | `/guild accept [tag]` | Join a guild that invited you | Both |
 | `/gc <message>` | Talk in guild chat (on its own, switches guild chat mode on or off) | Both |
 | `/guild info [tag]` | Show a guild's members and who's online | Both |
+| `/guild home` | Teleport to your guild's home | Both |
 | `/guild claims on` / `off` | Share your claims with your guild, or stop sharing | Both |
 | `/guild leave` | Leave your guild | Both |
 

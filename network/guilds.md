@@ -2,7 +2,7 @@
 description: Team up with your friends. Guilds get their own chat across Hub and Survival, and guild-mates can build in each other's land claims.
 ---
 
-<!-- Sources: dev/cauguilds (CAU Guilds 1.2.0: tag colours in TagColor; public chat tag = config/styled-chat.json, same-server chat only; built 22 Dec 2026 for the 1 Jan 2027 reset): GuildsConfig defaults (maxMembers 15, inviteMinutes 10, tag 2-5 letters/digits, name 3-24 letters/digits/spaces/' - _, reservedWords, claimSharing on, notSharedPermissions = claim editing, PvP, flight and no-hunger perks; a claim group the owner sets wins; showMotdOnJoin), GuildService (one guild per player, leader must transfer before leaving, last member leaving disbands, disband confirm 30 s), GuildCommands (player commands are level 0; staff /guild admin left out), harness dev/cauguilds/test/gtest-results-20261222.txt. Staged in network/_upload/guilds-release: don't publish this page before the mod is live. -->
+<!-- Sources: dev/cauguilds (CAU Guilds 1.2.0: tag colours in TagColor; public chat tag = config/styled-chat.json, same-server chat only; built 22 Dec 2026 for the 1 Jan 2027 reset): GuildsConfig defaults (maxMembers 15, inviteMinutes 10, tag 2-5 letters/digits, name 3-24 letters/digits/spaces/' - _, reservedWords, blockedAnywhere/blockedWords (1.4.0), homeServers survival only / homeWorlds Overworld, Nether, End / homeWorldPermissions End = 4 badges / homeBlockedFrom (1.5.0, loads 3 Jan 2027 2am), claimSharing on, notSharedPermissions = claim editing, PvP, flight and no-hunger perks; a claim group the owner sets wins; showMotdOnJoin), GuildService (one guild per player, leader must transfer before leaving, last member leaving disbands, disband confirm 30 s), GuildCommands (player commands are level 0; staff /guild admin left out), harness dev/cauguilds/test/gtest-results-20261222.txt. Staged in network/_upload/guilds-release: don't publish this page before the mod is live. -->
 
 # Guilds
 
@@ -20,7 +20,7 @@ description: Team up with your friends. Guilds get their own chat across Hub and
 
 Your **tag** is 2 to 5 letters or numbers, like **AUS**. It shows in square brackets next to your guild's name, **\[AUS] Aussie Battlers**, and in front of your name when you chat.
 
-Your **name** can be 3 to 24 characters and use letters, numbers and spaces. Tags and names have to be unique, and anything that sounds like staff (Admin, Mod, Staff and so on) isn't allowed.
+Your **name** can be 3 to 24 characters and use letters, numbers and spaces. Tags and names have to be unique, and anything that sounds like staff (Admin, Mod, Staff and so on) isn't allowed. Offensive tags and names are blocked too.
 {% endstep %}
 
 {% step %}
@@ -71,13 +71,23 @@ If you give a guild-mate a role in your claim with `/flan menu` (Visitor or Co-O
 
 ***
 
+## 🏠 Guild home
+
+Type `/guild home` to teleport to your guild's home. It works from the Hub too, and takes you over to Survival. It's handy for towns and shared bases.
+
+The **Leader** sets it by standing where they want it on Survival and typing `/guild home set`. Typing it somewhere else moves the home, and `/guild home remove` clears it. Each guild has one home.
+
+You can't use it during a battle or a Battle Tower run. If the home is in the End, you need 4 gym badges to go there.
+
+***
+
 ## 👑 Ranks
 
 | Rank | What they can do |
 | --- | --- |
-| ★ **Leader** | Everything below, plus promote and demote players, rename the guild, change the tag and its colour, hand the guild over and disband it |
+| ★ **Leader** | Everything below, plus promote and demote players, rename the guild, change the tag and its colour, set the guild home, hand the guild over and disband it |
 | ☆ **Officer** | Invite players, remove Members and set the message of the day |
-| **Member** | Use guild chat and guild-mates' claims |
+| **Member** | Use guild chat, the guild home and guild-mates' claims |
 
 Use `/guild promote <player>` to make a Member an Officer, and `/guild demote <player>` to change them back. Officers can remove Members but not other Officers, and nobody can remove the Leader.
 
@@ -161,6 +171,7 @@ The Leader types `/guild disband`, then `/guild disband confirm` within 30 secon
 | `/guild deny [tag]` | Turn down an invite | Everyone |
 | `/gc <message>` | Talk in guild chat | Members |
 | `/gc` | Switch guild chat mode on or off | Members |
+| `/guild home` | Teleport to your guild's home | Members |
 | `/guild claims on` / `off` | Share your claims with your guild, or stop sharing | Members |
 | `/guild info [tag]` | Show a guild's members and who's online | Everyone |
 | `/guild list` | List every guild | Everyone |
@@ -173,4 +184,5 @@ The Leader types `/guild disband`, then `/guild disband confirm` within 30 secon
 | `/guild rename <name>` | Rename the guild | Leader |
 | `/guild tag <tag>` | Change the guild's tag | Leader |
 | `/guild color <colour>` | Change the colour of the guild's tag | Leader |
+| `/guild home set` / `remove` | Set the guild home where you stand, or clear it | Leader |
 | `/guild disband` | Delete the guild | Leader |
